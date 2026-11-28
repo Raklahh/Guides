@@ -1,0 +1,1249 @@
+{
+  "game": {
+    "appid": 1388880,
+    "slug": "doki-doki-literature-club-plus",
+    "title": "Doki Doki Literature Club Plus!",
+    "version": "1.0",
+    "lastPatchChecked": "2026-08-03",
+    "estTotalHours": 10,
+    "difficultyRating": 3,
+    "minPlaythroughs": 2,
+    "createdAt": "2026-11-28"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "First campaign: normal ending",
+      "description": "Do the quick desktop tasks, write the poem achievements while Sayori, Natsuki and Yuri are still around, then finish the story with the normal ending.",
+      "achievementRefs": [
+        "dont_quit",
+        "change_wallpaper",
+        "draw_boxes",
+        "perfect_poem_sayori",
+        "speed_poetry",
+        "poetry_slam",
+        "perfect_poem_natsuki",
+        "perfect_poem_yuri",
+        "act_2",
+        "perfect_poem_monika",
+        "monika_topics_15",
+        "killed_everyone",
+        "final_message"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Reset and delete Monika again",
+      "description": "Reset the campaign and delete Monika a second time.",
+      "achievementRefs": [
+        "second_delete"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Second campaign: good ending",
+      "description": "See all nine Act 1 story pictures in one campaign and finish the game for Dan's note.",
+      "achievementRefs": [
+        "dan_message"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Desktop and Side Stories",
+      "description": "Finish every Side Story and clear the remaining desktop tasks.",
+      "achievementRefs": [
+        "epilogue_cg",
+        "mixtape",
+        "project_plan_open"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "100% data collection",
+      "description": "Collect the last pictures and music track, then run Test VM.",
+      "achievementRefs": [
+        "testvm_open"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "act_2",
+      "displayName": "Start a New Game",
+      "description": "Start a New Game.",
+      "hidden": false,
+      "globalPercent": 61.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "story, first run",
+      "estMinutes": 90,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Begin the second act of the story by starting a new game after @loc{Act 1} ends.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "new",
+            "text": "Play @loc{Act 1} until @npc{Sayori}'s death, then choose @mechanic{New Game}.",
+            "note": "The game glitches and resets, and then the achievement unlocks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "perfect_poem_sayori",
+      "displayName": "Perfect! Sayori",
+      "description": "Write a perfect poem for Sayori.",
+      "hidden": false,
+      "globalPercent": 24.0,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "~5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Write a poem in which all 20 words are ones @npc{Sayori} likes.",
+      "guide": {
+        "kind": "standard",
+        "context": "@npc{Sayori} only takes part in @loc{Act 1}. If you miss this, finish the story, then run @item{reset.sh} from the desktop @loc{Files} and start over.",
+        "steps": [
+          {
+            "id": "save",
+            "text": "Save just before a @mechanic{poem game} starts."
+          },
+          {
+            "id": "pick",
+            "text": "Pick one of Sayori's words on all 20 turns.",
+            "note": "Sayori's small cartoon figure jumps when you pick a word she likes."
+          },
+          {
+            "id": "words",
+            "text": "Sayori's words: Adventure, Alone, Amazing, Awesome, Beauty, Bed, Bliss, Broken, Calm, Charm, Cheer, Childhood, Clumsy, Color, Comfort, Cry, Dance, Dark, Daydream, Dazzle, Death, Defeat, Depression, Embrace, Empty, Excitement, Extraordinary, Family, Fear, Feather, Fireflies, Fireworks, Flower, Flying, Forgive, Friends, Fun, Grief, Happiness, Heart, Holiday, Hope, Hopeless, Hurt, Joy, Laugh, Lazy, Loud, Love, Lucky, Marriage, Memories, Misery, Misfortune, Music, Nature, Ocean, Pain, Party, Passion, Peaceful, Play, Prayer, Precious, Promise, Rainbow, Raincloud, Romance, Rose, Sadness, Scars, Shame, Silly, Sing, Smile, Sparkle, Special, Sunny, Sunset, Sweet, Tears, Together, Tragedy, Treasure, Unrequited, Vacation, Warm, Wonderful.",
+            "kind": "tip"
+          },
+          {
+            "id": "retry",
+            "text": "If a turn offers none of Sayori's words, load your save and try again."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "perfect_poem_natsuki",
+      "displayName": "Perfect! Natsuki",
+      "description": "Write a perfect poem for Natsuki.",
+      "hidden": false,
+      "globalPercent": 22.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "~5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Write a poem in which all 20 words are ones @npc{Natsuki} likes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Poem games in @loc{Act 1} and @loc{Act 2} both work, but none for @npc{Natsuki} follow in @loc{Act 3}. If you miss this, finish the story, then run @item{reset.sh} from the desktop @loc{Files} and start over.",
+        "steps": [
+          {
+            "id": "save",
+            "text": "Save just before a @mechanic{poem game} starts."
+          },
+          {
+            "id": "pick",
+            "text": "Pick one of Natsuki's words on all 20 turns.",
+            "note": "Natsuki's small cartoon figure jumps when you pick a word she likes."
+          },
+          {
+            "id": "words",
+            "text": "Natsuki's words: Anger, Anime, Blanket, Boop, Bouncy, Bubbles, Bunny, Candy, Cheeks, Chocolate, Clouds, Cute, Doki-doki, Email, Fantasy, Fluffy, Games, Giggle, Hair, Headphones, Heartbeat, Hop, Jump, Jumpy, Kawaii, Kiss, Kitty, Lipstick, Lollipop, Marshmallow, Melody, Milk, Mouse, Nibble, Nightgown, Papa, Parfait, Peace, Pink, Playground, Poof, Pout, Puppy, Pure, Ribbon, Shiny, Shopping, Skipping, Skirt, Socks, Spinning, Sticky, Strawberry, Sugar, Summer, Swimsuit, Twirl, Valentine, Vanilla, Waterfall, Whisper, Whistle.",
+            "kind": "tip"
+          },
+          {
+            "id": "retry",
+            "text": "If a turn offers none of Natsuki's words, load your save and try again."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "perfect_poem_yuri",
+      "displayName": "Perfect! Yuri",
+      "description": "Write a perfect poem for Yuri.",
+      "hidden": false,
+      "globalPercent": 22.7,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "~5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Write a poem in which all 20 words are ones @npc{Yuri} likes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Poem games in @loc{Act 1} and @loc{Act 2} both work, but none for @npc{Yuri} follow in @loc{Act 3}. If you miss this, finish the story, then run @item{reset.sh} from the desktop @loc{Files} and start over.",
+        "steps": [
+          {
+            "id": "save",
+            "text": "Save just before a @mechanic{poem game} starts."
+          },
+          {
+            "id": "pick",
+            "text": "Pick one of Yuri's words on all 20 turns.",
+            "note": "Yuri's small cartoon figure jumps when you pick a word she likes."
+          },
+          {
+            "id": "words",
+            "text": "Yuri's words: Afterimage, Agonizing, Ambient, Analysis, Anxiety, Atone, Aura, Breathe, Cage, Captive, Climax, Contamination, Covet, Crimson, Desire, Despise, Destiny, Determination, Disarray, Disaster, Disoriented, Disown, Dream, Effulgent, Electricity, Entropy, Essence, Eternity, Existence, Explode, Extreme, Fester, Fickle, Flee, Frightening, Graveyard, Heavensent, Horror, Imagination, Incapable, Incongruent, Infallible, Inferno, Infinite, Insight, Intellectual, Journey, Judgment, Landscape, Lust, Massacre, Meager, Melancholy, Philosophy, Pleasure, Portrait, Question, Raindrops, Secretive, Sensation, Starscape, Suicide, Tenacious, Time, Uncanny, Uncontrollable, Unending, Universe, Unrestrained, Unstable, Variance, Vertigo, Vibrant, Vitality, Vivacious, Vivid, Whirlwind, Wrath.",
+            "kind": "tip"
+          },
+          {
+            "id": "retry",
+            "text": "If a turn offers none of Yuri's words, load your save and try again."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "perfect_poem_monika",
+      "displayName": "Perfect! Monika",
+      "description": "Write a perfect poem for Monika.",
+      "hidden": false,
+      "globalPercent": 53.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "story",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "prerequisites": [
+        "act_2"
+      ],
+      "summary": "Finish the @loc{Act 3} poem game for @npc{Monika}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Do not delete monika.chr before this poem game.} Deleting it early skips the poem until a new campaign.",
+        "steps": [
+          {
+            "id": "write",
+            "text": "When the poem game appears in @loc{Act 3}, pick any 20 words.",
+            "note": "Every word counts for @npc{Monika}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "epilogue_cg",
+      "displayName": "Friendship and Literature",
+      "description": "Finish all of the Side Stories.",
+      "hidden": false,
+      "globalPercent": 15.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "story reading, less with Skip",
+      "estMinutes": 90,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Finish every Side Story, including @item{Equals}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Writing poems for @npc{Sayori}, @npc{Natsuki} and @npc{Yuri} in the main story unlocks the Side Stories. They have no choices, so @mechanic{Skip} gets through them quickly. @item{Test VM} is not needed.",
+        "collectibles": [
+          {
+            "id": "trust-1",
+            "index": 1,
+            "name": "Trust, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Trust Part 1 to the end.",
+            "note": "Features Sayori and Monika."
+          },
+          {
+            "id": "trust-2",
+            "index": 2,
+            "name": "Trust, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Trust Part 2 to the end.",
+            "note": "Opens after Trust Part 1."
+          },
+          {
+            "id": "understanding-1",
+            "index": 3,
+            "name": "Understanding, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Understanding Part 1 to the end.",
+            "note": "Features Sayori and Yuri."
+          },
+          {
+            "id": "understanding-2",
+            "index": 4,
+            "name": "Understanding, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Understanding Part 2 to the end.",
+            "note": "Opens after Understanding Part 1."
+          },
+          {
+            "id": "respect-1",
+            "index": 5,
+            "name": "Respect, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Respect Part 1 to the end.",
+            "note": "Features Natsuki and Monika."
+          },
+          {
+            "id": "respect-2",
+            "index": 6,
+            "name": "Respect, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Respect Part 2 to the end.",
+            "note": "Opens after Respect Part 1."
+          },
+          {
+            "id": "balance-1",
+            "index": 7,
+            "name": "Balance, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Balance Part 1 to the end.",
+            "note": "Features Sayori and Natsuki."
+          },
+          {
+            "id": "balance-2",
+            "index": 8,
+            "name": "Balance, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Balance Part 2 to the end.",
+            "note": "Opens after Balance Part 1."
+          },
+          {
+            "id": "reflection-1",
+            "index": 9,
+            "name": "Reflection, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Reflection Part 1 to the end.",
+            "note": "Features Yuri and Monika."
+          },
+          {
+            "id": "reflection-2",
+            "index": 10,
+            "name": "Reflection, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Reflection Part 2 to the end.",
+            "note": "Opens after Reflection Part 1."
+          },
+          {
+            "id": "self-love-1",
+            "index": 11,
+            "name": "Self-Love, Part 1",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Self-Love Part 1 to the end.",
+            "note": "Features Natsuki and Yuri."
+          },
+          {
+            "id": "self-love-2",
+            "index": 12,
+            "name": "Self-Love, Part 2",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Self-Love Part 2 to the end.",
+            "note": "Opens after Self-Love Part 1."
+          },
+          {
+            "id": "equals",
+            "index": 13,
+            "name": "Equals",
+            "location": "@loc{Side Stories} on the desktop",
+            "method": "Play Equals to the end.",
+            "note": "Opens after all twelve other parts are finished."
+          }
+        ],
+        "ordered": true
+      }
+    },
+    {
+      "apiName": "testvm_open",
+      "displayName": "Breakthrough",
+      "description": "Achieve 100% data collection.",
+      "hidden": false,
+      "globalPercent": 9.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "several hours",
+      "estMinutes": 240,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "epilogue_cg",
+        "dan_message",
+        "second_delete"
+      ],
+      "summary": "Reach 100% data collection and run @item{Test VM}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Check @mechanic{Data Collected} in the desktop @loc{Settings}. Picture numbers count within each @loc{Pictures} category. @item{reset.sh} keeps everything collected, so replay any scene you passed.",
+        "collectibles": [
+          {
+            "id": "wall-start",
+            "index": 1,
+            "name": "Wallpapers 1-7",
+            "location": "@loc{Pictures}",
+            "method": "These are already unlocked when you start.",
+            "group": "Wallpapers"
+          },
+          {
+            "id": "wall-side",
+            "index": 2,
+            "name": "Wallpapers 8-17",
+            "location": "@loc{Side Stories}",
+            "method": "Finish the Side Stories.",
+            "group": "Wallpapers"
+          },
+          {
+            "id": "wall-18",
+            "index": 3,
+            "name": "Wallpaper 18",
+            "location": "@mechanic{Poem game}",
+            "method": "Complete a poem game within 20 seconds.",
+            "group": "Wallpapers"
+          },
+          {
+            "id": "wall-19",
+            "index": 4,
+            "name": "Wallpaper 19",
+            "location": "@mechanic{Poem game}",
+            "method": "Pick the word @item{kawaii}.",
+            "group": "Wallpapers"
+          },
+          {
+            "id": "poem-story",
+            "index": 5,
+            "name": "Poems 1-2, 5, 10 and 14-19",
+            "location": "Main story",
+            "method": "Read the poems as the story shows them.",
+            "group": "Poems",
+            "note": "Poems 14 and 18 come from @loc{Act 2}, and poem 19 from @loc{Act 3}."
+          },
+          {
+            "id": "poem-mixed",
+            "index": 6,
+            "name": "Poems 6-7 and 11-12",
+            "location": "@loc{Act 1}",
+            "method": "Play a campaign with words for both @npc{Natsuki} and @npc{Yuri}, and read their second and third poems.",
+            "group": "Poems",
+            "note": "Writing only for one of them can lock you out of the other girl's poems."
+          },
+          {
+            "id": "poem-side",
+            "index": 7,
+            "name": "Poems 3-4 and 9",
+            "location": "@loc{Side Stories}",
+            "method": "Finish @item{Trust} and @item{Balance}.",
+            "group": "Poems"
+          },
+          {
+            "id": "poem-special",
+            "index": 8,
+            "name": "Poems 8 and 13",
+            "location": "@loc{Act 1}",
+            "method": "Write all three poems for @npc{Natsuki} for poem 8, and all three for @npc{Yuri} in another attempt for poem 13.",
+            "group": "Poems"
+          },
+          {
+            "id": "poem-good",
+            "index": 9,
+            "name": "Poem 20",
+            "location": "Good ending",
+            "method": "Read @npc{Dan Salvato}'s note at the end of the good ending.",
+            "group": "Poems"
+          },
+          {
+            "id": "poem-normal",
+            "index": 10,
+            "name": "Poem 21",
+            "location": "Normal ending",
+            "method": "Reach @npc{Monika}'s closing letter in the normal ending.",
+            "group": "Poems"
+          },
+          {
+            "id": "poem-past",
+            "index": 11,
+            "name": "Poems 22-25",
+            "location": "@loc{Pictures}",
+            "method": "Collect every other poem by @npc{Sayori}, @npc{Natsuki}, @npc{Yuri} and @npc{Monika}.",
+            "group": "Poems",
+            "note": "Each girl's bonus poem unlocks when her other poems are complete."
+          },
+          {
+            "id": "cg-routes",
+            "index": 12,
+            "name": "CGs 1-6",
+            "location": "@loc{Act 1}",
+            "method": "Write a first and a second poem for each of @npc{Sayori}, @npc{Natsuki} and @npc{Yuri}.",
+            "group": "Story pictures (CGs)"
+          },
+          {
+            "id": "cg-weekend",
+            "index": 13,
+            "name": "CGs 7-9",
+            "location": "@loc{Act 1} weekend",
+            "method": "Help @npc{Yuri} in one attempt and @npc{Natsuki} in another, and answer @mechanic{I love you} to @npc{Sayori}'s confession.",
+            "group": "Story pictures (CGs)"
+          },
+          {
+            "id": "cg-10",
+            "index": 14,
+            "name": "CG 10",
+            "location": "@loc{Act 3}",
+            "method": "Reach Act 3.",
+            "group": "Story pictures (CGs)"
+          },
+          {
+            "id": "cg-side",
+            "index": 15,
+            "name": "CGs 11-18",
+            "location": "@loc{Side Stories}",
+            "method": "Finish the Side Stories.",
+            "group": "Story pictures (CGs)"
+          },
+          {
+            "id": "secret-poems",
+            "index": 16,
+            "name": "Secrets 1-9",
+            "location": "@loc{Act 2}",
+            "method": "Read the special poem each time the game offers one. For a new set, close the game completely, reopen it, run @item{reset.sh}, and play to Act 2 again.",
+            "group": "Secrets",
+            "note": "Each campaign shows three random ones, and reloading a save does not change them. On the dot poem, wait until @mechanic{I love you} appears. The glitched @npc{Monika} screen and the picture version of @item{Hxppy Thxughts} do not count."
+          },
+          {
+            "id": "secret-menu",
+            "index": 17,
+            "name": "Secret 10",
+            "location": "@loc{Act 2}",
+            "method": "After @npc{Monika} glitches the classroom scene, exit to the desktop and reopen @mechanic{DDLC} until a strange gray menu appears. Then click to close it.",
+            "group": "Secrets",
+            "note": "Each launch has a 1 in 64 chance. Do not force-quit when it appears."
+          },
+          {
+            "id": "backgrounds",
+            "index": 18,
+            "name": "Backgrounds 1-12",
+            "location": "Main story and @loc{Side Stories}",
+            "method": "See both festival preparation visits, with @npc{Natsuki} and with @npc{Yuri}, and finish all Side Stories.",
+            "group": "Backgrounds"
+          },
+          {
+            "id": "sk-1",
+            "index": 19,
+            "name": "Sketch 1",
+            "location": "@mechanic{Poem game}",
+            "method": "Pick the word @item{doki-doki}.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-2",
+            "index": 20,
+            "name": "Sketch 2",
+            "location": "@loc{Act 1} weekend choice",
+            "method": "Try to choose @npc{Sayori} and then @npc{Monika} before you pick Natsuki or Yuri.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-3",
+            "index": 21,
+            "name": "Sketch 3",
+            "location": "Desktop, after finishing the story and running @item{reset.sh}",
+            "method": "Delete @item{monika.chr}, then open @mechanic{DDLC} and start a new game.",
+            "group": "Sketches",
+            "note": "A short bad ending plays; run @item{reset.sh} afterwards. This deletion also counts for @mechanic{2-Stocked}."
+          },
+          {
+            "id": "sk-perfect",
+            "index": 22,
+            "name": "Sketches 4, 6 and 9",
+            "location": "@mechanic{Poem game}",
+            "method": "Write a perfect poem for @npc{Natsuki} (4), @npc{Sayori} (6) and @npc{Yuri} (9).",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-three",
+            "index": 23,
+            "name": "Sketches 5, 7 and 10",
+            "location": "@loc{Act 1}",
+            "method": "Write all three poems for @npc{Natsuki} (5), @npc{Sayori} (7) and @npc{Yuri} (10).",
+            "group": "Sketches",
+            "note": "Each girl needs her own attempt."
+          },
+          {
+            "id": "sk-8",
+            "index": 24,
+            "name": "Sketch 8",
+            "location": "End of @loc{Act 1}",
+            "method": "Save before entering @npc{Sayori}'s room, then try to load after you find her.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-11",
+            "index": 25,
+            "name": "Sketch 11",
+            "location": "Start of @loc{Act 3}",
+            "method": "Delete @item{monika.chr} before @npc{Monika} begins her monologues.",
+            "group": "Sketches",
+            "note": "This skips her monologues in that campaign, so get her two achievements first."
+          },
+          {
+            "id": "sk-12",
+            "index": 26,
+            "name": "Sketch 12",
+            "location": "@loc{Mail}",
+            "method": "Finish your first Side Story, then read the new email.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-good",
+            "index": 27,
+            "name": "Sketches 13-14",
+            "location": "Good ending",
+            "method": "Reach the good ending.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-15",
+            "index": 28,
+            "name": "Sketch 15",
+            "location": "@loc{Act 3}",
+            "method": "Press @mechanic{Skip} while @npc{Monika} is talking.",
+            "group": "Sketches",
+            "note": "Allow skipping unread text in @mechanic{Settings}, or wait for a repeated monologue."
+          },
+          {
+            "id": "sk-16",
+            "index": 29,
+            "name": "Sketch 16",
+            "location": "@loc{Act 1}",
+            "method": "When @npc{Natsuki} and @npc{Yuri} argue, turn to @npc{Sayori} for help.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-17",
+            "index": 30,
+            "name": "Sketch 17",
+            "location": "@loc{Act 1}",
+            "method": "When @npc{Sayori} asks about walking home, say you would still go with her.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-18",
+            "index": 31,
+            "name": "Sketch 18",
+            "location": "@loc{Files}, @loc{game} folder",
+            "method": "Open @item{poemwords.txt}.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-19",
+            "index": 32,
+            "name": "Sketch 19",
+            "location": "@loc{Act 2}",
+            "method": "Write the first two poems for @npc{Natsuki} and watch the scene that follows.",
+            "group": "Sketches"
+          },
+          {
+            "id": "sk-20",
+            "index": 33,
+            "name": "Sketch 20",
+            "location": "@loc{Act 2} poem games",
+            "method": "Pick a glitched word when one appears.",
+            "group": "Sketches",
+            "note": "It appears at random on the second or third day."
+          },
+          {
+            "id": "promo-123",
+            "index": 34,
+            "name": "Promos 1-3",
+            "location": "@loc{Act 1}",
+            "method": "In one campaign, write each of the three poems for a different girl.",
+            "group": "Promos"
+          },
+          {
+            "id": "promo-4",
+            "index": 35,
+            "name": "Promo 4",
+            "location": "@loc{Act 3}",
+            "method": "Listen to 15 of @npc{Monika}'s monologues.",
+            "group": "Promos"
+          },
+          {
+            "id": "promo-5",
+            "index": 36,
+            "name": "Promo 5",
+            "location": "@loc{Act 2}",
+            "method": "Collect all of Secrets 1-9.",
+            "group": "Promos"
+          },
+          {
+            "id": "promo-6",
+            "index": 37,
+            "name": "Promo 6",
+            "location": "@loc{Act 2}, after @npc{Yuri}'s death",
+            "method": "Get through the weekend without pressing @mechanic{Skip}. Use @mechanic{Auto}, or load the autosave repeatedly.",
+            "group": "Promos",
+            "note": "Each load moves time forward."
+          },
+          {
+            "id": "promo-7",
+            "index": 38,
+            "name": "Promo 7",
+            "location": "@loc{Side Stories}",
+            "method": "Finish all Side Stories.",
+            "group": "Promos"
+          },
+          {
+            "id": "promo-8",
+            "index": 39,
+            "name": "Promo 8",
+            "location": "@mechanic{Poem game}",
+            "method": "Pick the word @item{horror}.",
+            "group": "Promos"
+          },
+          {
+            "id": "promo-9",
+            "index": 40,
+            "name": "Promo 9",
+            "location": "@loc{Files}",
+            "method": "Delete @item{monika.chr} a second time.",
+            "group": "Promos"
+          },
+          {
+            "id": "music-story",
+            "index": 41,
+            "name": "Story and Side Story tracks",
+            "location": "@loc{Music}",
+            "method": "Hear each track by playing the main story and Side Stories.",
+            "group": "Music"
+          },
+          {
+            "id": "music-heartz",
+            "index": 42,
+            "name": "Candy Heartz",
+            "location": "@loc{Music}",
+            "method": "Loop @item{Candy Hearts} about four times, leave the player, reopen it, and play the now shorter track to the end.",
+            "group": "Music"
+          },
+          {
+            "id": "test-vm",
+            "index": 43,
+            "name": "Test VM",
+            "location": "Bottom of @loc{Side Stories}",
+            "method": "When your collection shows 100%, run @item{Test VM} to unlock the achievement.",
+            "group": "Finish",
+            "note": "If the entry is missing, restart the game."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "final_message",
+      "displayName": "Thank you",
+      "description": "Receive Monika's farewell letter.",
+      "hidden": true,
+      "globalPercent": 48.6,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~20 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "prerequisites": [
+        "killed_everyone"
+      ],
+      "summary": "Finish the story with the normal ending and receive @npc{Monika}'s farewell letter.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do not see all nine of the girls' @loc{Act 1} story pictures in this campaign, because that leads to the good ending instead. Also keep @item{monika.chr} until @loc{Act 3}. If you get another ending, run @item{reset.sh} and play a normal campaign.",
+        "steps": [
+          {
+            "id": "act4",
+            "text": "After deleting @item{monika.chr} in @loc{Act 3}, play @loc{Act 4} to the end of the credits."
+          },
+          {
+            "id": "letter",
+            "text": "Wait for @npc{Monika}'s letter to appear after the credits."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "dan_message",
+      "displayName": "Dan says hi",
+      "description": "See the note left for good-ending players.",
+      "hidden": true,
+      "globalPercent": 18.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "2-3 hours",
+      "estMinutes": 150,
+      "stage": 3,
+      "confidence": "verified",
+      "lockoutStage": 3,
+      "summary": "Reach the good ending and receive @npc{Dan Salvato}'s special note.",
+      "guide": {
+        "kind": "standard",
+        "context": "You must see all nine @loc{Act 1} story pictures, three each for @npc{Sayori}, @npc{Natsuki} and @npc{Yuri}, in one campaign. Loading saves is fine, but @warn{do not run reset.sh in between}. @warn{Do not continue past Sayori's death} until you have seen all nine, or you must start the campaign again.",
+        "steps": [
+          {
+            "id": "save",
+            "text": "In a new campaign, save before the first @mechanic{poem game}."
+          },
+          {
+            "id": "sayori",
+            "text": "Write all three @loc{Act 1} poems for @npc{Sayori}, help either girl at the weekend, and answer @mechanic{I love you} when Sayori confesses."
+          },
+          {
+            "id": "natsuki",
+            "text": "Load the first save, write all three poems for @npc{Natsuki}, and choose to help her prepare for the festival."
+          },
+          {
+            "id": "natsuki-end",
+            "text": "Play her weekend visit through to @npc{Sayori}'s confession."
+          },
+          {
+            "id": "yuri",
+            "text": "Load the first save, write all three poems for @npc{Yuri}, and choose to help her prepare for the festival."
+          },
+          {
+            "id": "yuri-end",
+            "text": "Continue through her weekend visit and finish the story."
+          },
+          {
+            "id": "monika",
+            "text": "In @loc{Act 3}, write the poem for @npc{Monika} before you delete @item{monika.chr}."
+          },
+          {
+            "id": "credits",
+            "text": "Watch the credits to the end for @npc{Dan Salvato}'s note.",
+            "note": "Story pictures you saw appear in color in the credits. A gray picture means you missed it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "speed_poetry",
+      "displayName": "Any% WR attempts",
+      "description": "Finish a poem very quickly.",
+      "hidden": true,
+      "globalPercent": 44.9,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "under a minute",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Complete a poem game within 20 seconds.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "rush",
+            "text": "When a @mechanic{poem game} starts, click any word on every turn as fast as you can."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "monika_topics_15",
+      "displayName": "She will never be real",
+      "description": "Hear Monika talk at length.",
+      "hidden": true,
+      "globalPercent": 25.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10-30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "prerequisites": [
+        "act_2"
+      ],
+      "summary": "Listen to 15 of @npc{Monika}'s monologues in @loc{Act 3}.",
+      "guide": {
+        "kind": "standard",
+        "context": "This takes about 10 to 30 minutes. @warn{Keep monika.chr until the achievement unlocks}; deleting it first means replaying the campaign.",
+        "steps": [
+          {
+            "id": "listen",
+            "text": "Stay with @npc{Monika} after the @loc{Act 3} poem game and keep reading until the achievement unlocks.",
+            "note": "Turn on @mechanic{Auto} to advance the text without clicking. She sometimes goes quiet for a while."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "poetry_slam",
+      "displayName": "Doki Doki Poetry Slam",
+      "description": "Let the poem game music loop.",
+      "hidden": true,
+      "globalPercent": 60.7,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Stay in a poem game until its music loops.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "wait",
+            "text": "Leave a @mechanic{poem game} open without finishing it for a little over 4 minutes, until the achievement unlocks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "draw_boxes",
+      "displayName": "Good feature",
+      "description": "Drag out boxes on the desktop.",
+      "hidden": true,
+      "globalPercent": 16.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~2 min",
+      "estMinutes": 2,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Draw boxes on the desktop.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "draw",
+            "text": "Click and drag across the empty desktop background to draw boxes until the achievement unlocks.",
+            "note": "About 20 to 50 boxes is enough."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "change_wallpaper",
+      "displayName": "Error",
+      "description": "Give the desktop a new wallpaper.",
+      "hidden": true,
+      "globalPercent": 52.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Change the desktop wallpaper.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "set",
+            "text": "Open @loc{Pictures} on the desktop, select a picture, choose @mechanic{Set Wallpaper}, and confirm."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "killed_everyone",
+      "displayName": "Ruin everything",
+      "description": "Remove Monika and wreck the game.",
+      "hidden": true,
+      "globalPercent": 51.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~2 min",
+      "estMinutes": 2,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "act_2"
+      ],
+      "summary": "Delete @npc{Monika}'s character file during @loc{Act 3}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Unlock @mechanic{Perfect! Monika} and @mechanic{She will never be real} before you delete the file.",
+        "steps": [
+          {
+            "id": "exit",
+            "text": "Choose @mechanic{Exit DDLC} and confirm to reach the desktop."
+          },
+          {
+            "id": "delete",
+            "text": "Open @loc{Files}, then @loc{characters}, and delete @item{monika.chr}."
+          },
+          {
+            "id": "return",
+            "text": "Open @mechanic{DDLC} again."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "dont_quit",
+      "displayName": "No",
+      "description": "Back out of quitting the game.",
+      "hidden": true,
+      "globalPercent": 44.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Choose @mechanic{No} when the game asks whether to exit DDLC.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "no",
+            "text": "Choose @mechanic{Exit DDLC} in the game menu, then choose @mechanic{No}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "mixtape",
+      "displayName": "Buy my mixtape",
+      "description": "Spend 20 minutes with the desktop music player.",
+      "hidden": true,
+      "globalPercent": 17.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Play 20 minutes of music in total with the desktop music player.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "play",
+            "text": "Open @loc{Music} on the desktop and play tracks for 20 minutes.",
+            "note": "The time adds up across separate sessions."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "project_plan_open",
+      "displayName": "Stonks",
+      "description": "Read a project plan hidden in the files.",
+      "hidden": true,
+      "globalPercent": 14.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~3 min",
+      "estMinutes": 3,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Open the @item{project plan.txt} file.",
+      "guide": {
+        "kind": "standard",
+        "context": "The file only opens while the clock reads 2:40, either AM or PM.",
+        "steps": [
+          {
+            "id": "go",
+            "text": "On the desktop, open @loc{Files}, then the folders @loc{internal}, @loc{2}, @loc{2} and @loc{1}."
+          },
+          {
+            "id": "clock",
+            "text": "Set your computer's clock to 2:40."
+          },
+          {
+            "id": "open",
+            "text": "Open @item{project plan.txt} before the minute ends, then restore your clock."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "second_delete",
+      "displayName": "2-Stocked",
+      "description": "Remove Monika a second time.",
+      "hidden": true,
+      "globalPercent": 31.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "~5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "killed_everyone"
+      ],
+      "summary": "Delete @npc{Monika}'s character file twice.",
+      "guide": {
+        "kind": "standard",
+        "context": "Your deletion during the first campaign counts as the first one.",
+        "steps": [
+          {
+            "id": "reset",
+            "text": "After finishing a campaign, open @loc{Files} on the desktop and run @item{reset.sh}."
+          },
+          {
+            "id": "delete",
+            "text": "Before opening @mechanic{DDLC}, delete @item{monika.chr} in @loc{characters}.",
+            "note": "If you open DDLC now, a short, disturbing bad ending plays."
+          },
+          {
+            "id": "restore",
+            "text": "Run @item{reset.sh} again to restore the game."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "dont_quit",
+    "change_wallpaper",
+    "draw_boxes",
+    "speed_poetry",
+    "poetry_slam",
+    "perfect_poem_sayori",
+    "perfect_poem_natsuki",
+    "perfect_poem_yuri",
+    "act_2",
+    "perfect_poem_monika",
+    "monika_topics_15",
+    "killed_everyone",
+    "final_message",
+    "second_delete",
+    "dan_message",
+    "epilogue_cg",
+    "mixtape",
+    "project_plan_open",
+    "testvm_open"
+  ]
+}

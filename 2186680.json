@@ -793,16 +793,48 @@
       "lockoutStage": 6,
       "summary": "Destroy at least one vessel from each of the five enemy fleet types.",
       "guide": {
-        "kind": "standard",
-        "context": "",
-        "steps": [
+        "kind": "collectible",
+        "context": "The game does not show which enemy fleet types you have already destroyed.",
+        "collectibles": [
           {
-            "id": "action-1",
-            "text": "Defeat ships from the @enemy{pirates}, @enemy{Chaos}, @enemy{Asuryani}, and @enemy{Drukhari} fleets while exploring the Koronus Expanse."
+            "id": "fleet-pirates",
+            "index": 1,
+            "name": "Pirates",
+            "location": "@loc{Langrenn’s Belt} system, Chapter 2",
+            "method": "Destroy at least one ship in the @enemy{pirate} void battle.",
+            "note": "@loc{Sotto’s Tomb} and @loc{Narmer IV} also have pirate ships."
           },
           {
-            "id": "action-2",
-            "text": "In Chapter 5, destroy a @enemy{Necron} ship in the Debris of Battiada system."
+            "id": "fleet-chaos",
+            "index": 2,
+            "name": "Chaos",
+            "location": "@loc{Hundred Dreams Crossroads} system, Chapter 2",
+            "method": "Destroy at least one ship of the @enemy{Chaos} fleet.",
+            "note": ""
+          },
+          {
+            "id": "fleet-asuryani",
+            "index": 3,
+            "name": "Asuryani",
+            "location": "@loc{Trinnitos} system, Chapter 2",
+            "method": "Engage the unknown ships on the left and destroy at least one @enemy{Aeldari Shadowhunter}.",
+            "note": "@loc{Lapidus Mortus} also has an Aeldari battle late in Chapter 2."
+          },
+          {
+            "id": "fleet-drukhari",
+            "index": 4,
+            "name": "Drukhari",
+            "location": "@loc{Odaenathus XI} system, Chapter 2",
+            "method": "Destroy at least one ship of the @enemy{Drukhari} patrol.",
+            "note": "@loc{Mortus Acies} also has Drukhari ships after you visit Dargonus."
+          },
+          {
+            "id": "fleet-necrons",
+            "index": 5,
+            "name": "Necrons",
+            "location": "@loc{Debris of Battiada} system, Chapter 5",
+            "method": "Destroy at least one @enemy{Necron} ship. Necron ships do not appear before Chapter 5.",
+            "note": "@loc{Neos Charoitus} also has Necron ships."
           }
         ]
       }
@@ -3471,18 +3503,22 @@
       "confidence": "unverified",
       "lockoutStage": 5,
       "dlcAppid": 3622820,
-      "summary": "Learn the true identity of Leethus’s watcher.",
+      "summary": "Learn the name of Leethus’s Watcher through a Commerce check, claim the entire tithe for yourself, and convince Solomorne to accept the claim.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Save before speaking to the @npc{Watcher} and keep that save. Reload if a check fails. If the achievement does not unlock, reload and give @npc{Solomorne} a different response.",
         "steps": [
           {
             "id": "action-1",
-            "text": "At the watcher’s station after Leethus, keep questioning the @npc{Watcher} after Solomorne intervenes. Do not settle the tithe immediately."
+            "text": "At the watcher’s station after Leethus, wait for @npc{Solomorne} to intervene. Tell the @npc{Watcher} you still have questions. Keep asking questions without settling the tithe."
           },
           {
             "id": "action-2",
-            "text": "When the name option appears, pass the @mechanic{Commerce} check. Claim the tithe, choose the @mechanic{Dogmatic} response, and pass the Persuasion check to persuade Solomorne."
+            "text": "Ask the Watcher’s name when that option appears. Choose the @mechanic{Commerce} check, not Logic or Tech-Use, and pass it."
+          },
+          {
+            "id": "action-3",
+            "text": "After your other questions, claim the entire tithe, not a share. When @npc{Solomorne} objects, pass @mechanic{Persuasion}, or choose a Heretical, Dogmatic, or Iconoclast response available through @mechanic{Votary} conviction rank."
           }
         ]
       }

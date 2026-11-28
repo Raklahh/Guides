@@ -1,0 +1,3252 @@
+{
+  "game": {
+    "appid": 508440,
+    "slug": "totally-accurate-battle-simulator",
+    "title": "Totally Accurate Battle Simulator",
+    "version": "1.0",
+    "lastPatchChecked": "2026-07-10",
+    "estTotalHours": 14,
+    "difficultyRating": 4,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-11-28"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Unlock the hidden units",
+      "description": "Fly around the Sandbox maps to collect the Legacy and Secret units. Later achievements use them.",
+      "achievementRefs": [
+        "UNLOCKED_ALL_LEGACY",
+        "UNLOCKED_ALL_SECRET"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Sandbox challenges",
+      "description": "Set up the unit matchups in Sandbox to clear the kill and combo achievements.",
+      "achievementRefs": [
+        "CLUBBER_KILL_UNIT",
+        "CATAPULT_KILL_UNIT",
+        "TREEGIANT_KILL_UNIT",
+        "HWACHA_KILL_MAMMOTH",
+        "ZEUS_KILL_UNITS",
+        "FLY_UNIT",
+        "FLY_MAMMOTH",
+        "FREEZE_ICE_GIANT",
+        "KILL_GODS",
+        "TWISTED_TWISTER",
+        "QUICKDRAW_KILL_UNIT",
+        "KNIGHT_KILL_VAMPIRE"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Faction armies",
+      "description": "Win one battle per faction with every unit of that faction, or use one custom battle for all of them.",
+      "achievementRefs": [
+        "WIN_ALL_TRIBAL",
+        "WIN_ALL_FARMER",
+        "WIN_ALL_MEDIEVAL",
+        "WIN_ALL_ANCIENT",
+        "WIN_ALL_VIKING",
+        "WIN_ALL_PIRATE",
+        "WIN_ALL_RENAISSANCE",
+        "WIN_ALL_SPOOKY",
+        "WIN_ALL_WILDWEST",
+        "WIN_ALL_FANTASY_GOOD",
+        "WIN_ALL_FANTASY_EVIL",
+        "WIN_ALL_LEGACY",
+        "WIN_ALL_SECRET"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Level challenges",
+      "description": "Clear the achievements that need a special army or a special result in a campaign level.",
+      "achievementRefs": [
+        "WIN_EQUAL_ARMIES",
+        "WIN_HALF_BUDGET",
+        "WIN_CLERGY",
+        "WIN_NO_DAMAGE",
+        "WIN_SINLGE_UNIT",
+        "WIN_SINLGE_REAPER",
+        "WIN_NO_DAMAGE_PROGRESSIVE",
+        "WIN_TANK",
+        "WIN_SINGLE_MUSKETEER",
+        "LOSE_STREAK"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Campaigns",
+      "description": "Finish all 12 campaigns. Aim for no defeats on the first run so each campaign counts twice.",
+      "achievementRefs": [
+        "FINISH_NO_POSSESS",
+        "FINISH_THE_INTRODUCTION",
+        "FINISH_THE_INTRODUCTION_NO_DEFEAT",
+        "FINISH_THE_ADVENTURE",
+        "FINISH_THE_ADVENTURE_NO_DEFEAT",
+        "FINISH_THE_CHALLENGE",
+        "FINISH_THE_CHALLENGE_NO_DEFEAT",
+        "FINISH_DYNASTY",
+        "FINISH_DYNASTY_NO_DEFEAT",
+        "FINISH_RENAISSANCE",
+        "FINISH_RENAISSANCE_NO_DEFEAT",
+        "FINISH_PIRATE",
+        "FINISH_PIRATE_NO_DEFEAT",
+        "FINISH_SPOOKY",
+        "FINISH_SPOOKY_NO_DEFEAT",
+        "FINISH_SIMULATION",
+        "FINISH_SIMULATION_NO_DEFEAT",
+        "FINISH_WILD_WEST",
+        "FINISH_WILD_WEST_NO_DEFEAT",
+        "FINISH_FANTASY_GOOD",
+        "FINISH_FANTASY_GOOD_NO_DEFEAT",
+        "FINISH_FANTASY_EVIL",
+        "FINISH_FANTASY_EVIL_NO_DEFEAT",
+        "FINISH_LEGACY",
+        "FINISH_LEGACY_NO_DEFEAT",
+        "FINISH_ALL",
+        "FINISH_ALL_NO_DEFEAT"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "FINISH_ALL",
+      "displayName": "Campaign Master",
+      "description": "Finish all campaigns",
+      "hidden": false,
+      "globalPercent": 2.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "with the campaigns",
+      "estMinutes": 0,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "FINISH_THE_INTRODUCTION",
+        "FINISH_THE_ADVENTURE",
+        "FINISH_THE_CHALLENGE",
+        "FINISH_DYNASTY",
+        "FINISH_RENAISSANCE",
+        "FINISH_PIRATE",
+        "FINISH_SPOOKY",
+        "FINISH_SIMULATION",
+        "FINISH_WILD_WEST",
+        "FINISH_FANTASY_GOOD",
+        "FINISH_FANTASY_EVIL",
+        "FINISH_LEGACY"
+      ],
+      "group": "campaign-total",
+      "summary": "Finish all 12 campaigns.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find every Legacy unit to open the Legacy campaign. Fantasy Good and Fantasy Evil open through hidden portals.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Finish @loc{The Introduction}, @loc{The Adventure}, @loc{The Challenge}, @loc{Dynasty}, @loc{Renaissance}, @loc{Pirate}, @loc{Spooky}, @loc{Simulation}, @loc{Wild West}, @loc{Legacy}, @loc{Fantasy Good}, and @loc{Fantasy Evil}."
+          },
+          {
+            "id": "s2",
+            "text": "If campaigns you finished long ago did not count, replay the last level of one campaign.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_INTRODUCTION",
+      "displayName": "Beginner clubber",
+      "description": "Finish The Introduction campaign",
+      "hidden": false,
+      "globalPercent": 45.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-introduction",
+      "summary": "Finish The Introduction campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Introduction}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_ADVENTURE",
+      "displayName": "Adventurer",
+      "description": "Finish The Adventure campaign",
+      "hidden": false,
+      "globalPercent": 29.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-adventure",
+      "summary": "Finish The Adventure campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Adventure}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_CHALLENGE",
+      "displayName": "More Challenging than you think",
+      "description": "Finish The Challenge campaign",
+      "hidden": false,
+      "globalPercent": 20.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "60 min",
+      "estMinutes": 60,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-challenge",
+      "summary": "Finish The Challenge campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "Budgets are tight here, so place units carefully.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Challenge}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_DYNASTY",
+      "displayName": "Kung Fu Master",
+      "description": "Finish Dynasty campaign",
+      "hidden": false,
+      "globalPercent": 17.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-dynasty",
+      "summary": "Finish the Dynasty campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Dynasty}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_RENAISSANCE",
+      "displayName": "Mona Lisa look at me!",
+      "description": "Finish Renaissance campaign",
+      "hidden": false,
+      "globalPercent": 13.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-renaissance",
+      "summary": "Finish the Renaissance campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Renaissance}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_PIRATE",
+      "displayName": "Parlay!!!",
+      "description": "Finish Pirate campaign",
+      "hidden": false,
+      "globalPercent": 13.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-pirate",
+      "summary": "Finish the Pirate campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Pirate}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_SPOOKY",
+      "displayName": "Halloween party",
+      "description": "Finish Spooky campaign",
+      "hidden": false,
+      "globalPercent": 10.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-spooky",
+      "summary": "Finish the Spooky campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Spooky}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_SIMULATION",
+      "displayName": "Improvise and win!",
+      "description": "Finish Simulation campaign",
+      "hidden": false,
+      "globalPercent": 15.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-simulation",
+      "summary": "Finish the Simulation campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "Levels have built-in hazards. Plan before you start.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Simulation}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_WILD_WEST",
+      "displayName": "Bullets in the Saloon",
+      "description": "Finish Wild West campaign",
+      "hidden": false,
+      "globalPercent": 9.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-wild-west",
+      "summary": "Finish the Wild West campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Wild West}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_LEGACY",
+      "displayName": "Thunders and bombs are awesome!",
+      "description": "Finish Legacy campaign",
+      "hidden": false,
+      "globalPercent": 5.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_LEGACY"
+      ],
+      "group": "campaign-legacy",
+      "summary": "Finish the Legacy campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find every Legacy unit to open this campaign. Several levels ask you to protect an ally. Keep your shooters from hitting that ally, especially the tank in the last level.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Legacy}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_FANTASY_GOOD",
+      "displayName": "Good always wins!",
+      "description": "Finish the Fantasy Good campaign.",
+      "hidden": true,
+      "globalPercent": 5.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-fantasy-good",
+      "summary": "Finish the Fantasy Good campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "To open this campaign, go to @loc{Medieval 1} in Sandbox. Stare at the symbol on the stone door under the natural arch until the door opens. Fly in, wait for the portal, and go through.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Fantasy Good}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_FANTASY_EVIL",
+      "displayName": "That Evil plan worked!",
+      "description": "Finish the Fantasy Evil campaign.",
+      "hidden": true,
+      "globalPercent": 4.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-fantasy-evil",
+      "summary": "Finish the Fantasy Evil campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "Open this campaign through the portal under the @loc{Spooky 1} map in Sandbox.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Fantasy Evil}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "UNLOCKED_ALL_SECRET",
+      "displayName": "Secret Agent",
+      "description": "Find all Secret Units",
+      "hidden": false,
+      "globalPercent": 16.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 hr",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Find all 39 Secret units.",
+      "guide": {
+        "kind": "collectible",
+        "context": "In @mechanic{Sandbox}, open the map named above each group and press F to fly the camera. Keep each item in view for a few seconds until the item pops. Open the three hidden maps along the way. If the achievement stays locked, revisit the map of any unit that still shows as locked.",
+        "collectibles": [
+          {
+            "id": "raptor-rider",
+            "index": 1,
+            "group": "Tribal Sandbox",
+            "name": "Raptor Rider",
+            "location": "Cave on the red side, near fallen and curved birch trees",
+            "method": "Look at the @item{human skull on a dinosaur skull} until the item pops."
+          },
+          {
+            "id": "raptor",
+            "index": 2,
+            "group": "Tribal Sandbox",
+            "name": "Raptor",
+            "location": "Campfire shrine at the bottom right of the map",
+            "method": "Look at the @item{skull} until the item pops."
+          },
+          {
+            "id": "cheerleader",
+            "index": 3,
+            "group": "Tribal 1",
+            "name": "Cheerleader",
+            "location": "North edge, just left of the line that splits red from blue",
+            "method": "Look at the @item{pom-poms on a tree stump} until the item pops."
+          },
+          {
+            "id": "wheelbarrow-dragon",
+            "index": 4,
+            "group": "Farmer 1",
+            "name": "Wheelbarrow Dragon",
+            "location": "Small group of trees on the blue side, under the biggest bush",
+            "method": "Look at the @item{dragon} until the item pops."
+          },
+          {
+            "id": "hidden-map-farmer-snow",
+            "index": 5,
+            "group": "Farmer 1",
+            "name": "Hidden map: Farmer Snow",
+            "location": "Behind the water-wheel farmhouse, beside a tall tree",
+            "method": "Look at the @item{snow globe} on the small shelf to unlock the map."
+          },
+          {
+            "id": "ice-mage",
+            "index": 6,
+            "group": "Farmer Snow",
+            "name": "Ice Mage",
+            "location": "Behind or just right of the frozen water-wheel house",
+            "method": "Look at the @item{blue item with arms} until the item pops."
+          },
+          {
+            "id": "present-elf",
+            "index": 7,
+            "group": "Farmer Snow",
+            "name": "Present Elf",
+            "location": "Upper balcony of the left house in the pair with Christmas lights, across the battlefield",
+            "method": "Look at the @item{present} until the item pops."
+          },
+          {
+            "id": "tree-giant",
+            "index": 8,
+            "group": "Medieval 1",
+            "name": "Tree Giant",
+            "location": "Far left ledge, where a small tree stands alone",
+            "method": "Look at the @item{small tree} until the item pops."
+          },
+          {
+            "id": "executioner",
+            "index": 9,
+            "group": "Medieval 1",
+            "name": "Executioner",
+            "location": "Tree stump in the woods",
+            "method": "Look at the @item{axe stuck in a tree stump} until the item pops."
+          },
+          {
+            "id": "jester",
+            "index": 10,
+            "group": "Medieval 1",
+            "name": "Jester",
+            "location": "Three barrels by a broken stone wall on the right side",
+            "method": "Look at the @item{hat in the broken middle barrel} until the item pops."
+          },
+          {
+            "id": "hidden-map-fantasy-good",
+            "index": 11,
+            "group": "Medieval 1",
+            "name": "Hidden map: Fantasy Good",
+            "location": "Underside of the map, in the gap between the two islands",
+            "method": "Look at the glowing symbol until a door opens. Fly in, wait for a portal, and fly into the portal."
+          },
+          {
+            "id": "solar-architect",
+            "index": 12,
+            "group": "Fantasy Good",
+            "name": "Solar Architect",
+            "location": "Floating island with stained glass, to the right",
+            "method": "Look at the @item{glowing sun symbol} until the item pops."
+          },
+          {
+            "id": "mace-spinner",
+            "index": 13,
+            "group": "Medieval 2",
+            "name": "Mace Spinner",
+            "location": "Inside the tall tower on the right side of the castle",
+            "method": "Look at the @item{pair of maces on the floor} until the item pops."
+          },
+          {
+            "id": "vlad",
+            "index": 14,
+            "group": "Medieval 2",
+            "name": "Vlad",
+            "location": "Forest at the bottom left, on the red side",
+            "method": "Look at the @item{man on a large wooden stake} until the item pops."
+          },
+          {
+            "id": "cavalry",
+            "index": 15,
+            "group": "Medieval 2",
+            "name": "Cavalry",
+            "location": "Top of the large root wrapped around the tallest castle tower",
+            "method": "Look at the @item{spear} until the item pops."
+          },
+          {
+            "id": "artemis",
+            "index": 16,
+            "group": "Ancient 1",
+            "name": "Artemis",
+            "location": "Top of the @loc{lighthouse}",
+            "method": "Look at the @item{bow} until the item pops."
+          },
+          {
+            "id": "the-teacher",
+            "index": 17,
+            "group": "Ancient 2",
+            "name": "The Teacher",
+            "location": "Open-roofed building just right of the red-blue line, with a thinker statue",
+            "method": "Look at the @item{sword in front of the statue} until the item pops."
+          },
+          {
+            "id": "fan-bearer",
+            "index": 18,
+            "group": "Ancient Sandbox",
+            "name": "Fan Bearer",
+            "location": "Small marble building near the stairs on the red side, behind a rose bush",
+            "method": "Look at the @item{large fan leaning on the wall} until the item pops."
+          },
+          {
+            "id": "chu-ko-nu",
+            "index": 19,
+            "group": "Ancient Sandbox",
+            "name": "Chu Ko Nu",
+            "location": "Walled courtyard on the right, behind bushes where the southern building nearly meets the wall",
+            "method": "Look at the @item{crossbow} until the item pops."
+          },
+          {
+            "id": "cupid",
+            "index": 20,
+            "group": "Ancient Sandbox",
+            "name": "Cupid",
+            "location": "Roof of the large house on the blue side, between two trees",
+            "method": "Look at the @item{heart bow} until the item pops."
+          },
+          {
+            "id": "ice-giant",
+            "index": 21,
+            "group": "Viking 1",
+            "name": "Ice Giant",
+            "location": "Wooded patch low on the blue side",
+            "method": "Look at the @item{giant skull buried in the snow} until the item pops."
+          },
+          {
+            "id": "shouter",
+            "index": 22,
+            "group": "Viking 1",
+            "name": "Shouter",
+            "location": "Under rocks on the left of the field, close to the middle of the top edge",
+            "method": "Look at the @item{iron helmet} until the item pops."
+          },
+          {
+            "id": "ullr",
+            "index": 23,
+            "group": "Viking Sandbox",
+            "name": "Ullr",
+            "location": "Small hexagonal cage building south of the red side gate",
+            "method": "Look at the @item{snow cap inside} until the item pops."
+          },
+          {
+            "id": "taekwondo",
+            "index": 24,
+            "group": "Dynasty",
+            "name": "Taekwondo",
+            "location": "Underwater reeds below the bridge right of the square hole",
+            "method": "Look at the @item{red foot} until the item pops."
+          },
+          {
+            "id": "samurai-giant",
+            "index": 25,
+            "group": "Dynasty",
+            "name": "Samurai Giant",
+            "location": "Bottom of the large square hole in the middle of the map",
+            "method": "Look at the @item{katana stuck in the rock} until the item pops."
+          },
+          {
+            "id": "lady-red-jade",
+            "index": 26,
+            "group": "Dynasty",
+            "name": "Lady Red Jade",
+            "location": "First pagoda roof directly above the front entrance, against the white wall",
+            "method": "Look at the @item{small glowing item in the crease} until the item pops."
+          },
+          {
+            "id": "sensei",
+            "index": 27,
+            "group": "Dynasty",
+            "name": "Sensei",
+            "location": "Very top of the pagoda roof",
+            "method": "Look at the @item{shuriken} until the item pops."
+          },
+          {
+            "id": "shogun",
+            "index": 28,
+            "group": "Dynasty",
+            "name": "Shogun",
+            "location": "Cliff face behind the pagoda, under a blossoming tree",
+            "method": "Look at the @item{katana stuck in the rock} until the item pops."
+          },
+          {
+            "id": "ballooner",
+            "index": 29,
+            "group": "Renaissance",
+            "name": "Ballooner",
+            "location": "High in the sky above the map",
+            "method": "Look at the @item{man hanging from a balloon} until the item pops."
+          },
+          {
+            "id": "bomb-on-a-stick",
+            "index": 30,
+            "group": "Pirate",
+            "name": "Bomb on a Stick",
+            "location": "Table on the small island at the bottom of the map",
+            "method": "Look at the @item{bomb on a stick} until the item pops."
+          },
+          {
+            "id": "clams",
+            "index": 31,
+            "group": "Pirate",
+            "name": "CLAMS",
+            "location": "Submerged cave on the left, by the front of the red-striped black ship",
+            "method": "Look at the @item{pearl with eyes in a clam} until the item pops."
+          },
+          {
+            "id": "blackbeard",
+            "index": 32,
+            "group": "Pirate",
+            "name": "Blackbeard",
+            "location": "Secret cave behind the waterfall on the mountain",
+            "method": "Look at the @item{anchors beside the skeleton} until the item pops."
+          },
+          {
+            "id": "bomb-cannon",
+            "index": 33,
+            "group": "Pirate",
+            "name": "Bomb Cannon",
+            "location": "Stone platform behind the far mountain",
+            "method": "Look at the @item{cannon} until the item pops."
+          },
+          {
+            "id": "banshee",
+            "index": 34,
+            "group": "Spooky 1",
+            "name": "Banshee",
+            "location": "Back tree inside the left fenced pumpkin area",
+            "method": "Look at the @item{spiked fan with chains} until the item pops."
+          },
+          {
+            "id": "skeleton-giant",
+            "index": 35,
+            "group": "Spooky 1",
+            "name": "Skeleton Giant",
+            "location": "Second fenced area of the graveyard on the left side",
+            "method": "Look at the @item{large skull with a red helmet} until the item pops."
+          },
+          {
+            "id": "hidden-map-fantasy-evil",
+            "index": 36,
+            "group": "Spooky 1",
+            "name": "Hidden map: Fantasy Evil",
+            "location": "Gap under the edge of the map, inside a blue tunnel",
+            "method": "Fly into the blue portal on the floor of the tunnel room."
+          },
+          {
+            "id": "infernal-whip",
+            "index": 37,
+            "group": "Fantasy Evil",
+            "name": "Infernal Whip",
+            "location": "Behind the large chained statue, inside the red swirls",
+            "method": "Look at the @item{whip} until the item pops."
+          },
+          {
+            "id": "witch",
+            "index": 38,
+            "group": "Spooky 2",
+            "name": "Witch",
+            "location": "In the air above the pumpkins, by the shrine",
+            "method": "Look at the @item{flying broom} until the item pops."
+          },
+          {
+            "id": "necromancer",
+            "index": 39,
+            "group": "Spooky 2",
+            "name": "Necromancer",
+            "location": "Under the arch on the right side",
+            "method": "Look at the @item{lantern with a ghostly flame} until the item pops."
+          },
+          {
+            "id": "gatling-gun",
+            "index": 40,
+            "group": "Wild West",
+            "name": "Gatling Gun",
+            "location": "Beneath a wooden staircase at the rear of the hotel and gun store, among boxes",
+            "method": "Look at the @item{Gatling gun} until the item pops."
+          },
+          {
+            "id": "ball-n-chain",
+            "index": 41,
+            "group": "Wild West",
+            "name": "Ball 'n' Chain",
+            "location": "Prison cart behind the sheriff building",
+            "method": "Look through the bars at the @item{ball and chain} until the item pops."
+          },
+          {
+            "id": "bank-robbers",
+            "index": 42,
+            "group": "Wild West",
+            "name": "Bank Robbers",
+            "location": "Vault behind the back wall of the @loc{bank}",
+            "method": "Put one unit in the rearmost left corner on red and a Pirate @item{Cannon} at the rear of the bank. Begin the battle in slow motion, press F on the Cannon, and shoot through the rear wall. Reset, then take the free camera through the new opening and view the safe.",
+            "note": "Flying into the bank before the wall is broken shows no safe."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "UNLOCKED_ALL_LEGACY",
+      "displayName": "Legacy campaign. Hooray!",
+      "description": "Find all hidden units in the Legacy map",
+      "hidden": false,
+      "globalPercent": 25.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Find every hidden unit on the Legacy map.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Open the @loc{Legacy} map in @mechanic{Sandbox} and press F to fly the camera. Hold the camera on each item until it shakes and vanishes. The Peasant is already unlocked. Finding all 15 units below also opens the Legacy campaign.",
+        "collectibles": [
+          {
+            "id": "blowdarter",
+            "index": 1,
+            "group": "Church area",
+            "name": "Blowdarter",
+            "location": "Graveyard facing the @loc{church} entrance",
+            "method": "Look into the open grave at the @item{blowpipe}."
+          },
+          {
+            "id": "poacher",
+            "index": 2,
+            "group": "Church area",
+            "name": "Poacher",
+            "location": "Big @loc{Poacher statue} beside the church",
+            "method": "Look at the @item{memorial plaque} under the statue."
+          },
+          {
+            "id": "pike",
+            "index": 3,
+            "group": "Church area",
+            "name": "Pike",
+            "location": "Alcove around the side of the church, past the stained-glass window",
+            "method": "Look at the large @item{pike}."
+          },
+          {
+            "id": "super-peasant",
+            "index": 4,
+            "group": "Church area",
+            "name": "Super Peasant",
+            "location": "Top of the church @loc{bell tower}",
+            "method": "Fly in through the cracked window and look down at the funnel-shaped @item{wristbands}."
+          },
+          {
+            "id": "pharaoh",
+            "index": 5,
+            "group": "Church area",
+            "name": "Pharaoh",
+            "location": "Inside the @loc{church}",
+            "method": "Fly in through the hole in the roof and look at the @item{mummy} in the open sarcophagus."
+          },
+          {
+            "id": "dark-peasant",
+            "index": 6,
+            "group": "Church area",
+            "name": "Dark Peasant",
+            "location": "Small gravestone behind the church, under a window",
+            "method": "Look at the @item{glove} on the grave."
+          },
+          {
+            "id": "super-boxer",
+            "index": 7,
+            "group": "Church area",
+            "name": "Super Boxer",
+            "location": "Raised tombstone ringed by a low hedge near the church",
+            "method": "Look at the @item{boxing gloves} in the gap in the hedge."
+          },
+          {
+            "id": "tank",
+            "index": 8,
+            "group": "Church area",
+            "name": "Tank",
+            "location": "Under four pointed trees north of the church",
+            "method": "Fly down the hole in the ground and look at the buried @item{tank}."
+          },
+          {
+            "id": "wizard",
+            "index": 9,
+            "group": "Camps and woods",
+            "name": "Wizard",
+            "location": "Dirt path from the church into the woods, past the Poacher statue",
+            "method": "Look at the @item{hat and pipe} on a large tree stump."
+          },
+          {
+            "id": "barrel-roller",
+            "index": 10,
+            "group": "Camps and woods",
+            "name": "Barrel Roller",
+            "location": "Camp with @loc{blue tents}",
+            "method": "Look at the wooden @item{barrel} beside a tent."
+          },
+          {
+            "id": "flag-bearer",
+            "index": 11,
+            "group": "Camps and woods",
+            "name": "Flag Bearer",
+            "location": "Middle of the @loc{blue tent camp}",
+            "method": "Look at the @item{flag} on its pole."
+          },
+          {
+            "id": "chariot",
+            "index": 12,
+            "group": "Camps and woods",
+            "name": "Chariot",
+            "location": "@loc{Red tent camp} across the battlefield",
+            "method": "Look at the @item{chariot}."
+          },
+          {
+            "id": "banner-bearer",
+            "index": 13,
+            "group": "Camps and woods",
+            "name": "Banner Bearer",
+            "location": "@loc{Red tent camp}, beside the chariot",
+            "method": "Look at the twin-flag @item{banner}."
+          },
+          {
+            "id": "boxer",
+            "index": 14,
+            "group": "Camps and woods",
+            "name": "Boxer",
+            "location": "Small clearing next to the red camp, ringed by four twisted trees",
+            "method": "Look at the @item{boxing gloves} in the middle."
+          },
+          {
+            "id": "thor",
+            "index": 15,
+            "group": "Camps and woods",
+            "name": "Thor",
+            "location": "Crater among stone ruins and scorched trees, marked by lightning",
+            "method": "Look at the @item{hammer} in the crater.",
+            "note": "The @warn{lightning} around the hammer does damage."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_INTRODUCTION_NO_DEFEAT",
+      "displayName": "No need of Introduction",
+      "description": "Finish The Introduction campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "same run as finishing",
+      "estMinutes": 0,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-introduction",
+      "summary": "Finish The Introduction campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Introduction} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_ADVENTURE_NO_DEFEAT",
+      "displayName": "Indiana Jones!?",
+      "description": "Finish The Adventure campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-adventure",
+      "summary": "Finish The Adventure campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Adventure} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_THE_CHALLENGE_NO_DEFEAT",
+      "displayName": "Checkmate",
+      "description": "Finish The Challenge campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-the-challenge",
+      "summary": "Finish The Challenge campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{The Challenge} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_DYNASTY_NO_DEFEAT",
+      "displayName": "Shogun Sensei",
+      "description": "Finish Dynasty campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-dynasty",
+      "summary": "Finish the Dynasty campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Dynasty} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_RENAISSANCE_NO_DEFEAT",
+      "displayName": "Da Vinci Mastermind",
+      "description": "Finish Renaissance campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-renaissance",
+      "summary": "Finish the Renaissance campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Renaissance} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_PIRATE_NO_DEFEAT",
+      "displayName": "Blackbeard on board",
+      "description": "Finish Pirate campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-pirate",
+      "summary": "Finish the Pirate campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Pirate} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_SPOOKY_NO_DEFEAT",
+      "displayName": "Not afraid of the dark!!",
+      "description": "Finish Spooky campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-spooky",
+      "summary": "Finish the Spooky campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Spooky} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_SIMULATION_NO_DEFEAT",
+      "displayName": "No terrain no problem!",
+      "description": "Finish Simulation campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-simulation",
+      "summary": "Finish the Simulation campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Simulation} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_WILD_WEST_NO_DEFEAT",
+      "displayName": "Cactus Conquest",
+      "description": "Finish Wild West campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-wild-west",
+      "summary": "Finish the Wild West campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Wild West} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_LEGACY_NO_DEFEAT",
+      "displayName": "God or General !?",
+      "description": "Finish Legacy campaign without being defeated even once",
+      "hidden": false,
+      "globalPercent": 1.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": true,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_LEGACY"
+      ],
+      "group": "campaign-legacy",
+      "summary": "Finish the Legacy campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find every Legacy unit to open this campaign. A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Legacy} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          },
+          {
+            "id": "s6",
+            "text": "Several levels ask you to protect an ally. Keep your shooters from hitting that ally, especially the tank in the last level. Ring the ally with your units.",
+            "kind": "warning"
+          },
+          {
+            "id": "s7",
+            "text": "Finish this campaign after the other campaigns if its trophy fails to appear.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_FANTASY_GOOD_NO_DEFEAT",
+      "displayName": "The Good is defeated",
+      "description": "Finish the Fantasy Good campaign with no defeats.",
+      "hidden": true,
+      "globalPercent": 1.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-fantasy-good",
+      "summary": "Finish the Fantasy Good campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "To open this campaign, go to @loc{Medieval 1} in Sandbox. Stare at the symbol on the stone door under the natural arch until the door opens. Fly in, wait for the portal, and go through. A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Fantasy Good} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_FANTASY_EVIL_NO_DEFEAT",
+      "displayName": "The Evil is defeated",
+      "description": "Finish the Fantasy Evil campaign with no defeats.",
+      "hidden": true,
+      "globalPercent": 1.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "same run as finishing",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-fantasy-evil",
+      "summary": "Finish the Fantasy Evil campaign with no defeats.",
+      "guide": {
+        "kind": "standard",
+        "context": "Open this campaign through the portal under the @loc{Spooky 1} map in Sandbox. A defeat, or ending a battle early with Tab, resets this campaign's trophies. Then replay all of its levels.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Win every level of @loc{Fantasy Evil} without a defeat. Levels can be played in any order."
+          },
+          {
+            "id": "s2",
+            "text": "If a battle is going badly, exit to the main menu before you lose. Exiting does not reset trophies."
+          },
+          {
+            "id": "s3",
+            "text": "After a win, wait a second or two before you move on."
+          },
+          {
+            "id": "s4",
+            "text": "On PC, an easy option: set @mechanic{Allow Mod Access} to Yes, turn on @mechanic{Unlock all units in campaign levels}, install the Workshop faction @item{Achievement Cheeser}, and place a few @item{OP Russians} in each level.",
+            "kind": "tip"
+          },
+          {
+            "id": "s5",
+            "text": "Leave the Bug DLC developer tools off during this run.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_ALL_NO_DEFEAT",
+      "displayName": "Bad ass Campaigner",
+      "description": "Finish all Campaigns without being defeated even once",
+      "hidden": false,
+      "globalPercent": 0.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "with the campaigns",
+      "estMinutes": 0,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "FINISH_THE_INTRODUCTION_NO_DEFEAT",
+        "FINISH_THE_ADVENTURE_NO_DEFEAT",
+        "FINISH_THE_CHALLENGE_NO_DEFEAT",
+        "FINISH_DYNASTY_NO_DEFEAT",
+        "FINISH_RENAISSANCE_NO_DEFEAT",
+        "FINISH_PIRATE_NO_DEFEAT",
+        "FINISH_SPOOKY_NO_DEFEAT",
+        "FINISH_SIMULATION_NO_DEFEAT",
+        "FINISH_WILD_WEST_NO_DEFEAT",
+        "FINISH_FANTASY_GOOD_NO_DEFEAT",
+        "FINISH_FANTASY_EVIL_NO_DEFEAT",
+        "FINISH_LEGACY_NO_DEFEAT"
+      ],
+      "group": "campaign-total",
+      "summary": "Hold a no-defeat trophy on all 12 campaigns at the same time.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Earn the trophy on @loc{The Introduction}, @loc{The Adventure}, @loc{The Challenge}, @loc{Dynasty}, @loc{Renaissance}, @loc{Pirate}, @loc{Spooky}, @loc{Simulation}, @loc{Wild West}, @loc{Legacy}, @loc{Fantasy Good}, and @loc{Fantasy Evil}."
+          },
+          {
+            "id": "s2",
+            "text": "Check the campaign menu and replay any campaign that is missing its trophy."
+          },
+          {
+            "id": "s3",
+            "text": "Replaying a cleared campaign and losing removes its trophy. Replay that whole campaign.",
+            "kind": "warning"
+          },
+          {
+            "id": "s4",
+            "text": "Do not press the button on the campaign menu that resets all progress.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "QUICKDRAW_KILL_UNIT",
+      "displayName": "You are Billy the Kid?!",
+      "description": "Kill 100 units in possession with Quick Draw",
+      "hidden": false,
+      "globalPercent": 7.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 100 units while possessing a Quick Draw.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put a @item{Quick Draw} on red and many @enemy{Healers} on blue."
+          },
+          {
+            "id": "s2",
+            "text": "Start the battle, aim at the Quick Draw, and press F to possess the unit."
+          },
+          {
+            "id": "s3",
+            "text": "Shoot the Healers. Repeat the battle until the achievement unlocks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "CATAPULT_KILL_UNIT",
+      "displayName": "Stone away!!!",
+      "description": "Kill 10 units with Catapult with one Stone",
+      "hidden": false,
+      "globalPercent": 31.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 10 units with a single Catapult stone.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put a @item{Catapult} on red."
+          },
+          {
+            "id": "s2",
+            "text": "Pack many @enemy{Halflings} tightly together on blue and start the battle."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FLY_UNIT",
+      "displayName": "Make them fly!!",
+      "description": "Shoot 100 units and make them fly with Balloon Archer",
+      "hidden": false,
+      "globalPercent": 11.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Make 100 units fly by shooting them with Balloon Archers.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put about 100 @item{Balloon Archers} on red."
+          },
+          {
+            "id": "s2",
+            "text": "Put at least 100 light units, such as @enemy{Squires}, on blue and start the battle."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "CLUBBER_KILL_UNIT",
+      "displayName": "Baseballer",
+      "description": "Kill 20 units with Clubber",
+      "hidden": false,
+      "globalPercent": 58.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 20 units with Clubbers.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open @mechanic{Sandbox}."
+          },
+          {
+            "id": "s2",
+            "text": "Put a @item{Clubber} on red and plenty of @enemy{Healers} on blue."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle, aim at the Clubber, press F to possess the Clubber, and kill 20 Healers."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_SINLGE_REAPER",
+      "displayName": "Reaper Creeper",
+      "description": "Pass 20 levels with only one Reaper",
+      "hidden": false,
+      "globalPercent": 4.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Pass 20 levels using only one Reaper.",
+      "guide": {
+        "kind": "standard",
+        "context": "Reaper Creeper Cheeser wins also count toward Lone Ranger and Catch me if you can.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay."
+          },
+          {
+            "id": "s2",
+            "text": "Install the four-level Workshop campaign @item{Reaper Creeper Cheeser} and play it at least five times."
+          },
+          {
+            "id": "s3",
+            "text": "Without downloads, replay @loc{The Smallest Army} in @loc{The Adventure} with one Reaper, or keep winning new levels of @loc{The Adventure}, such as @loc{Big Confusion}, @loc{Gotta Go Fast}, and @loc{Tower Defence}.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "HWACHA_KILL_MAMMOTH",
+      "displayName": "Arrows from the cart",
+      "description": "Kill 20 Mammoths with Hwacha",
+      "hidden": false,
+      "globalPercent": 7.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 20 Mammoths with Hwacha.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put @item{Hwacha} units on red."
+          },
+          {
+            "id": "s2",
+            "text": "Line up @enemy{Mammoths} on blue and start the battle. Repeat until 20 Mammoths have died."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "TREEGIANT_KILL_UNIT",
+      "displayName": "Timbeeeeeer!!!",
+      "description": "Kill 10 units with Tree Giant with one stroke",
+      "hidden": false,
+      "globalPercent": 11.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_SECRET"
+      ],
+      "group": "sandbox",
+      "summary": "Kill 10 units with a single Tree Giant swing.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find the Tree Giant on @loc{Medieval 1} first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put a @item{Tree Giant} on red."
+          },
+          {
+            "id": "s2",
+            "text": "Pack many @enemy{Halflings} tightly together on blue and start the battle."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_NO_DAMAGE_PROGRESSIVE",
+      "displayName": "Catch me if you can!",
+      "description": "Win 25 battles without fighting",
+      "hidden": false,
+      "globalPercent": 9.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Win 25 battles without fighting.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Reaper's tentacles do not count as fighting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Install the Workshop campaign @item{Reaper Creeper Cheeser}."
+          },
+          {
+            "id": "s2",
+            "text": "Play the four levels with one @item{Reaper}, about seven times through."
+          },
+          {
+            "id": "s3",
+            "text": "Another way: repeat the Peacemaker method 25 times.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "LOSE_STREAK",
+      "displayName": "HAHAHAHA!!!",
+      "description": "Lose at same battle 10 times in a row",
+      "hidden": false,
+      "globalPercent": 27.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Lose one battle 10 times back to back.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open @loc{Star Formation} in the @loc{Renaissance} campaign."
+          },
+          {
+            "id": "s2",
+            "text": "Place one weak unit, such as a @item{Farmer}, and lose."
+          },
+          {
+            "id": "s3",
+            "text": "Restart the same battle and lose until the achievement unlocks."
+          },
+          {
+            "id": "s4",
+            "text": "Do not do this inside a campaign that holds a no-defeat trophy you want to keep.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_SINLGE_UNIT",
+      "displayName": "Lone Ranger",
+      "description": "Win 10 Battles with only one unit",
+      "hidden": false,
+      "globalPercent": 37.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Win 10 battles using a one-unit army.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay."
+          },
+          {
+            "id": "s2",
+            "text": "In @loc{The Adventure}, using a single @item{Reaper} each time, win @loc{Hay and Pitchfork}, @loc{Nothing to See Here}, @loc{The Smallest Army}, @loc{All the Bones}, and @loc{The Tiniest Attack}."
+          },
+          {
+            "id": "s3",
+            "text": "Then win @loc{Honouring Their Champion}, @loc{Absolutely Not Ambush}, @loc{Hiding Barrows}, @loc{Still Nothing to See Here}, and @loc{Death from Above}."
+          },
+          {
+            "id": "s4",
+            "text": "Or play the four-level Workshop campaign @item{Reaper Creeper Cheeser} three times.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "KNIGHT_KILL_VAMPIRE",
+      "displayName": "Castlevanic!",
+      "description": "Kill 100 vampires while possesing a Knight unit",
+      "hidden": false,
+      "globalPercent": 2.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 100 vampires while possessing a Knight.",
+      "guide": {
+        "kind": "standard",
+        "context": "Kills add up across battles.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put one @item{Knight} and about 30 @item{Healers} on red. If you have found them, add @item{Cheerleaders} and @item{Banner Bearers} for extra power."
+          },
+          {
+            "id": "s2",
+            "text": "Put many @enemy{Vampires} on blue."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle, press F on the Knight, and attack nonstop. Repeat until 100 vampires have died."
+          },
+          {
+            "id": "s4",
+            "text": "Swinging the shield works better than swinging the sword.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_TANK",
+      "displayName": "Tank you",
+      "description": "Win a campaign battle in less than 10 second with a single tank",
+      "hidden": false,
+      "globalPercent": 2.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_LEGACY"
+      ],
+      "group": "level-challenges",
+      "summary": "Win a campaign battle in under 10 seconds with a single Tank.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find the Tank on the @loc{Legacy} map first. A custom battle does not count. Retry until the win takes under 10 seconds.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay."
+          },
+          {
+            "id": "s2",
+            "text": "Open @loc{All the Potions} in @loc{The Adventure} and place one @item{Tank} halfway across the bridge."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle, press F on the Tank, shoot one end of the @enemy{Potionseller} line, then drive over the others."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: play the Workshop campaign @item{Tank you - Clergy Achievement} from the campaign list, not the battle list.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "TWISTED_TWISTER",
+      "displayName": "Twisted twister",
+      "description": "Make a Tornado with combining units from Secret faction",
+      "hidden": false,
+      "globalPercent": 15.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_SECRET"
+      ],
+      "group": "sandbox",
+      "summary": "Create a tornado by combining units from the Secret faction.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find the Mace Spinner on @loc{Medieval 2} and the Cheerleader on @loc{Tribal 1} first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put one @item{Mace Spinner} and at least six @item{Cheerleaders} on red."
+          },
+          {
+            "id": "s2",
+            "text": "Put some @enemy{Clubbers} on blue and start. The Mace Spinner turns into a tornado when it attacks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_NO_DAMAGE",
+      "displayName": "Peacemaker",
+      "description": "Finish a level without doing any damage",
+      "hidden": false,
+      "globalPercent": 51.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Complete a level while your army deals no damage.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open @loc{Oh No, Run Away} in @loc{The Adventure} and place a melee unit."
+          },
+          {
+            "id": "s2",
+            "text": "Start the battle, possess the unit with F, and chase the @enemy{Bards} off to their deaths without hitting them."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "KILL_GODS",
+      "displayName": "Superior God",
+      "description": "Kill Zeus with Thor (or vice versa)",
+      "hidden": false,
+      "globalPercent": 9.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_LEGACY"
+      ],
+      "group": "sandbox",
+      "summary": "Defeat Zeus with Thor, or Thor with Zeus.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find Thor on the @loc{Legacy} map first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put @item{Zeus} on one side and @item{Thor} on the other, then start the battle."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_CLERGY",
+      "displayName": "Clergy",
+      "description": "Finish a level with 10+ Healers",
+      "hidden": false,
+      "globalPercent": 10.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Finish a level with at least 10 Healers on the field.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open @loc{The Smallest Army} in @loc{The Adventure}."
+          },
+          {
+            "id": "s2",
+            "text": "Place ten @item{Healers} far away from one @item{Knight}, then win."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_EQUAL_ARMIES",
+      "displayName": "Mirror match",
+      "description": "Win a level with the same army as your opponent",
+      "hidden": false,
+      "globalPercent": 38.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Win a level with an army that copies the enemy army in troop types and troop counts.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open @loc{Clubs}, the first level of @loc{The Introduction}."
+          },
+          {
+            "id": "s2",
+            "text": "Spread six @item{Clubbers} in a row, start the battle, and win."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FINISH_NO_POSSESS",
+      "displayName": "Tactician",
+      "description": "Beat a campaign without possessing a unit",
+      "hidden": false,
+      "globalPercent": 11.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "during The Introduction",
+      "estMinutes": 0,
+      "stage": 5,
+      "confidence": "verified",
+      "group": "campaign-introduction",
+      "summary": "Finish a campaign without possessing a unit.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use an official campaign. If you possess a unit by mistake, play the campaign through again without possession.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Play every level of @loc{The Introduction}."
+          },
+          {
+            "id": "s2",
+            "text": "Never press F during a battle.",
+            "kind": "warning"
+          },
+          {
+            "id": "s3",
+            "text": "Unbind F in the controls so you cannot press the key by accident, then bind the key again afterward.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_TRIBAL",
+      "displayName": "Tribal Trial",
+      "description": "Win a battle with each tribal unit",
+      "hidden": false,
+      "globalPercent": 1.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Tribal unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 3,330 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Clubber}, @item{Protector}, @item{Spear Thrower}, @item{Stoner}, @item{Bone Mage}, @item{Chieftain}, and @item{Mammoth}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_FARMER",
+      "displayName": "Funky Farmer",
+      "description": "Win a battle with each farmer unit",
+      "hidden": false,
+      "globalPercent": 2.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Farmer unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 3,310 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Halfling}, @item{Farmer}, @item{Haybaler}, @item{Potionseller}, @item{Harvester}, @item{Wheelbarrow}, and @item{Scarecrow}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_MEDIEVAL",
+      "displayName": "Madly Medieval ",
+      "description": "Win a battle with each medieval unit",
+      "hidden": false,
+      "globalPercent": 1.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Medieval unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 3,630 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Bard}, @item{Squire}, @item{Archer}, @item{Healer}, @item{Knight}, @item{Catapult}, and @item{King}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_ANCIENT",
+      "displayName": "Ancient Aspiration",
+      "description": "Win a battle with each ancient unit",
+      "hidden": false,
+      "globalPercent": 1.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Ancient unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 5,200 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Shield Bearer}, @item{Sarissa}, @item{Hoplite}, @item{Snake Archer}, @item{Ballista}, @item{Minotaur}, and @item{Zeus}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_VIKING",
+      "displayName": "Viking Valor",
+      "description": "Win a battle with each viking unit",
+      "hidden": false,
+      "globalPercent": 1.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Viking unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 3,720 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Headbutter}, @item{Ice Archer}, @item{Brawler}, @item{Berserker}, @item{Valkyrie}, @item{Longship}, and @item{Jarl}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_PIRATE",
+      "displayName": "Peculiar Pirate",
+      "description": "Win a battle with each pirate unit",
+      "hidden": false,
+      "globalPercent": 1.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Pirate unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 5,810 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Flintlock}, @item{Blunderbuss}, @item{Bomb Thrower}, @item{Harpooner}, @item{Cannon}, @item{Captain}, and @item{Pirate Queen}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_RENAISSANCE",
+      "displayName": "Renaissance Ranger",
+      "description": "Win a battle with each renaissance unit",
+      "hidden": false,
+      "globalPercent": 1.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Renaissance unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 6,050 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Painter}, @item{Fencer}, @item{Balloon Archer}, @item{Musketeer}, @item{Halberd}, @item{Jouster}, and @item{Da Vinci Tank}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_SPOOKY",
+      "displayName": "Spooky Scary Skeletons",
+      "description": "Win a battle with each spooky unit",
+      "hidden": false,
+      "globalPercent": 1.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Spooky unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 5,160 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Skeleton Warrior}, @item{Skeleton Archer}, @item{Candlehead}, @item{Vampire}, @item{Pumpkin Catapult}, @item{Swordcaster}, and @item{Reaper}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_WILDWEST",
+      "displayName": "Wildly Western",
+      "description": "Win a battle with each wild west unit",
+      "hidden": false,
+      "globalPercent": 1.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Wild West unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 5,160 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Dynamite Thrower}, @item{Miner}, @item{Cactus}, @item{Gunslinger}, @item{Lasso}, @item{Deadeye}, and @item{Quick Draw}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_LEGACY",
+      "displayName": "Lasting Legacy",
+      "description": "Win a battle with each legacy unit",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_LEGACY"
+      ],
+      "group": "faction-armies",
+      "summary": "Win a battle with every Legacy unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find all Legacy units first. One of each costs 20,024,018 gold, more than any official level allows, so a custom battle with a large budget is needed.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Install the Workshop battle @item{Achievement 1 win a battle with each unit}."
+          },
+          {
+            "id": "s2",
+            "text": "Play the battle from Custom Content, choose the red side, and win."
+          },
+          {
+            "id": "s3",
+            "text": "If the achievement stays locked, play the Legacy level of the Workshop campaign @item{Poor Healer}.",
+            "kind": "tip"
+          },
+          {
+            "id": "s4",
+            "text": "To build your own battle, give red a very large budget and place one of each: @item{Peasant}, @item{Banner Bearer}, @item{Poacher}, @item{Blowdarter}, @item{Pike}, @item{Barrel Roller}, @item{Boxer}, @item{Flag Bearer}, @item{Pharaoh}, @item{Wizard}, @item{Chariot}, @item{Thor}, @item{Tank}, @item{Super Boxer}, @item{Dark Peasant}, and @item{Super Peasant}.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_FANTASY_GOOD",
+      "displayName": "Honorary Angel",
+      "description": "Win a battle with every unit of the Fantasy Good faction.",
+      "hidden": true,
+      "globalPercent": 1.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Fantasy Good unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Unlock this faction first through the hidden portal on @loc{Medieval 1}. Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 7,700 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Devout Gauntlet}, @item{Celestial Aegis}, @item{Radiant Glaive}, @item{Righteous Paladin}, @item{Divine Arbiter}, @item{Sacred Elephant}, and @item{Chronomancer}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_FANTASY_EVIL",
+      "displayName": "Evil spelled backwards",
+      "description": "Win a battle with every unit of the Fantasy Evil faction.",
+      "hidden": true,
+      "globalPercent": 1.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "group": "faction-armies",
+      "summary": "Win a battle with every Fantasy Evil unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Unlock this faction first through the hidden portal on @loc{Spooky 1}. Use a campaign level or a custom battle. When you build the army yourself, field only this faction.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay. Pick a level with at least 7,700 gold."
+          },
+          {
+            "id": "s2",
+            "text": "Place one of each: @item{Shadow Walker}, @item{Exiled Sentinel}, @item{Mad Mechanic}, @item{Void Cultist}, @item{Tempest Lich}, @item{Death Bringer}, and @item{Void Monarch}."
+          },
+          {
+            "id": "s3",
+            "text": "Start the battle and win."
+          },
+          {
+            "id": "s4",
+            "text": "Shortcut: after unlocking all hidden units, install the Workshop battle @item{Achievement 1 win a battle with each unit}. Play it from Custom Content as the red side to earn every faction achievement at once.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_ALL_SECRET",
+      "displayName": "Secret Shenanigans",
+      "description": "Win a battle with each secret unit",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_SECRET"
+      ],
+      "group": "faction-armies",
+      "summary": "Win a battle with every Secret unit in your army.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find every Secret unit first. One of each costs 57,570 gold, more than any official level allows, so a custom battle with a large budget is needed.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Install the Workshop battle @item{Achievement 1 win a battle with each unit}."
+          },
+          {
+            "id": "s2",
+            "text": "Play the battle from Custom Content, choose the red side, and win."
+          },
+          {
+            "id": "s3",
+            "text": "To build your own battle, give red a large budget and place one of every unit in the Secret faction tab.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FLY_MAMMOTH",
+      "displayName": "Fly Dumbo!!",
+      "description": "Shoot a Mammoth with Baloon Archers and make him fly",
+      "hidden": false,
+      "globalPercent": 8.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Lift a Mammoth off the ground with Balloon Archers.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put about 80 @item{Balloon Archers} against one @enemy{Mammoth}."
+          },
+          {
+            "id": "s2",
+            "text": "Add Healers beside the Mammoth if the Mammoth dies before lifting off.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_HALF_BUDGET",
+      "displayName": "Accountant",
+      "description": "Win a level with only half of the gold given or less",
+      "hidden": false,
+      "globalPercent": 28.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Win a level while spending no more than half of the gold budget.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Open the @loc{Hello} level in @loc{The Introduction}."
+          },
+          {
+            "id": "s2",
+            "text": "Place only two @item{Bone Mages} and win."
+          },
+          {
+            "id": "s3",
+            "text": "Possess a Bone Mage with F if the fight is hard.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FREEZE_ICE_GIANT",
+      "displayName": "Ice to meet you",
+      "description": "Freeze an ice giant to death",
+      "hidden": false,
+      "globalPercent": 4.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNLOCKED_ALL_SECRET"
+      ],
+      "group": "sandbox",
+      "summary": "Freeze an Ice Giant to death.",
+      "guide": {
+        "kind": "standard",
+        "context": "Find the Ice Giant on @loc{Viking 1} first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put one @enemy{Ice Giant} on blue."
+          },
+          {
+            "id": "s2",
+            "text": "Put about 70 @item{Ice Archers} on red and let the arrows freeze the giant."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ZEUS_KILL_UNITS",
+      "displayName": "Zip Zap!",
+      "description": "Kill 20 units with Zeus in one set of attack",
+      "hidden": false,
+      "globalPercent": 24.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "group": "sandbox",
+      "summary": "Kill 20 units with a single Zeus attack.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @mechanic{Sandbox}, put @item{Zeus} on red."
+          },
+          {
+            "id": "s2",
+            "text": "Put a long line of weak units, such as @enemy{Halflings}, on blue directly facing Zeus."
+          },
+          {
+            "id": "s3",
+            "text": "Use a triple line and restart if fewer than 20 units die.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WIN_SINGLE_MUSKETEER",
+      "displayName": "Master Musketeer ",
+      "description": "Win 20 campaign battles with a single musketeer",
+      "hidden": false,
+      "globalPercent": 4.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "group": "level-challenges",
+      "summary": "Win 20 campaign battles using a lone Musketeer each time.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn on @mechanic{Unlock all units in campaign levels} under Settings > Gameplay."
+          },
+          {
+            "id": "s2",
+            "text": "Open @loc{Final Destination: Bonemage} in @loc{The Adventure}."
+          },
+          {
+            "id": "s3",
+            "text": "Place one @item{Musketeer} directly across from the @enemy{Bone Mage}. The shot lands before the mage attacks."
+          },
+          {
+            "id": "s4",
+            "text": "After each win, reselect the level from the mission selector at the top right. Win 20 times."
+          },
+          {
+            "id": "s5",
+            "text": "Shortcut: replay the Workshop campaign @item{Master Musketeer Achievement} until the achievement unlocks.",
+            "kind": "tip"
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "UNLOCKED_ALL_LEGACY",
+    "UNLOCKED_ALL_SECRET",
+    "CLUBBER_KILL_UNIT",
+    "CATAPULT_KILL_UNIT",
+    "TREEGIANT_KILL_UNIT",
+    "HWACHA_KILL_MAMMOTH",
+    "ZEUS_KILL_UNITS",
+    "KILL_GODS",
+    "TWISTED_TWISTER",
+    "FLY_UNIT",
+    "FLY_MAMMOTH",
+    "FREEZE_ICE_GIANT",
+    "QUICKDRAW_KILL_UNIT",
+    "KNIGHT_KILL_VAMPIRE",
+    "WIN_ALL_TRIBAL",
+    "WIN_ALL_FARMER",
+    "WIN_ALL_MEDIEVAL",
+    "WIN_ALL_ANCIENT",
+    "WIN_ALL_VIKING",
+    "WIN_ALL_RENAISSANCE",
+    "WIN_ALL_PIRATE",
+    "WIN_ALL_SPOOKY",
+    "WIN_ALL_WILDWEST",
+    "WIN_ALL_FANTASY_GOOD",
+    "WIN_ALL_FANTASY_EVIL",
+    "WIN_ALL_LEGACY",
+    "WIN_ALL_SECRET",
+    "WIN_EQUAL_ARMIES",
+    "WIN_HALF_BUDGET",
+    "WIN_CLERGY",
+    "WIN_NO_DAMAGE",
+    "WIN_SINLGE_UNIT",
+    "WIN_SINLGE_REAPER",
+    "WIN_NO_DAMAGE_PROGRESSIVE",
+    "WIN_TANK",
+    "WIN_SINGLE_MUSKETEER",
+    "LOSE_STREAK",
+    "FINISH_NO_POSSESS",
+    "FINISH_THE_INTRODUCTION",
+    "FINISH_THE_INTRODUCTION_NO_DEFEAT",
+    "FINISH_THE_ADVENTURE",
+    "FINISH_THE_ADVENTURE_NO_DEFEAT",
+    "FINISH_THE_CHALLENGE",
+    "FINISH_THE_CHALLENGE_NO_DEFEAT",
+    "FINISH_DYNASTY",
+    "FINISH_DYNASTY_NO_DEFEAT",
+    "FINISH_RENAISSANCE",
+    "FINISH_RENAISSANCE_NO_DEFEAT",
+    "FINISH_PIRATE",
+    "FINISH_PIRATE_NO_DEFEAT",
+    "FINISH_SPOOKY",
+    "FINISH_SPOOKY_NO_DEFEAT",
+    "FINISH_SIMULATION",
+    "FINISH_SIMULATION_NO_DEFEAT",
+    "FINISH_WILD_WEST",
+    "FINISH_WILD_WEST_NO_DEFEAT",
+    "FINISH_FANTASY_GOOD",
+    "FINISH_FANTASY_GOOD_NO_DEFEAT",
+    "FINISH_FANTASY_EVIL",
+    "FINISH_FANTASY_EVIL_NO_DEFEAT",
+    "FINISH_LEGACY",
+    "FINISH_LEGACY_NO_DEFEAT",
+    "FINISH_ALL",
+    "FINISH_ALL_NO_DEFEAT"
+  ]
+}

@@ -1,0 +1,1928 @@
+{
+  "game": {
+    "appid": 1129580,
+    "slug": "medieval-dynasty",
+    "title": "Medieval Dynasty",
+    "version": "1.0",
+    "lastPatchChecked": "2026-11-23",
+    "estTotalHours": 70,
+    "difficultyRating": 3,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-11-28"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Settle in",
+      "description": "Start a single-player game on The Valley, since some achievements cannot be earned on The Oxbow. Build your first house, then collect the quick ones: stealing, drinking, dirt, stumps and a tour of all ten villages.",
+      "achievementRefs": [
+        "ACH_MD_HOUSE",
+        "ACH_MD_DEV_HERMITAGE",
+        "ACH_MD_DEV_CAMP",
+        "ACH_MD_DRUNK",
+        "ACH_MD_CAUGHTSTEAL",
+        "ACH_MD_THIEF",
+        "ACH_MD_CAUGHTSTEAL50",
+        "ACH_MD_EXPLORE",
+        "ACH_MD_DIRTY",
+        "ACH_MD_DIE",
+        "ACH_MD_STUMPS",
+        "ACH_MD_DEV_SMALLFARM"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Family, fields and hunting",
+      "description": "Grow the settlement to Hamlet, recruit a villager, marry, have a child and finish the one-off challenges. Start Uniegost's story early and keep it moving, because it fails for good if left too long. Make a manual save before talking to Wolrad a second time in Uniegost's Story IV.",
+      "achievementRefs": [
+        "ACH_MD_REST",
+        "ACH_MD_FIRSTWORKER",
+        "ACH_MD_DEV_FARM",
+        "ACH_MD_HARVEST",
+        "ACH_MD_DEV_HAMLET",
+        "ACH_MD_LOVE",
+        "ACH_MD_FIRSTBORN",
+        "ACH_MD_WINTEREXPERT",
+        "ACH_MD_HUNT",
+        "ACH_MD_HEDGEHOG",
+        "ACH_MD_ARCHER",
+        "ACH_MD_STATUSES",
+        "ACH_MD_MISSIONIMPROBABLE",
+        "ACH_MD_MOUNT",
+        "ACH_MD_MAINQUEST"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Village growth and long grinds",
+      "description": "Progress the chapters to raise your highest development stage, fill the village with 50 inhabitants, level all six skills, mine every cave and finish 100 side quests.",
+      "achievementRefs": [
+        "ACH_MD_DEV_SETTLEMENT",
+        "ACH_MD_DEV_VILLAGE",
+        "ACH_MD_GIFTS",
+        "ACH_MD_MINES",
+        "ACH_MD_SURVIVAL",
+        "ACH_MD_PRODUCTION",
+        "ACH_MD_EXTRACTION",
+        "ACH_MD_FARMING",
+        "ACH_MD_HUNTING",
+        "ACH_MD_DIPLOMACY",
+        "ACH_MD_DEV_TOWN",
+        "ACH_MD_DEV_CITY",
+        "ACH_MD_NPC_COUNT",
+        "ACH_MD_SIDEQUESTS",
+        "ACH_MD_DEBT"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Wealth and the heir",
+      "description": "Build up a million coins, then hand the dynasty to your child once they turn 18.",
+      "achievementRefs": [
+        "ACH_MD_MONEY",
+        "ACH_MD_DYNASTYCONT"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_MD_LOVE",
+      "displayName": "M'Lady",
+      "description": "Have a Wife.",
+      "hidden": false,
+      "globalPercent": 31.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "2 h",
+      "estMinutes": 120,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Marry a wife.",
+      "guide": {
+        "kind": "standard",
+        "context": "Pick someone aged 18 or older, no more than 10 years apart from you. Have a house ready, because she moves in at once.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Talk to an unmarried female villager or newcomer and choose @mechanic{Romance}."
+          },
+          {
+            "id": "s2",
+            "text": "Quicksave with F5, then learn whether she is a Snob, Busy Bee, Free Spirit or Romantic. Pick lines that suit her, and reload with F9 after a bad reaction."
+          },
+          {
+            "id": "s3",
+            "text": "Raise her affection by flirting and giving gifts."
+          },
+          {
+            "id": "s4",
+            "text": "Propose at about 95% affection. The achievement unlocks during the wedding cutscene."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_FIRSTBORN",
+      "displayName": "Firstborn",
+      "description": "Have an Heir.",
+      "hidden": false,
+      "globalPercent": 23.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 seasons",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_LOVE"
+      ],
+      "summary": "Have a child with your wife.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Talk to your wife, choose @mechanic{Romance} and suggest having a child."
+          },
+          {
+            "id": "s2",
+            "text": "If she asks to meet at home after 7 PM, talk to her again that evening and pick the same option. A pregnancy symbol then appears next to her name in the population list."
+          },
+          {
+            "id": "s3",
+            "text": "Wait three seasons. The child is born in the fourth, and the achievement unlocks when you wake up."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DYNASTYCONT",
+      "displayName": "The Dynasty Continues",
+      "description": "Play as an Heir.",
+      "hidden": false,
+      "globalPercent": 0.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "18 in-game years",
+      "estMinutes": 600,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_FIRSTBORN"
+      ],
+      "summary": "Take over as your heir.",
+      "guide": {
+        "kind": "standard",
+        "context": "The switch is permanent, so make a manual save first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep your wife's affection up with gifts or family quests. If it drops too low, she can leave and take the child."
+          },
+          {
+            "id": "s2",
+            "text": "Wait until your child turns 18. Setting the season length to one day makes this much faster."
+          },
+          {
+            "id": "s3",
+            "text": "Ask your grown child to take over, or die while your child is at least 18."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_MONEY",
+      "displayName": "Show me the money!",
+      "description": "Have 1000000 Coins.",
+      "hidden": false,
+      "globalPercent": 1.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "10+ h",
+      "estMinutes": 900,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Have 1,000,000 coins.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Make goods that sell well, such as mead and flax products, and sell surplus farm animals."
+          },
+          {
+            "id": "s2",
+            "text": "Sell goods to traders yourself for the best price. Each trader has limited coins, which reset every season, so spread sales between several."
+          },
+          {
+            "id": "s3",
+            "text": "Build @mechanic{Market Stalls} and assign sellers for passive income. They pay about half an item's value."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_MAINQUEST",
+      "displayName": "Closure",
+      "description": "Finish the main quest.",
+      "hidden": false,
+      "globalPercent": 12.4,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "across playthrough",
+      "estMinutes": 240,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "lockoutStage": 3,
+      "summary": "Complete Uniegost's Story from part I to part VII.",
+      "guide": {
+        "kind": "standard",
+        "context": "Play single player on @loc{The Valley}. @warn{This story fails for good if left too long.} The first part must be done within 18 in-game years of starting a new game, so keep the whole chain moving. Some parts appear only after a season or longer. @mechanic{Dobroniega's Story} fails if unfinished when you decide Uniegost's fate, so complete it first. Make a save before that talk.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "@mechanic{Part I}: after building your first house, talk to @npc{Dobroniega} in @loc{Gostovia} and take the ale to @npc{Uniegost}. Return the next day and talk to him again. Visit @npc{Sambor} in the northeast of the map and dig 5 clay. Give him the clay, then go back to Gostovia and talk to Uniegost."
+          },
+          {
+            "id": "s2",
+            "text": "@mechanic{Part II}: win the riddle game of @npc{Ida} in @loc{Borowo} with the answers Silence, Fire and Cloud to get Uniegost's scythe. Take it to him."
+          },
+          {
+            "id": "s3",
+            "text": "@mechanic{Part III}: talk to Sambor, find the man hidden behind the hill by his hut and ask him to leave. Talk to Sambor again. Come back the next day and talk to him to get his parcel."
+          },
+          {
+            "id": "s4",
+            "text": "@mechanic{Part IV}: take the parcel to @npc{Wolrad} in @loc{Tutki}. He asks for 1,000 logs. To skip them, talk to him again at once. @warn{For LumberJACKED, talk to him again only when you carry all 1,000 logs.}"
+          },
+          {
+            "id": "s5",
+            "text": "After the log request is settled, see @npc{Amanda}. Kill the cow, or spare it and bring her 30 meat for a bigger reward. Then report to Wolrad and to Uniegost."
+          },
+          {
+            "id": "s6",
+            "text": "@mechanic{Part V}: give Sambor 20 each of beetroot, onion, cabbage and carrot. In @loc{Hornica}, find @npc{Kestrel} lying in a house northeast of the tavern and give her a @item{Potion of Sobriety}. Herbalists in @loc{Baranica} and @loc{Rolnica} sell it."
+          },
+          {
+            "id": "s7",
+            "text": "@mechanic{Part VI}: find @npc{Dyter's} camp outside Hornica and talk to him. Report to Kestrel, then visit @npc{Domagoj} in @loc{Jezerica}. Complete @mechanic{Angler Without a Cause} to recover his crossbow from @npc{Ada} in @loc{Borowo}. Bring Kestrel 500 coins, 20 dried meat and a filled waterskin."
+          },
+          {
+            "id": "s8",
+            "text": "@mechanic{Part VII}: talk to Dyter, then confront Uniegost in Gostovia. Either exile or execution completes the story."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_SIDEQUESTS",
+      "displayName": "A helping hand",
+      "description": "Complete 100 side quests.",
+      "hidden": false,
+      "globalPercent": 5.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "across playthrough",
+      "estMinutes": 900,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Complete 100 side quests in one save.",
+      "guide": {
+        "kind": "standard",
+        "context": "Chapters and story quests do not count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Each season, accept the new side quests marked with exclamation marks."
+          },
+          {
+            "id": "s2",
+            "text": "Finish each one before the season ends. An unfinished quest fails and costs reputation."
+          },
+          {
+            "id": "s3",
+            "text": "Stock items that are often requested, like wool, iron ore, a recurve bow, or hammers made of wood and copper, to hand them in at once."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_NPC_COUNT",
+      "displayName": "Village Manager",
+      "description": "Have at least 50 inhabitants.",
+      "hidden": false,
+      "globalPercent": 10.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "across playthrough",
+      "estMinutes": 360,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_FIRSTWORKER"
+      ],
+      "summary": "Have at least 50 inhabitants in your village.",
+      "guide": {
+        "kind": "standard",
+        "context": "Keep the reputation gain setting at 100%, because changing it can raise the number of people needed. If 50 does not unlock it, add one more.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Earn @mechanic{Dynasty Reputation} from chapters and side quests so you can recruit more people."
+          },
+          {
+            "id": "s2",
+            "text": "Build enough houses. Each takes one man, one woman and their children."
+          },
+          {
+            "id": "s3",
+            "text": "Keep food, water and wood stocked, then recruit villagers and let families have babies until you pass 50."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEBT",
+      "displayName": "I will pay next month, I swear",
+      "description": "Have a tax debt of at least 5000 coins.",
+      "hidden": false,
+      "globalPercent": 2.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1-2 in-game years",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Owe at least 5,000 coins in tax debt.",
+      "guide": {
+        "kind": "standard",
+        "context": "A 0% tax setting blocks this; a higher one builds debt faster. Debt costs reputation each season, and the game ends at -10,000 reputation.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Make a manual save."
+          },
+          {
+            "id": "s2",
+            "text": "Ignore the spring tax quest. Unpaid tax becomes debt when spring ends."
+          },
+          {
+            "id": "s3",
+            "text": "Check the amount in brackets under @mechanic{Taxes} in the Management tab. Keep skipping payments until it reaches 5,000, then reload your save if you want to undo the debt."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_THIEF",
+      "displayName": "Must have been the wind",
+      "description": "Sell 50 of the stolen goods during one dynasty.",
+      "hidden": false,
+      "globalPercent": 5.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Sell 50 stolen items in one dynasty.",
+      "guide": {
+        "kind": "standard",
+        "context": "Stolen items show in red. Traders refuse goods stolen from their own village.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Take items with a red @mechanic{Steal} prompt, preferably while nobody is watching."
+          },
+          {
+            "id": "s2",
+            "text": "Sell them in a different village, for example steal in @loc{Gostovia} and sell in @loc{Borowo} across the river. Sell them one at a time instead of in stacks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_CAUGHTSTEAL",
+      "displayName": "It wasn't me!",
+      "description": "Get caught stealing for the first time.",
+      "hidden": false,
+      "globalPercent": 28.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Get caught stealing once.",
+      "guide": {
+        "kind": "standard",
+        "context": "Quicksave with F5 first if you want to reload and undo the reputation loss.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Take an item with a red @mechanic{Steal} prompt while a villager is looking at you."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_CAUGHTSTEAL50",
+      "displayName": "I may not be good at it after all...",
+      "description": "Get caught stealing 50 times during one dynasty.",
+      "hidden": false,
+      "globalPercent": 2.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_CAUGHTSTEAL"
+      ],
+      "summary": "Get caught stealing 50 times in one dynasty.",
+      "guide": {
+        "kind": "standard",
+        "context": "A theft counts only when the @mechanic{Dynasty Reputation Changed} message appears. In your own village, each one costs just 1 or 2 reputation.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Steal a small item, such as a basket, and carry it to your own village."
+          },
+          {
+            "id": "s2",
+            "text": "Drop it, then steal it again while a villager watches. Repeat until you reach 50."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_HOUSE",
+      "displayName": "A new home",
+      "description": "Build your first house.",
+      "hidden": false,
+      "globalPercent": 72.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_HERMITAGE"
+      ],
+      "summary": "Build your first house.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "During the @mechanic{A New Beginning} chapter, place a house and finish building it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_HUNT",
+      "displayName": "Hunting Royale",
+      "description": "Kill every type of wild animal during one dynasty.",
+      "hidden": false,
+      "globalPercent": 17.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "3 h",
+      "estMinutes": 180,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Kill one of each of the ten wild mammal species in one dynasty.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Use a bow, crossbow or spear. Trap kills do not count. Birds, fish and farm animals are not needed.",
+        "collectibles": [
+          {
+            "id": "c1",
+            "index": 1,
+            "name": "Rabbit",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 500 coins.",
+            "method": "Passive. It runs away."
+          },
+          {
+            "id": "c2",
+            "index": 2,
+            "name": "Fox",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 750 coins.",
+            "method": "It flees and fights back only when wounded."
+          },
+          {
+            "id": "c3",
+            "index": 3,
+            "name": "Badger",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 1,000 coins.",
+            "method": "It flees and fights back only when wounded."
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "name": "Deer",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 1,000 coins.",
+            "method": "Passive. A doe or a buck counts."
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "name": "Moose",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 2,000 coins.",
+            "method": "Passive. Either sex counts."
+          },
+          {
+            "id": "c6",
+            "index": 6,
+            "name": "Lynx",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 1,500 coins.",
+            "method": "It flees and fights back only when wounded."
+          },
+          {
+            "id": "c7",
+            "index": 7,
+            "name": "Boar",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 2,000 coins.",
+            "method": "Aggressive. It attacks instead of running away."
+          },
+          {
+            "id": "c8",
+            "index": 8,
+            "name": "Wolf",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 3,000 coins.",
+            "method": "Aggressive. It attacks instead of running away."
+          },
+          {
+            "id": "c9",
+            "index": 9,
+            "name": "Wisent",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 4,000 coins.",
+            "method": "Aggressive. It attacks instead of running away."
+          },
+          {
+            "id": "c10",
+            "index": 10,
+            "name": "Bear",
+            "location": "@npc{Gizela} in @loc{Lesnica} or @npc{Rajmund} in @loc{Tutki} marks its spot for 5,000 coins.",
+            "method": "Aggressive. It attacks instead of running away."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DRUNK",
+      "displayName": "I... am not... drunk",
+      "description": "Be drunk (100%).",
+      "hidden": false,
+      "globalPercent": 12.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Reach 100% intoxication.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "After building your first house, start @mechanic{Uniegost's Story I} with @npc{Dobroniega} in @loc{Gostovia} to receive six bottles of @item{Oat Ale}."
+          },
+          {
+            "id": "s2",
+            "text": "Save, then get one more alcoholic drink. Buy it from @npc{Dobroniega} at the tavern, find it at broken carts or camps, or steal it."
+          },
+          {
+            "id": "s3",
+            "text": "Drink all seven from your inventory."
+          },
+          {
+            "id": "s4",
+            "text": "After the unlock, reload so you still have the ale for the quest."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_ARCHER",
+      "displayName": "I wasn't even looking",
+      "description": "Hit the archery target and get 100 or more points.",
+      "hidden": false,
+      "globalPercent": 1.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "30 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Hit an archery target for a score of 100 or more.",
+      "guide": {
+        "kind": "standard",
+        "context": "The score depends on distance and accuracy; at 100 m only a dead-center hit gives 100. An iron crossbow with iron bolts and the @mechanic{Steady Hand} skill make it easier. Low stamina increases bow sway.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Use the target that @npc{Alwin's} story places outside @loc{Gostovia}, or press Q and build one under Furniture and Decorations, Workstations, Hunting Workstations. It costs 3 logs and 20 straw."
+          },
+          {
+            "id": "s2",
+            "text": "Put a map marker on the target and stand about 110 m away."
+          },
+          {
+            "id": "s3",
+            "text": "Quicksave with F5, aim above the target and keep shooting. Reload with F9 if you run out of ammunition."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_EXPLORE",
+      "displayName": "Strider",
+      "description": "Visit every village during one dynasty.",
+      "hidden": false,
+      "globalPercent": 18.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Visit all ten villages in The Valley in one dynasty.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Villages on @loc{The Oxbow} do not count.",
+        "collectibles": [
+          {
+            "id": "c1",
+            "index": 1,
+            "name": "Gostovia",
+            "location": "The starting village in the middle of the map.",
+            "method": "Walk to the campfire.",
+            "group": "Center"
+          },
+          {
+            "id": "c2",
+            "index": 2,
+            "name": "Borowo",
+            "location": "Across the river, north of Gostovia.",
+            "method": "Walk to the campfire.",
+            "group": "Center"
+          },
+          {
+            "id": "c3",
+            "index": 3,
+            "name": "Baranica",
+            "location": "Northwest of Borowo, just east of Branica.",
+            "method": "Walk to the campfire.",
+            "group": "North"
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "name": "Branica",
+            "location": "Between Baranica and Tutki.",
+            "method": "Walk to the campfire.",
+            "group": "North"
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "name": "Tutki",
+            "location": "Between Branica and Rolnica.",
+            "method": "Walk to the campfire.",
+            "group": "North"
+          },
+          {
+            "id": "c6",
+            "index": 6,
+            "name": "Rolnica",
+            "location": "West of Tutki, north of Lesnica.",
+            "method": "Walk to the campfire.",
+            "group": "North"
+          },
+          {
+            "id": "c7",
+            "index": 7,
+            "name": "Denica",
+            "location": "West of Gostovia, northeast of Lesnica.",
+            "method": "Walk to the campfire.",
+            "group": "West and south"
+          },
+          {
+            "id": "c8",
+            "index": 8,
+            "name": "Lesnica",
+            "location": "The westernmost village, southwest of Denica.",
+            "method": "Walk to the campfire.",
+            "group": "West and south"
+          },
+          {
+            "id": "c9",
+            "index": 9,
+            "name": "Jezerica",
+            "location": "Southeast of Lesnica, west of Hornica.",
+            "method": "Walk to the campfire.",
+            "group": "West and south"
+          },
+          {
+            "id": "c10",
+            "index": 10,
+            "name": "Hornica",
+            "location": "In the southeast, south of Gostovia.",
+            "method": "Walk to the campfire.",
+            "group": "West and south"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_WINTEREXPERT",
+      "displayName": "Warm-blooded",
+      "description": "Survive winter with no clothes on.",
+      "hidden": false,
+      "globalPercent": 1.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "one winter",
+      "estMinutes": 40,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Survive a whole winter without wearing clothes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do not skip ahead past winter; normal nightly sleep is fine. A one-day season length shortens the wait. If the cold is a problem, turning off temperature effects in the game settings does not block this.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Before autumn ends, unequip all clothing, backpacks and bags, plus tools, weapons, torches and arrows. Store them in your house chest."
+          },
+          {
+            "id": "s2",
+            "text": "Sleep into winter, then stay unclothed until spring. Wait at home with enough food."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_MINES",
+      "displayName": "Caveman",
+      "description": "Have mine built on every cave on the map.",
+      "hidden": false,
+      "globalPercent": 2.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "6 h",
+      "estMinutes": 360,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Build a mine on all five caves in The Valley.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Mines need 5,000 @mechanic{Building} technology points. Bring 16 logs, 16 planks and 16 daub for each, and watch for bears. If nothing unlocks, dismantle and rebuild the mines. Afterwards, remove unused ones to save tax.",
+        "collectibles": [
+          {
+            "id": "c1",
+            "index": 1,
+            "name": "North cave",
+            "location": "North-central map, northeast of @loc{Branica}.",
+            "method": "Build a mine in the cave mouth."
+          },
+          {
+            "id": "c2",
+            "index": 2,
+            "name": "Lesnica cave",
+            "location": "Close to the map border below @loc{Lesnica}. A narrow road heading southwest leads there.",
+            "method": "Build a mine in the cave mouth."
+          },
+          {
+            "id": "c3",
+            "index": 3,
+            "name": "East mountain cave",
+            "location": "Deep in the mountains, a little south of due east from the central lake.",
+            "method": "Build a mine in the cave mouth."
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "name": "South valley cave",
+            "location": "South of the lake's western end, in a valley among the mountains.",
+            "method": "Build a mine in the cave mouth."
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "name": "Southeast corner cave",
+            "location": "The far southeast corner, southeast of the lake at the mountain edge.",
+            "method": "Build a mine in the cave mouth."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_STUMPS",
+      "displayName": "My Stumps",
+      "description": "Remove 100 stumps.",
+      "hidden": false,
+      "globalPercent": 28.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Remove 100 tree stumps.",
+      "guide": {
+        "kind": "standard",
+        "context": "A removed stump stops that tree from growing back.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Craft a @item{Wooden Shovel} from 2 logs."
+          },
+          {
+            "id": "s2",
+            "text": "Dig out 100 stumps. Each removed stump also gives a log."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_HERMITAGE",
+      "displayName": "Hermitage",
+      "description": "Reach Hermitage development level.",
+      "hidden": false,
+      "globalPercent": 74.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Reach the Hermitage development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In the first chapter, place the foundation of your first house."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_CAMP",
+      "displayName": "Camp",
+      "description": "Reach Camp development level.",
+      "hidden": false,
+      "globalPercent": 67.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "unverified",
+      "prerequisites": [
+        "ACH_MD_DEV_HERMITAGE"
+      ],
+      "summary": "Reach the Camp development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Finish your first house, then place a second building. An unfinished foundation counts."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_SMALLFARM",
+      "displayName": "Small Farm",
+      "description": "Reach Small Farm development level.",
+      "hidden": false,
+      "globalPercent": 56.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "unverified",
+      "prerequisites": [
+        "ACH_MD_DEV_CAMP"
+      ],
+      "summary": "Reach the Small Farm development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{Good Morning My Neighbours} chapter."
+          },
+          {
+            "id": "s2",
+            "text": "Have 6 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_FARM",
+      "displayName": "Farm",
+      "description": "Reach Farm development level.",
+      "hidden": false,
+      "globalPercent": 46.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "2 h",
+      "estMinutes": 120,
+      "stage": 2,
+      "confidence": "unverified",
+      "prerequisites": [
+        "ACH_MD_DEV_SMALLFARM"
+      ],
+      "summary": "Reach the Farm development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{A Farm} chapter."
+          },
+          {
+            "id": "s2",
+            "text": "Have 11 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_HAMLET",
+      "displayName": "Hamlet",
+      "description": "Reach Hamlet development level.",
+      "hidden": false,
+      "globalPercent": 32.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "3 h",
+      "estMinutes": 180,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_FARM"
+      ],
+      "summary": "Reach the Hamlet development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{The Resourcefulness} chapter."
+          },
+          {
+            "id": "s2",
+            "text": "Have 21 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_SETTLEMENT",
+      "displayName": "Settlement",
+      "description": "Reach Settlement development level.",
+      "hidden": false,
+      "globalPercent": 22.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "4 h",
+      "estMinutes": 240,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_HAMLET"
+      ],
+      "summary": "Reach the Settlement development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{Starting a Community} chapter."
+          },
+          {
+            "id": "s2",
+            "text": "Have 31 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_VILLAGE",
+      "displayName": "Village",
+      "description": "Reach Village development level.",
+      "hidden": false,
+      "globalPercent": 15.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_SETTLEMENT"
+      ],
+      "summary": "Reach the Village development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{A Big Game} chapter by hunting a moose, a wisent and a bear."
+          },
+          {
+            "id": "s2",
+            "text": "Have 41 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_TOWN",
+      "displayName": "Town",
+      "description": "Reach Town development level.",
+      "hidden": false,
+      "globalPercent": 10.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_VILLAGE"
+      ],
+      "summary": "Reach the Town development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete the @mechanic{Newcomers} chapter: have 10 inhabitants in your village, including at least 5 workers."
+          },
+          {
+            "id": "s2",
+            "text": "Have 51 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DEV_CITY",
+      "displayName": "City",
+      "description": "Reach City development level.",
+      "hidden": false,
+      "globalPercent": 6.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_TOWN",
+        "ACH_MD_FIRSTBORN"
+      ],
+      "summary": "Reach the City development level.",
+      "guide": {
+        "kind": "standard",
+        "context": "Counts assume the 100% building limit setting. If the rank stays at Town, keep placing buildings up to 65.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Complete @mechanic{The Dynasty Continues} chapter: have a wife and an heir and gain 5,000 reputation."
+          },
+          {
+            "id": "s2",
+            "text": "Have 61 buildings placed. Unfinished foundations count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_EXTRACTION",
+      "displayName": "Master of Extraction",
+      "description": "Get level 10 in Extraction.",
+      "hidden": false,
+      "globalPercent": 11.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "6 h",
+      "estMinutes": 360,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Extraction.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Fell trees, cut up the logs and dig out stumps. This is faster than mining or digging clay, which also count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_HUNTING",
+      "displayName": "Master of Hunting",
+      "description": "Get level 10 in Hunting.",
+      "hidden": false,
+      "globalPercent": 3.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "8 h",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Hunting.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hunt animals with spears or ranged weapons and skin them. Checking traps also gives experience."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_FARMING",
+      "displayName": "Master of Farming",
+      "description": "Get level 10 in Farming.",
+      "hidden": false,
+      "globalPercent": 10.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "8 h",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Farming.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Plough, fertilize, sow and harvest fields, collect animal products and process goods in the barn, such as fertilizer."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DIPLOMACY",
+      "displayName": "Master of Diplomacy",
+      "description": "Get level 10 in Diplomacy.",
+      "hidden": false,
+      "globalPercent": 5.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "6 h",
+      "estMinutes": 360,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Diplomacy.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up. Selling a large stack, buying it back and selling it again is fast but loses coins; save first and reload after the unlock.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Sell goods and farm animals to traders. More valuable trades give more experience."
+          },
+          {
+            "id": "s2",
+            "text": "Complete side quests and flirt successfully for extra experience."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_SURVIVAL",
+      "displayName": "Master of Survival",
+      "description": "Get level 10 in Survival.",
+      "hidden": false,
+      "globalPercent": 16.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Survival.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Gather sticks, stones, mushrooms and berries. With @mechanic{Survival Sense}, hold Left Alt to highlight them."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_PRODUCTION",
+      "displayName": "Master of Production",
+      "description": "Get level 10 in Production.",
+      "hidden": false,
+      "globalPercent": 22.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Reach level 10 in Production.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buy the first extra-experience perk in this skill tree. Raising the XP gain setting also speeds it up.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Craft by hand and at workstations, including cooking and sewing. Barn processing counts toward Farming instead."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_STATUSES",
+      "displayName": "I wonder how many I can fit...",
+      "description": "Get 12 status effects at once.",
+      "hidden": false,
+      "globalPercent": 0.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 40,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Have 12 status effects active at once.",
+      "guide": {
+        "kind": "standard",
+        "context": "Good and bad effects both count. Sobriety counts only while you are drunk, and some effects wear off quickly. A @item{Potion of Health}, Mining Trance or Woodcutting Trance can add an extra effect.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Visit the herbalist in @loc{Baranica}. Buy a @item{Poison} and one of each of these potions: Weight, Temperature, Strength, Stamina, Saturation, Satiety, Night Vision, Healing, Cure, Camouflage and Sobriety."
+          },
+          {
+            "id": "s2",
+            "text": "Get dirty, carry more than your weight limit and drink alcohol."
+          },
+          {
+            "id": "s3",
+            "text": "Quicksave with F5, then consume all the potions and poison from your inventory without pausing."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_MOUNT",
+      "displayName": "Look at my mount",
+      "description": "Get a mount.",
+      "hidden": false,
+      "globalPercent": 20.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Get a horse or donkey and ride it.",
+      "guide": {
+        "kind": "standard",
+        "context": "Foals cannot be ridden.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "For a donkey, build a @mechanic{Donkey Shelter} (250 Farming technology points) and buy an adult in @loc{Tutki} for about 3,750 coins. For a horse, build a @mechanic{Stable} (2,000 points) and buy one in @loc{Hornica} for about 10,000 coins."
+          },
+          {
+            "id": "s2",
+            "text": "Buy a saddle from the stable keeper who sold the animal."
+          },
+          {
+            "id": "s3",
+            "text": "Stand beside the animal with the saddle in your inventory, press E to fit it, then ride."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_HARVEST",
+      "displayName": "Harvestin' season",
+      "description": "Harvest a field bigger than 6x6.",
+      "hidden": false,
+      "globalPercent": 27.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_DEV_SMALLFARM"
+      ],
+      "summary": "Harvest crops from a field bigger than 6x6.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Place a field of at least 6x7 tiles."
+          },
+          {
+            "id": "s2",
+            "text": "Plough it with a hoe, fertilize it with a bag equipped, plough again and sow seeds in their planting season."
+          },
+          {
+            "id": "s3",
+            "text": "When the crop is ripe, harvest one tile."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DIRTY",
+      "displayName": "Dirty Henry",
+      "description": "Be 100% dirty.",
+      "hidden": false,
+      "globalPercent": 20.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Reach 100% dirtiness.",
+      "guide": {
+        "kind": "standard",
+        "context": "Washtubs and deep water clean you, and a new season resets dirt.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Early in a season, jump and punch over and over. This takes about 7 minutes."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_HEDGEHOG",
+      "displayName": "Hedgehog",
+      "description": "Impale an animal with 4 spears while it's still alive.",
+      "hidden": false,
+      "globalPercent": 1.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Stick four spears into one living animal.",
+      "guide": {
+        "kind": "standard",
+        "context": "Without a mount, aim at the back or side of a bear or wisent. Raising enemy health in the game settings keeps wild animals alive longer.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Make a manual save and carry plenty of @item{Wooden Spears}."
+          },
+          {
+            "id": "s2",
+            "text": "Throw them at your own horse or donkey, just in front of or behind the saddle, until four stay stuck."
+          },
+          {
+            "id": "s3",
+            "text": "Reload your save to get the animal back."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_GIFTS",
+      "displayName": "Happy wife, happy life",
+      "description": "Give your wife gifts for 2 following years.",
+      "hidden": false,
+      "globalPercent": 1.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "two in-game years",
+      "estMinutes": 60,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_LOVE"
+      ],
+      "summary": "Give your wife a gift every season for two years in a row.",
+      "guide": {
+        "kind": "standard",
+        "context": "Any gift type works. The unlock may appear only when the eighth season ends.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Collect eight gifts. The @mechanic{Exotic Goods} trader moves each season between @loc{Gostovia}, @loc{Hornica}, @loc{Jezerica} and your tavern, so ask villagers where to look. Gifts also turn up at broken carts and camps."
+          },
+          {
+            "id": "s2",
+            "text": "Starting in spring, talk to your wife once each season, choose @mechanic{Romance} and give her one gift."
+          },
+          {
+            "id": "s3",
+            "text": "Continue through winter of the second year without missing a season."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_FIRSTWORKER",
+      "displayName": "Let's break a stick!",
+      "description": "Get your first inhabitant.",
+      "hidden": false,
+      "globalPercent": 60.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Recruit your first villager.",
+      "guide": {
+        "kind": "standard",
+        "context": "You need enough @mechanic{Dynasty Reputation}. Give the villager a home, food, water and wood.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Build a house for the newcomer."
+          },
+          {
+            "id": "s2",
+            "text": "Find someone with the recruit icon, often by a village campfire, and ask them to join your village."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_REST",
+      "displayName": "Well earned rest",
+      "description": "Sleep in your bed every night for the entire year.",
+      "hidden": false,
+      "globalPercent": 22.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "one in-game year",
+      "estMinutes": 60,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "summary": "Sleep in your own bed every night for a whole year.",
+      "guide": {
+        "kind": "standard",
+        "context": "A one-day season length cuts a year to four nights.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start on the first day of spring."
+          },
+          {
+            "id": "s2",
+            "text": "Every night, sleep in the bed in your house between 7 PM and 7 AM. A campfire does not count."
+          },
+          {
+            "id": "s3",
+            "text": "Continue through winter. If it does not unlock, keep going until the end of the next spring."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_DIE",
+      "displayName": "Oopsie daisy",
+      "description": "Die.",
+      "hidden": false,
+      "globalPercent": 60.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Die.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Make a manual save."
+          },
+          {
+            "id": "s2",
+            "text": "Let wolves or a wisent kill you, or stand under a falling tree."
+          },
+          {
+            "id": "s3",
+            "text": "Reload your save. If nothing unlocked, try again once your heir is 18 so that your heir takes over."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MD_MISSIONIMPROBABLE",
+      "displayName": "LumberJACKED",
+      "description": "Complete a hidden story challenge.",
+      "hidden": true,
+      "globalPercent": 2.8,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MD_HOUSE"
+      ],
+      "lockoutStage": 3,
+      "summary": "Deliver 1,000 logs to Wolrad during Uniegost's Story IV.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Talking to Wolrad again with fewer than 1,000 logs in your inventory ends the task.} Only an earlier save brings it back. Uniegost's Story also fails if left too long, so do this early. This needs single player on @loc{The Valley}. Unlimited carry weight in the game settings makes delivery much easier.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Take Sambor's parcel to @npc{Wolrad} in @loc{Tutki}. He asks for 1,000 logs. Do not talk to him again yet."
+          },
+          {
+            "id": "s2",
+            "text": "Make a manual save and keep it. Gather 1,000 logs; @mechanic{Woodsheds} can help. Maple trees give 5 logs if you also remove the stump."
+          },
+          {
+            "id": "s3",
+            "text": "Park a mount beside Wolrad and make several trips, loading the logs onto it. Then stand close enough to talk to him and move every log into your own inventory."
+          },
+          {
+            "id": "s4",
+            "text": "Save again, then hand over all 1,000 logs. If the achievement does not appear, reload and repeat the talk."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_MD_DEV_HERMITAGE",
+    "ACH_MD_HOUSE",
+    "ACH_MD_DEV_CAMP",
+    "ACH_MD_DRUNK",
+    "ACH_MD_CAUGHTSTEAL",
+    "ACH_MD_CAUGHTSTEAL50",
+    "ACH_MD_THIEF",
+    "ACH_MD_EXPLORE",
+    "ACH_MD_DIRTY",
+    "ACH_MD_STUMPS",
+    "ACH_MD_DIE",
+    "ACH_MD_DEV_SMALLFARM",
+    "ACH_MD_REST",
+    "ACH_MD_FIRSTWORKER",
+    "ACH_MD_HARVEST",
+    "ACH_MD_DEV_FARM",
+    "ACH_MD_DEV_HAMLET",
+    "ACH_MD_LOVE",
+    "ACH_MD_FIRSTBORN",
+    "ACH_MD_STATUSES",
+    "ACH_MD_ARCHER",
+    "ACH_MD_HUNT",
+    "ACH_MD_MOUNT",
+    "ACH_MD_HEDGEHOG",
+    "ACH_MD_WINTEREXPERT",
+    "ACH_MD_MISSIONIMPROBABLE",
+    "ACH_MD_MAINQUEST",
+    "ACH_MD_GIFTS",
+    "ACH_MD_DEV_SETTLEMENT",
+    "ACH_MD_DEV_VILLAGE",
+    "ACH_MD_SURVIVAL",
+    "ACH_MD_PRODUCTION",
+    "ACH_MD_EXTRACTION",
+    "ACH_MD_FARMING",
+    "ACH_MD_HUNTING",
+    "ACH_MD_DIPLOMACY",
+    "ACH_MD_MINES",
+    "ACH_MD_SIDEQUESTS",
+    "ACH_MD_NPC_COUNT",
+    "ACH_MD_DEV_TOWN",
+    "ACH_MD_DEV_CITY",
+    "ACH_MD_DEBT",
+    "ACH_MD_MONEY",
+    "ACH_MD_DYNASTYCONT"
+  ]
+}

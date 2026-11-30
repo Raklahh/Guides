@@ -1,0 +1,1230 @@
+{
+  "game": {
+    "appid": 4000,
+    "slug": "garry-s-mod",
+    "title": "Garry's Mod",
+    "version": "1.0",
+    "lastPatchChecked": "2026-11-25",
+    "estTotalHours": 8770,
+    "difficultyRating": 9,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-11-30"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Quick unlocks",
+      "description": "Start singleplayer and multiplayer games, change gamemode, chat the secret phrase, trigger Lua errors and visit 20 maps.",
+      "achievementRefs": [
+        "GMA_PLAY_SINGLEPLAYER",
+        "GMA_PLAY_MULTIPLAYER",
+        "GMA_NOT_SANDBOX",
+        "GMA_SAY_1",
+        "GMA_BADCODER",
+        "GMA_X_MAPS"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Sandbox counters",
+      "description": "Grind the spawning, removing, killing, eating and spawn menu counters on a flat singleplayer map.",
+      "achievementRefs": [
+        "GMA_BALLEATER",
+        "GMA_NPCSPAWNER",
+        "GMA_BYSTANDER",
+        "GMA_GOODIES",
+        "GMA_BADDIES",
+        "GMA_BALLOONPOPPER",
+        "GMA_RAGDOLLSPAWNER",
+        "GMA_PROPSPAWNER",
+        "GMA_REMOVER",
+        "GMA_SPAWNMENUER"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Playtime and launches",
+      "description": "Leave the game running for the session and total playtime goals, and collect 1,000 launches.",
+      "achievementRefs": [
+        "GMA_HALFMARATHON",
+        "GMA_MARATHON",
+        "GMA_X_STARTUPS",
+        "GMA_DAY",
+        "GMA_WEEK",
+        "GMA_MONTH",
+        "GMA_X_MINUTES"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Friends, Workshop and Garry",
+      "description": "Gather 10 friends on one server, earn Workshop thumbs-up and deal with the Garry achievement.",
+      "achievementRefs": [
+        "GMA_FRIENDS",
+        "GMA_SMALLTHUMB",
+        "GMA_MEDIUMTHUMB",
+        "GMA_HUGETHUMB",
+        "GMA_MEGAUPLOAD",
+        "GMA_PLAYWITH_GARRY"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "GMA_PLAY_SINGLEPLAYER",
+      "displayName": "Play Singleplayer",
+      "description": "Play singleplayer at least once",
+      "hidden": false,
+      "globalPercent": 78.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Start a singleplayer game.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Select @mechanic{Start New Game}, pick any map, and start it in singleplayer.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_PLAY_MULTIPLAYER",
+      "displayName": "Play Multiplayer",
+      "description": "Play multiplayer at least once",
+      "hidden": false,
+      "globalPercent": 84.2,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Play a multiplayer game.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Select @mechanic{Find Multiplayer Game}, pick a gamemode and server, and join it.",
+            "kind": "normal",
+            "note": "Joining a friend's server also works."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_X_STARTUPS",
+      "displayName": "Startup Millenium",
+      "description": "Start Garry's Mod 1000 times",
+      "hidden": false,
+      "globalPercent": 3.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "4 h automated",
+      "estMinutes": 220,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Start the game 1,000 times.",
+      "guide": {
+        "kind": "standard",
+        "context": "Closing the game with Alt+F4 after it loads still counts the launch. Low graphics settings make each start faster.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In your Steam library, select the game's gear icon > @mechanic{Manage} > @mechanic{Browse local files}.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "In that folder, create a text file with these five lines in order: @mechanic{:loop}, @mechanic{start gmod.exe -windowed -w 640 -h 480}, @mechanic{timeout /t 13}, @mechanic{taskkill /F /IM gmod.exe}, @mechanic{goto loop}.",
+            "kind": "normal"
+          },
+          {
+            "id": "s3",
+            "text": "Change the file's extension to @mechanic{.bat} and run it.",
+            "kind": "normal",
+            "note": "If the game closes before reaching the main menu, raise the number 13."
+          },
+          {
+            "id": "s4",
+            "text": "After the unlock, close the script window and delete the file.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_SAY_1",
+      "displayName": "Secret Phrase",
+      "description": "Say the secret phrase",
+      "hidden": false,
+      "globalPercent": 6.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 min",
+      "estMinutes": 2,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Send the word \"bloxwich\" in the game chat.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In any game, press @mechanic{Y} to open chat, type @item{bloxwich}, and press Enter.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_X_MINUTES",
+      "displayName": "Addict",
+      "description": "You have wasted a year of your life playing GMod!",
+      "hidden": false,
+      "globalPercent": 2.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "8,766 h playtime",
+      "estMinutes": 525948,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_MONTH"
+      ],
+      "summary": "Reach about 8,766 hours, or one year, of total in-game playtime.",
+      "guide": {
+        "kind": "standard",
+        "context": "Time counted toward the shorter playtime goals carries over.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep a map running unpaused until your total reaches 525,948 minutes.",
+            "kind": "normal",
+            "note": "A spare PC or a rented Windows server can run the game for you."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_X_MAPS",
+      "displayName": "Map Loader",
+      "description": "Play 20 different maps",
+      "hidden": false,
+      "globalPercent": 38.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Play 20 different maps.",
+      "guide": {
+        "kind": "standard",
+        "context": "Maps with the same file name count only once. The file @loc{garrysmod\\settings\\mapkeys.res} lists the maps already counted.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Get at least 20 maps. Install them through @mechanic{Addons} > @mechanic{Trending} > @mechanic{Maps}, or use maps from other Source games whose content you have added to Garry's Mod.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "With Steam online, start each map in singleplayer and stay for at least 10 seconds.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_NOT_SANDBOX",
+      "displayName": "Play Around",
+      "description": "Play a gamemode that isn't sandbox",
+      "hidden": false,
+      "globalPercent": 74.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Play a gamemode other than Sandbox.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In the bottom-right corner of the main menu, change the gamemode from @mechanic{Sandbox} to @mechanic{Trouble in Terrorist Town}.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Start a game on any map. The achievement unlocks as the map loads.",
+            "kind": "normal",
+            "note": "Joining a server that runs a different gamemode also works."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_BADDIES",
+      "displayName": "War Zone",
+      "description": "Killed 1000 Baddies",
+      "hidden": false,
+      "globalPercent": 12.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 34,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Kill 1,000 enemy NPCs.",
+      "guide": {
+        "kind": "standard",
+        "context": "Kill them with weapons. Removing them with the Remover or cleanup tools does not count. The console command @mechanic{achievement_debug 1} shows your progress.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start singleplayer on @loc{gm_flatgrass} with @mechanic{Players have god mode} ticked.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Spawn groups of @enemy{Headcrab} or @enemy{Metropolice} from the @mechanic{Zombies + Enemy Aliens} or @mechanic{Combine} categories of the @mechanic{NPCs} tab.",
+            "kind": "normal"
+          },
+          {
+            "id": "s3",
+            "text": "Shoot each group with the @item{RPG}.",
+            "kind": "normal",
+            "note": "Enter @mechanic{givecurrentammo} in the console to refill rockets."
+          },
+          {
+            "id": "s4",
+            "text": "If the counter stops rising, open the game's @mechanic{Properties} in your Steam library and select the @mechanic{dev} branch under @mechanic{Betas}.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_FRIENDS",
+      "displayName": "Friendly",
+      "description": "Play with 10 friends",
+      "hidden": false,
+      "globalPercent": 2.9,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "a few hours",
+      "estMinutes": 180,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Play on one server with 10 Steam friends at the same time.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Add active players to your Steam friends list and set a meeting time in a group chat.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Remind everyone before the meeting, then have at least 10 of them join the same server as you.",
+            "kind": "normal",
+            "note": "You can also join a server with 50 or more players and send friend requests there until 10 people on it accept."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_PLAYWITH_GARRY",
+      "displayName": "Yes, I am the real garry!",
+      "description": "Play on the same server as garry",
+      "hidden": false,
+      "globalPercent": 2.8,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 10,
+      "estTime": "not realistic",
+      "estMinutes": 999999,
+      "stage": 4,
+      "confidence": "unverified",
+      "prerequisites": [],
+      "summary": "Share a server with Garry Newman.",
+      "guide": {
+        "kind": "standard",
+        "context": "Garry Newman created the game and rarely plays it now. You cannot count on getting this achievement.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Watch Garry's Steam profile. If it shows him in the game, select @mechanic{Join Game}.",
+            "kind": "normal",
+            "note": "Join quickly, because the server can fill up."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_MARATHON",
+      "displayName": "Marathon",
+      "description": "Play on the same server & map for 8 hours",
+      "hidden": false,
+      "globalPercent": 10.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "8 h",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_HALFMARATHON"
+      ],
+      "summary": "Play on the same server and map for 8 hours.",
+      "guide": {
+        "kind": "standard",
+        "context": "The same run also unlocks Half Marathon.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a game with at least 2 player slots, for example on @loc{gm_flatgrass}, or join a multiplayer server.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Stay for 8 hours in one go without pausing. The game can run in the background, for example overnight.",
+            "kind": "normal",
+            "note": "Pressing @mechanic{Y} to open chat after loading helps keep the game active."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_HALFMARATHON",
+      "displayName": "Half Marathon",
+      "description": "Play on the same server & map for 4 hours",
+      "hidden": false,
+      "globalPercent": 17.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "4 h",
+      "estMinutes": 240,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Play on the same server and map for 4 hours.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a game with at least 2 player slots, for example on @loc{gm_flatgrass}, or join a multiplayer server.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Stay for 4 hours in one go without pausing. The game can run in the background.",
+            "kind": "normal",
+            "note": "Pressing @mechanic{Y} to open chat after loading helps keep the game active."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_DAY",
+      "displayName": "One Day",
+      "description": "24 hours of your life wasted",
+      "hidden": false,
+      "globalPercent": 29.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "24 h playtime",
+      "estMinutes": 1440,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Reach 24 hours of total in-game playtime.",
+      "guide": {
+        "kind": "standard",
+        "context": "Only time inside a singleplayer or multiplayer game counts. It adds up across sessions and is tracked separately from Steam playtime.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Play, or leave a map running unpaused in the background, until your total reaches 1,440 minutes.",
+            "kind": "normal",
+            "note": "The console command @mechanic{achievement_debug 1} shows your progress."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_WEEK",
+      "displayName": "One Week",
+      "description": "One whole week of your life wasted",
+      "hidden": false,
+      "globalPercent": 10.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "168 h playtime",
+      "estMinutes": 10080,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_DAY"
+      ],
+      "summary": "Reach 168 hours of total in-game playtime.",
+      "guide": {
+        "kind": "standard",
+        "context": "Time already counted toward One Day carries over.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep playing, or leave a map running unpaused, until your total reaches 10,080 minutes.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_MONTH",
+      "displayName": "One Month",
+      "description": "One whole month of your life wasted",
+      "hidden": false,
+      "globalPercent": 4.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "730 h playtime",
+      "estMinutes": 43829,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_WEEK"
+      ],
+      "summary": "Reach about 730 hours of total in-game playtime.",
+      "guide": {
+        "kind": "standard",
+        "context": "Time counted toward the shorter playtime goals carries over.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep playing, or leave a map running unpaused, until your total reaches 43,829 minutes.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_BYSTANDER",
+      "displayName": "Innocent Bystander",
+      "description": "Kill 1000 innocent animals",
+      "hidden": false,
+      "globalPercent": 6.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Kill 1,000 animal NPCs.",
+      "guide": {
+        "kind": "standard",
+        "context": "Kill them with weapons. Removing them with the Remover or cleanup tools does not count. The console command @mechanic{achievement_debug 1} shows your progress.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start singleplayer on @loc{gm_flatgrass} with @mechanic{Players have god mode} ticked.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Spawn groups of @npc{Crow}, @npc{Pigeon}, or @npc{Seagull} from the @mechanic{Animals} category of the @mechanic{NPCs} tab.",
+            "kind": "normal"
+          },
+          {
+            "id": "s3",
+            "text": "Shoot each group with the @item{RPG}.",
+            "kind": "normal",
+            "note": "Enter @mechanic{givecurrentammo} in the console to refill rockets."
+          },
+          {
+            "id": "s4",
+            "text": "If the counter stops rising, open the game's @mechanic{Properties} in your Steam library and select the @mechanic{dev} branch under @mechanic{Betas}.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_BALLEATER",
+      "displayName": "Ball Eater",
+      "description": "Eat 200 balls",
+      "hidden": false,
+      "globalPercent": 12.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Eat 200 bouncy balls.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, open @mechanic{Entities} > @mechanic{Fun + Games}, and spawn @item{Bouncy Ball} repeatedly.",
+            "kind": "normal",
+            "note": "To spawn faster, right-click Bouncy Ball and use the tool gun option."
+          },
+          {
+            "id": "s2",
+            "text": "Look at each ball and press @mechanic{E} until you have eaten 200.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_PROPSPAWNER",
+      "displayName": "Creator",
+      "description": "Spawn 5000 props",
+      "hidden": false,
+      "globalPercent": 5.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Spawn 5,000 props.",
+      "guide": {
+        "kind": "standard",
+        "context": "Spawning saved dupes does not count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, search for a simple prop such as @item{VendingMachineSoda01a}, and spawn it repeatedly until the total reaches 5,000.",
+            "kind": "normal",
+            "note": "Searching keeps the menu open, so you can use an auto-clicker."
+          },
+          {
+            "id": "s2",
+            "text": "Move around while spawning, and remove old props every few hundred spawns to limit lag.",
+            "kind": "tip",
+            "note": "Removing them with the @item{Remover} also adds to Destroyer. Once Destroyer is unlocked, @mechanic{gmod_admin_cleanup} clears the map at once."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_BALLOONPOPPER",
+      "displayName": "Popper",
+      "description": "Burst 1000 balloons",
+      "hidden": false,
+      "globalPercent": 3.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Burst 1,000 balloons.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, select @mechanic{Balloons} under the construction tools, and place balloons close together with the @item{Tool Gun}.",
+            "kind": "normal",
+            "note": "A short rope keeps balloons from drifting out of the map."
+          },
+          {
+            "id": "s2",
+            "text": "Pop the group with a weapon or explosive, such as the @item{RPG}.",
+            "kind": "normal",
+            "note": "Enter @mechanic{givecurrentammo} in the console to refill rockets."
+          },
+          {
+            "id": "s3",
+            "text": "Repeat until you have burst 1,000 balloons.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_REMOVER",
+      "displayName": "Destroyer",
+      "description": "Remove 5000 things",
+      "hidden": false,
+      "globalPercent": 2.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 h",
+      "estMinutes": 65,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Remove 5,000 things with the Remover tool.",
+      "guide": {
+        "kind": "standard",
+        "context": "Props, ragdolls, and NPCs all count. Undo and the cleanup menu do not count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, select the @item{Remover} under the construction tools, and click spawned objects until you have removed 5,000.",
+            "kind": "normal",
+            "note": "Enter @mechanic{bind f \"gmod_tool remover\"} in the console to switch to the tool with one key."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_SPAWNMENUER",
+      "displayName": "Menu User",
+      "description": "Open the spawnmenu 100,000 times",
+      "hidden": false,
+      "globalPercent": 3.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 12,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Bring up the spawn menu 100,000 times.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In your Steam library, select the game's gear icon > @mechanic{Manage} > @mechanic{Browse local files}, then open @loc{garrysmod\\cfg\\autoexec.cfg} in Notepad.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Add the line @mechanic{alias m \"+menu;-menu\"}, then the line @mechanic{alias m1 \"m;m;m;m;m;m;m;m;m;m\"}.",
+            "kind": "normal"
+          },
+          {
+            "id": "s3",
+            "text": "Add lines for @mechanic{m2}, @mechanic{m3}, @mechanic{m4}, and @mechanic{m5} the same way. Each new alias runs the one before it ten times.",
+            "kind": "normal",
+            "note": "For example, the @mechanic{alias m2} line lists @mechanic{m1} ten times inside the quotes, separated by semicolons."
+          },
+          {
+            "id": "s4",
+            "text": "Add the line @mechanic{bind \"o\" \"m5\"} and save the file.",
+            "kind": "normal"
+          },
+          {
+            "id": "s5",
+            "text": "Start a singleplayer game, press @mechanic{O}, and wait 1-3 minutes.",
+            "kind": "normal"
+          },
+          {
+            "id": "s6",
+            "text": "After the unlock, close the game and delete the lines you added.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_BADCODER",
+      "displayName": "Bad Coder",
+      "description": "Experience 500 Lua programming errors",
+      "hidden": false,
+      "globalPercent": 48.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 4,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Experience 500 Lua programming errors.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Load any map in singleplayer and open the developer console with the @mechanic{~} key.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Enter @mechanic{sv_allowcslua 1;lua_run_cl hook.Add(\"Think\", \"GiveMeErrors\", function() nonexistentFunction() end)} and wait a few seconds.",
+            "kind": "normal",
+            "note": "This command keeps creating errors, so restart the game after the unlock."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_NPCSPAWNER",
+      "displayName": "Procreator",
+      "description": "Spawn 1000 NPCs",
+      "hidden": false,
+      "globalPercent": 22.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 25,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Spawn 1,000 NPCs.",
+      "guide": {
+        "kind": "standard",
+        "context": "Friendly and enemy NPCs both count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, open the @mechanic{NPCs} tab, and spawn 1,000 NPCs.",
+            "kind": "normal",
+            "note": "Crows are light on your PC. Killing the spawned NPCs also adds to the matching kill achievement."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_RAGDOLLSPAWNER",
+      "displayName": "Dollhouse",
+      "description": "Spawn 2000 ragdolls",
+      "hidden": false,
+      "globalPercent": 3.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Spawn 2,000 ragdolls.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{Q}, search for @item{Combine_Scanner}, and spawn that ragdoll repeatedly until the total reaches 2,000.",
+            "kind": "normal",
+            "note": "Searching keeps the menu open, so you can use an auto-clicker."
+          },
+          {
+            "id": "s2",
+            "text": "Move around while spawning, and remove old ragdolls to limit lag.",
+            "kind": "tip",
+            "note": "Removing them with the @item{Remover} also adds to Destroyer. Once Destroyer is unlocked, @mechanic{gmod_admin_cleanup} clears the map at once."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_GOODIES",
+      "displayName": "Bad Friend",
+      "description": "Kill 1000 friendly NPCs",
+      "hidden": false,
+      "globalPercent": 6.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 32,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Kill 1,000 friendly NPCs.",
+      "guide": {
+        "kind": "standard",
+        "context": "Kill them with weapons. Removing them with the Remover or cleanup tools does not count. The console command @mechanic{achievement_debug 1} shows your progress.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start singleplayer on @loc{gm_flatgrass} with @mechanic{Players have god mode} ticked.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Spawn groups of friendly NPCs from the @mechanic{Humans + Resistance} category of the @mechanic{NPCs} tab.",
+            "kind": "normal",
+            "note": "@npc{Dr. Kleiner} stands still. @npc{Wallace Breen} and Combine soldiers do not count."
+          },
+          {
+            "id": "s3",
+            "text": "Shoot each group with the @item{RPG}.",
+            "kind": "normal",
+            "note": "Enter @mechanic{givecurrentammo} in the console to refill rockets."
+          },
+          {
+            "id": "s4",
+            "text": "If the counter stops rising, open the game's @mechanic{Properties} in your Steam library and select the @mechanic{dev} branch under @mechanic{Betas}.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_SMALLTHUMB",
+      "displayName": "10 Thumbs",
+      "description": "Your Workshop uploads got 10 thumbs",
+      "hidden": false,
+      "globalPercent": 2.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "varies",
+      "estMinutes": 120,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Receive a total of 10 thumbs-up on your Workshop uploads.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Publish items to the Steam Workshop for this game and collect 10 thumbs-up across all your uploads.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Start the game after reaching the total so it can check your progress.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_MEDIUMTHUMB",
+      "displayName": "100 Thumbs",
+      "description": "Your workshop uploads got 100 thumbs",
+      "hidden": false,
+      "globalPercent": 2.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "varies",
+      "estMinutes": 600,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_SMALLTHUMB"
+      ],
+      "summary": "Receive a total of 100 thumbs-up on your Workshop uploads.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Publish items to the Steam Workshop for this game and collect 100 thumbs-up across all your uploads.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Start the game after reaching the total so it can check your progress.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_HUGETHUMB",
+      "displayName": "1000 Thumbs",
+      "description": "Your Workshop uploads got 1000 thumbs",
+      "hidden": false,
+      "globalPercent": 2.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 8,
+      "estTime": "varies",
+      "estMinutes": 3000,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "GMA_MEDIUMTHUMB"
+      ],
+      "summary": "Receive a total of 1,000 thumbs-up on your Workshop uploads.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Publish items to the Steam Workshop for this game and collect 1,000 thumbs-up across all your uploads.",
+            "kind": "normal"
+          },
+          {
+            "id": "s2",
+            "text": "Start the game after reaching the total so it can check your progress.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GMA_MEGAUPLOAD",
+      "displayName": "Mega Upload",
+      "description": "Get 1000 thumbs on a single upload (then go to jail)",
+      "hidden": false,
+      "globalPercent": 2.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 8,
+      "estTime": "varies",
+      "estMinutes": 3001,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Get one of your Workshop uploads to 1,000 thumbs-up.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Publish a popular item, such as a weapon port, player model, or menu background pack, and promote it.",
+            "kind": "normal",
+            "note": "You can instead ask the owner of an item that already has more than 1,000 thumbs-up to add you as a co-creator."
+          },
+          {
+            "id": "s2",
+            "text": "Start the game after you qualify so it can check your progress.",
+            "kind": "normal"
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "GMA_PLAY_MULTIPLAYER",
+    "GMA_PLAY_SINGLEPLAYER",
+    "GMA_NOT_SANDBOX",
+    "GMA_BADCODER",
+    "GMA_SAY_1",
+    "GMA_X_MAPS",
+    "GMA_BALLEATER",
+    "GMA_SPAWNMENUER",
+    "GMA_NPCSPAWNER",
+    "GMA_BADDIES",
+    "GMA_BYSTANDER",
+    "GMA_GOODIES",
+    "GMA_BALLOONPOPPER",
+    "GMA_RAGDOLLSPAWNER",
+    "GMA_PROPSPAWNER",
+    "GMA_REMOVER",
+    "GMA_X_STARTUPS",
+    "GMA_HALFMARATHON",
+    "GMA_MARATHON",
+    "GMA_DAY",
+    "GMA_WEEK",
+    "GMA_MONTH",
+    "GMA_X_MINUTES",
+    "GMA_FRIENDS",
+    "GMA_PLAYWITH_GARRY",
+    "GMA_SMALLTHUMB",
+    "GMA_MEDIUMTHUMB",
+    "GMA_HUGETHUMB",
+    "GMA_MEGAUPLOAD"
+  ]
+}

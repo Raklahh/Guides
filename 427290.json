@@ -1,0 +1,1868 @@
+{
+  "game": {
+    "appid": 427290,
+    "slug": "vampyr",
+    "title": "Vampyr",
+    "version": "1.0",
+    "lastPatchChecked": "2025-09-09",
+    "estTotalHours": 25,
+    "difficultyRating": 5,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-11-30"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Prologue and Chapter 1: set difficulty, split the Clay choice",
+      "description": "Play on Normal or Hard. The game keeps one save slot, so turn off Steam Cloud and learn where the save folder is. Copy the save at the hospital, embrace Clay Cox, restore the copy, then spare Clay.",
+      "achievementRefs": [
+        "ACH_SHELTER",
+        "ACH_BEGINNING",
+        "ACH_MEAT",
+        "ACH_DONTNOD"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Chapters 2 and 3: spare everyone and collect as you go",
+      "description": "Do not embrace any citizen. Pick up documents and story weapons on your route, and heal citizens, eat rats and upgrade weapons along the way. Keep every district healthy.",
+      "achievementRefs": [
+        "ACH_RATS",
+        "ACH_HYPOCRITICAL",
+        "ACH_MASTER",
+        "ACH_MECHANICAL",
+        "ACH_DEAL",
+        "ACH_FERGAL",
+        "ACH_VENGEANCE",
+        "ACH_MARY"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Chapter 4: West End",
+      "description": "Get the Pure Water for your office plant, max out one weapon and keep collecting, especially the documents that depend on a living citizen.",
+      "achievementRefs": [
+        "ACH_STRANGE",
+        "ACH_DEADLY",
+        "ACH_DORIS"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Chapter 5: the story choices",
+      "description": "Meet Usher Talltree under the Temple Church and make the safe story choices for the no-embrace run.",
+      "achievementRefs": [
+        "ACH_POLITICS",
+        "ACH_MACCULLUM",
+        "ACH_MERCY"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Chapter 6: Usher's puzzle and the document sweep",
+      "description": "Finish Pandora's Box without reading the notebook, open the secret wall, and collect every document that is still missing except the last one in the final area.",
+      "achievementRefs": [
+        "ACH_ELEMENTARY"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Chapter 6: back up, then take the weapons",
+      "description": "Copy your save before you embrace anyone. Embrace the weapon owners without sleeping in between, then turn all four districts hostile.",
+      "achievementRefs": [
+        "ACH_HUNTER",
+        "ACH_EXTRA",
+        "ACH_MORTAL",
+        "ACH_ANARCHY",
+        "ACH_LONDON"
+      ]
+    },
+    {
+      "step": 7,
+      "title": "Restore the backup and finish the game",
+      "description": "Restore the copy so every citizen is alive again. Grab the last document in the final area before the last boss, then finish the story.",
+      "achievementRefs": [
+        "ACH_GATHERER",
+        "ACH_DISASTER",
+        "ACH_HUMAN",
+        "ACH_EVIL"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_SHELTER",
+      "displayName": "From here to eternity",
+      "description": "Reach the shelter and rest at the end of the Prologue.",
+      "hidden": true,
+      "globalPercent": 90.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Reach the shelter and rest at the end of the Prologue.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the story to the @loc{shelter} and rest there."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_BEGINNING",
+      "displayName": "At dawn we row",
+      "description": "Take the boat ride with Doctor Swansea in Chapter 1.",
+      "hidden": true,
+      "globalPercent": 75.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_SHELTER"
+      ],
+      "summary": "Take the boat ride with @npc{Doctor Swansea} in Chapter 1.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the story in Chapter 1 and take the boat with @npc{Swansea}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MEAT",
+      "displayName": "Just take a bite",
+      "description": "Embrace Clay Cox at your first meeting with Clay.",
+      "hidden": true,
+      "globalPercent": 33.4,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BEGINNING"
+      ],
+      "lockoutStage": 1,
+      "summary": "Embrace @npc{Clay Cox} at your first meeting with Clay.",
+      "guide": {
+        "kind": "standard",
+        "context": "This choice and sparing Clay cancel each other, and the game has one save slot. A copied save lets you get both in one playthrough.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Turn off @mechanic{Steam Cloud} for Vampyr."
+          },
+          {
+            "id": "s2",
+            "text": "When the boat reaches @loc{Pembroke Hospital}, quit the game and copy the folder @loc{%LOCALAPPDATA%\\AVGame\\Saved\\SaveGames}."
+          },
+          {
+            "id": "s3",
+            "text": "Mesmerize @npc{Clay Cox} at the hospital docks, lead Clay to the marked spot and choose to @mechanic{Embrace}."
+          },
+          {
+            "id": "s4",
+            "text": "This kills a citizen. Restore the copy before you continue if you want @mechanic{Not even once}.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_DONTNOD",
+      "displayName": "Merciful release",
+      "description": "Spare Clay Cox at your first meeting with Clay.",
+      "hidden": true,
+      "globalPercent": 49.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BEGINNING"
+      ],
+      "lockoutStage": 1,
+      "summary": "Spare @npc{Clay Cox} at your first meeting with Clay.",
+      "guide": {
+        "kind": "standard",
+        "context": "If you embraced Clay first, close the game and put your copied save folder back before this step.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "At the first meeting in Chapter 1, mesmerize @npc{Clay Cox}, lead Clay to the marked spot and choose to let Clay go."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RATS",
+      "displayName": "Pest control",
+      "description": "Eat 10 rats",
+      "hidden": false,
+      "globalPercent": 43.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Eat 10 rats.",
+      "guide": {
+        "kind": "standard",
+        "context": "Rats return after you leave and re-enter a safe house, or when you visit an area again later.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Use @mechanic{Vampire Senses} to spot rats outlined in red, then feed on 10 of them."
+          },
+          {
+            "id": "s2",
+            "text": "Look in the sewers, or in the @loc{cemetery north of Pembroke Hospital} near its safe house.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_STRANGE",
+      "displayName": "Unlife is strange",
+      "description": "Save this poor plant with water",
+      "hidden": false,
+      "globalPercent": 5.6,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MARY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Revive the dying plant in your hospital office with @item{Pure Water}.",
+      "guide": {
+        "kind": "standard",
+        "context": "The water becomes reachable in Chapter 4.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In @loc{West End}, go to the market square north of the @loc{Reid mansion}. Enter the blue, boarded-up building under a platform you can leap to."
+          },
+          {
+            "id": "s2",
+            "text": "Take the @item{Pure Water} from the medical cabinet in the right corner."
+          },
+          {
+            "id": "s3",
+            "text": "Water the small potted plant beside the workbench in your office at @loc{Pembroke Hospital}."
+          },
+          {
+            "id": "s4",
+            "text": "Sleep three nights, then interact with the plant again. If it has no green leaves yet, sleep more."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MORTAL",
+      "displayName": "The tools of the profession",
+      "description": "Find all melee weapons",
+      "hidden": false,
+      "globalPercent": 2.0,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "across playthrough",
+      "estMinutes": 45,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_ELEMENTARY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Find all 20 melee weapons.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Citizens who die or go missing take their weapons with them. In Chapter 6, copy your save, then embrace the owners without sleeping in between so no district turns hostile first. Collect everything before @mechanic{Guinea Pig}. After the weapon and district achievements unlock, put the copy back before finishing the game, for @mechanic{Not even once}. DLC and pre-order weapons are not needed.",
+        "collectibles": [
+          {
+            "id": "melee-machete",
+            "index": 1,
+            "group": "Found or won along the way",
+            "name": "Used Machete",
+            "location": "Start of the game",
+            "method": "Pick it up to defend yourself."
+          },
+          {
+            "id": "melee-scythe",
+            "index": 2,
+            "group": "Found or won along the way",
+            "name": "Used Scythe",
+            "location": "Chapter 1 tunnel past the bridge",
+            "method": "Take it from the right wall before the William Bishop fight."
+          },
+          {
+            "id": "melee-bludgeon",
+            "index": 3,
+            "group": "Found or won along the way",
+            "name": "Used Bludgeon",
+            "location": "Chapter 1",
+            "method": "Defeat @enemy{William Bishop}."
+          },
+          {
+            "id": "melee-hacksaw",
+            "index": 4,
+            "group": "Found or won along the way",
+            "name": "Used Hacksaw",
+            "location": "@loc{Pembroke Hospital} second floor",
+            "method": "Take it from the surgical room."
+          },
+          {
+            "id": "melee-cudgel",
+            "index": 5,
+            "group": "Found or won along the way",
+            "name": "Common Barbed Cudgel",
+            "location": "Chapter 2 hospital sewers",
+            "method": "Take it from behind the Skal on the wooden platform."
+          },
+          {
+            "id": "melee-hatchet",
+            "index": 6,
+            "group": "Found or won along the way",
+            "name": "Used Hatchet",
+            "location": "Northwest @loc{Whitechapel} warehouse, second floor",
+            "method": "During @npc{Barrett Lewis}' investigation, pull it from the post below the ledge with the box."
+          },
+          {
+            "id": "melee-mace",
+            "index": 7,
+            "group": "Found or won along the way",
+            "name": "Common Mace",
+            "location": "@loc{Sewer Skal} domain, Chapter 3",
+            "method": "Enter the hideout behind the red KEEP OUT door on the upper level."
+          },
+          {
+            "id": "melee-saber",
+            "index": 8,
+            "group": "Found or won along the way",
+            "name": "Remarkable Saber",
+            "location": "End of Chapter 4",
+            "method": "Defeat @enemy{Doris Fletcher}."
+          },
+          {
+            "id": "melee-axe",
+            "index": 9,
+            "group": "Found or won along the way",
+            "name": "Common Axe",
+            "location": "Sewers after @enemy{Leon Augustin}, Chapter 5",
+            "method": "Solve the three-valve water puzzle, lower the water and cross over. Teleport up to the bridge and take it before the sewer exit."
+          },
+          {
+            "id": "melee-seymour",
+            "index": 10,
+            "group": "Docks citizens",
+            "name": "Seymour's Bludgeon",
+            "location": "@loc{Docks}",
+            "method": "Embrace @npc{Seymour Fishburn}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-archer",
+            "index": 11,
+            "group": "Docks citizens",
+            "name": "Archer's Hatchet",
+            "location": "@loc{Docks}, west of the Turquoise Turtle",
+            "method": "Embrace @npc{Archer Woodbead} near the dock with Bishop's boat.",
+            "note": "Skals attack Archer in the eastern Docks. Win that rescue the same day you trigger it, or Archer dies.",
+            "missable": true
+          },
+          {
+            "id": "melee-booth",
+            "index": 12,
+            "group": "Docks citizens",
+            "name": "Booth's Axe",
+            "location": "@loc{Docks}",
+            "method": "Embrace @npc{Booth Digby}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-rodney",
+            "index": 13,
+            "group": "Docks citizens",
+            "name": "Rodney's Scythe",
+            "location": "Old Bridget's sewer hideout",
+            "method": "Enter through the @loc{Night Asylum}, take the stairs down near Harriet's room and follow the tunnel to @npc{Rodney Grader}. Embrace Rodney there. If Rodney has already returned to the @loc{Docks}, look in the marketplace.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-clay",
+            "index": 14,
+            "group": "Pembroke Hospital citizens",
+            "name": "Clay's Hatchet",
+            "location": "@loc{Pembroke Hospital}",
+            "method": "Embrace @npc{Clay Cox}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-newton",
+            "index": 15,
+            "group": "Pembroke Hospital citizens",
+            "name": "Newton's Saber",
+            "location": "@loc{Pembroke Hospital}",
+            "method": "Embrace @npc{Newton Blight}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-rakesh",
+            "index": 16,
+            "group": "Pembroke Hospital citizens",
+            "name": "Rakesh's Surgical Saw",
+            "location": "Rakesh's tent",
+            "method": "Embrace @npc{Rakesh Chadana}, then open the chest in the tent with the key.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-joe",
+            "index": 17,
+            "group": "Whitechapel and West End",
+            "name": "Joe's Barbed Cudgel",
+            "location": "Peterson house, upstairs",
+            "method": "Embrace @npc{Joe Peterson} for a key, then open the chest at the foot of a bed.",
+            "note": "Open the chest before you sleep.",
+            "missable": true
+          },
+          {
+            "id": "melee-louise",
+            "index": 18,
+            "group": "Whitechapel and West End",
+            "name": "Louise's Machete",
+            "location": "@loc{West End}",
+            "method": "Rescue @npc{Louise Teasdale} in the Chapter 5 sewers, then embrace Louise.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "melee-samuel",
+            "index": 19,
+            "group": "Chapter 6 extras",
+            "name": "Samuel Connor's Mace",
+            "location": "Basement of the old @loc{morgue}",
+            "method": "Embrace @npc{Corcoran Tippets}. Open Tippets' trunk in the upstairs doctors' office at @loc{Pembroke Hospital} for the @item{tiny key}, then unlock the trunk beside Samuel's body in the morgue.",
+            "note": "The basement door can be locked. The Chapter 6 insulin search leads you back, so go to the lowest level on that visit.",
+            "missable": true
+          },
+          {
+            "id": "melee-dragonbane",
+            "index": 20,
+            "group": "Chapter 6 extras",
+            "name": "True Dragonbane",
+            "location": "Secret chamber under the @loc{Temple Church}",
+            "method": "Solve Usher's plate puzzle as described under @mechanic{Bloody roots}.",
+            "missable": true
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HUNTER",
+      "displayName": "Keep your distance",
+      "description": "Find all ranged weapons",
+      "hidden": false,
+      "globalPercent": 2.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "across playthrough",
+      "estMinutes": 30,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MERCY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Find all 11 ranged weapons.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Citizens who die or go missing take their weapons with them. In Chapter 6, copy your save, then embrace the owners without sleeping in between so no district turns hostile first. Collect everything before @mechanic{Guinea Pig}. After the weapon and district achievements unlock, put the copy back before finishing the game, for @mechanic{Not even once}. DLC and pre-order weapons are not needed.",
+        "collectibles": [
+          {
+            "id": "ranged-revolver",
+            "index": 1,
+            "group": "Found or won along the way",
+            "name": "Used Revolver",
+            "location": "First shelter, upper floor",
+            "method": "You receive it automatically."
+          },
+          {
+            "id": "ranged-lupara",
+            "index": 2,
+            "group": "Found or won along the way",
+            "name": "Used Lupara",
+            "location": "Second @loc{warehouse}, Chapter 1",
+            "method": "Open the chest on the upper floor."
+          },
+          {
+            "id": "ranged-parabellum",
+            "index": 3,
+            "group": "Found or won along the way",
+            "name": "Common Pistol Parabellum",
+            "location": "@loc{Docks}, Chapter 3",
+            "method": "Defeat @enemy{Jimmy the Spark}."
+          },
+          {
+            "id": "ranged-pump",
+            "index": 4,
+            "group": "Found or won along the way",
+            "name": "Remarkable Pump Action Shotgun",
+            "location": "Eastern epidemic house, @loc{West End}",
+            "method": "Find it while investigating the source of the Chapter 4 epidemic."
+          },
+          {
+            "id": "ranged-double",
+            "index": 5,
+            "group": "Found or won along the way",
+            "name": "Good Double-Barrelled Shotgun",
+            "location": "Covered market, north @loc{West End}",
+            "method": "Defeat the enemies, teleport to the second floor and enter the chocolate shop."
+          },
+          {
+            "id": "ranged-edwina",
+            "index": 6,
+            "group": "Docks citizens",
+            "name": "Edwina's Double-Barrelled",
+            "location": "@loc{Docks}",
+            "method": "Embrace @npc{Edwina Cox}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "ranged-tom",
+            "index": 7,
+            "group": "Docks citizens",
+            "name": "Tom's Revolver",
+            "location": "@loc{Docks}",
+            "method": "Embrace @npc{Tom Watts}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "ranged-milton",
+            "index": 8,
+            "group": "Pembroke Hospital citizens",
+            "name": "Milton's Shotgun",
+            "location": "@loc{Pembroke Hospital}",
+            "method": "Buy it from @npc{Milton Hooks} or embrace Milton.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "ranged-joepistol",
+            "index": 9,
+            "group": "Whitechapel and West End",
+            "name": "Joe's Semi-Automatic Pistol",
+            "location": "@loc{Whitechapel}",
+            "method": "Embrace @npc{Harry Peterson}. If you embraced Joe, resolving Harry's investigation also gives it.",
+            "note": "Get it before Harry dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "ranged-albert",
+            "index": 10,
+            "group": "Whitechapel and West End",
+            "name": "Albert's Revolver",
+            "location": "@loc{Whitechapel}",
+            "method": "Embrace @npc{Albert Palmer}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "ranged-clarence",
+            "index": 11,
+            "group": "Whitechapel and West End",
+            "name": "Clarence's Parabellum",
+            "location": "@loc{West End}",
+            "method": "Embrace @npc{Clarence Crossley}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_EXTRA",
+      "displayName": "Weapons of choice",
+      "description": "Find all off-hand weapons",
+      "hidden": false,
+      "globalPercent": 2.4,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": true,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "across playthrough",
+      "estMinutes": 30,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MERCY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Find all 13 off-hand weapons.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Citizens who die or go missing take their weapons with them. In Chapter 6, copy your save, then embrace the owners without sleeping in between so no district turns hostile first. Collect everything before @mechanic{Guinea Pig}. After the weapon and district achievements unlock, put the copy back before finishing the game, for @mechanic{Not even once}. DLC and pre-order weapons are not needed.",
+        "collectibles": [
+          {
+            "id": "off-stake",
+            "index": 1,
+            "group": "Found or won along the way",
+            "name": "Used Stake",
+            "location": "Chapter 1, next building after enemies break in",
+            "method": "Teleport across to it and search the corpse downstairs."
+          },
+          {
+            "id": "off-liston",
+            "index": 2,
+            "group": "Found or won along the way",
+            "name": "Used Liston Knife",
+            "location": "@loc{Morgue} basement autopsy room",
+            "method": "During @mechanic{Night Shift}, take the @item{basement key} from the upstairs office left of the Skal. Then take the knife from the back table.",
+            "note": "Get it before you hand in the medicine. Otherwise the basement can stay locked until the story returns in Chapter 6."
+          },
+          {
+            "id": "off-priwen",
+            "index": 3,
+            "group": "Found or won along the way",
+            "name": "Used Priwen Stake",
+            "location": "Second @loc{Priwen outpost}, upstairs",
+            "method": "Follow Thelma's investigation @mechanic{Wrong Target} and take it from the table.",
+            "note": "Get it while Thelma is alive and the investigation is open.",
+            "missable": true
+          },
+          {
+            "id": "off-truncheon",
+            "index": 4,
+            "group": "Found or won along the way",
+            "name": "Used Truncheon",
+            "location": "End of Chapter 2",
+            "method": "Defeat @enemy{Vincent Sheen} and @enemy{Toby Sheen}.",
+            "note": "The drop sometimes fails. Copy your save before the fight and check your inventory right after. Replaying the fight may not help, and then you need a new playthrough.",
+            "missable": true
+          },
+          {
+            "id": "off-dagger",
+            "index": 5,
+            "group": "Found or won along the way",
+            "name": "Good Dagger",
+            "location": "@loc{Ascalon Club}, second floor",
+            "method": "Pick it up on the upper floor."
+          },
+          {
+            "id": "off-charlotte",
+            "index": 6,
+            "group": "Found or won along the way",
+            "name": "Charlotte's Stake",
+            "location": "@loc{West End}",
+            "method": "Finish @npc{Charlotte Ashbury}'s investigation to receive it. On the way, enter @npc{Venus Crossley}'s house with Mesmerize level 4, teleport from its balcony across the street and follow the blood trail.",
+            "note": "Embracing Charlotte also gives it. Get it before Charlotte dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-sabrina",
+            "index": 7,
+            "group": "Docks citizens",
+            "name": "Sabrina's Dagger",
+            "location": "@loc{Docks}",
+            "method": "Embrace @npc{Sabrina Cavendish}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-ichabod",
+            "index": 8,
+            "group": "Docks citizens",
+            "name": "Ichabod's Stake",
+            "location": "Western @loc{Docks}",
+            "method": "Embrace @npc{Ichabod Throgmorton}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-giselle",
+            "index": 9,
+            "group": "Docks citizens",
+            "name": "Giselle's Dagger",
+            "location": "Western @loc{Docks}",
+            "method": "Embrace @npc{Giselle Paxton}, or kill Giselle if she appears as an armed enemy in riot gear at an event marker.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-gwyneth",
+            "index": 10,
+            "group": "Pembroke Hospital citizens",
+            "name": "Gwyneth Surgical Knife",
+            "location": "@loc{Pembroke Hospital}",
+            "method": "Embrace @npc{Gwyneth Branagan}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-thoreau",
+            "index": 11,
+            "group": "Pembroke Hospital citizens",
+            "name": "Thoreau's Surgical Knife",
+            "location": "Doctors' office, hospital upstairs",
+            "method": "Embrace @npc{Thoreau Strickland}, then open the right medical cabinet with the key.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-cristina",
+            "index": 12,
+            "group": "Whitechapel and West End",
+            "name": "Cristina's Dagger",
+            "location": "@loc{Whitechapel}",
+            "method": "Embrace @npc{Cristina Popa}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "off-charles",
+            "index": 13,
+            "group": "Whitechapel and West End",
+            "name": "Charles' Truncheon",
+            "location": "@loc{West End}",
+            "method": "Embrace @npc{Charles Albright}.",
+            "note": "Get it before this citizen dies or goes missing.",
+            "missable": true
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ELEMENTARY",
+      "displayName": "Bloody roots",
+      "description": "Find the Recollection of Paulus Aurelianus behind the secret wall under the Temple Church.",
+      "hidden": true,
+      "globalPercent": 5.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MERCY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Find the @item{Recollection of Paulus Aurelianus} behind the secret wall under the Temple Church.",
+      "guide": {
+        "kind": "standard",
+        "context": "Reading Usher Talltree's notebook loses the clue you need until a new playthrough. Keep @loc{West End} from turning hostile until you are done.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "From Chapter 5, visit @npc{Usher Talltree} under the @loc{Temple Church} in northern West End. Go through the dialogue options to start @mechanic{Pandora's Box}."
+          },
+          {
+            "id": "s2",
+            "text": "After rescuing Swansea, go to the @loc{theatre} basement and read the note pinned by the locked safe."
+          },
+          {
+            "id": "s3",
+            "text": "Kill the two enemies on the top floor, take their key and open the safe to get the @item{notebook}."
+          },
+          {
+            "id": "s4",
+            "text": "Do not read the notebook. Stand still until the read prompt disappears, then open no menus until the notebook is back with @npc{Usher}.",
+            "kind": "warning"
+          },
+          {
+            "id": "s5",
+            "text": "Return it to @npc{Usher} and say you did not read it. You receive @item{Origin of the Brotherhood}."
+          },
+          {
+            "id": "s6",
+            "text": "Look at the drawing in the document's top right corner. It shows which symbol belongs to each of the four floor plates by Usher's stairs."
+          },
+          {
+            "id": "s7",
+            "text": "Step on the plates in this order: fish, circle, square, circle, fish, diamond. Some games show the circle as a P. Match each name to the symbol in your own drawing."
+          },
+          {
+            "id": "s8",
+            "text": "Let each plate's grinding sound stop before you step on the next one."
+          },
+          {
+            "id": "s9",
+            "text": "Enter the opened wall and interact with the @item{bier} to take the @item{Recollections}. Interact again to take @item{True Dragonbane}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_GATHERER",
+      "displayName": "Lore keeper",
+      "description": "Gather all collectibles",
+      "hidden": false,
+      "globalPercent": 2.9,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "across playthrough",
+      "estMinutes": 90,
+      "stage": 7,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_ELEMENTARY"
+      ],
+      "lockoutStage": 7,
+      "summary": "Collect all 30 documents.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Several documents depend on a living citizen. Get them before you embrace anyone or let a district turn hostile. Collect the other 29 before you start @mechanic{Guinea Pig}, because you cannot go back. The last one is inside that area, before the final boss.",
+        "ordered": true,
+        "collectibles": [
+          {
+            "id": "doc-01",
+            "index": 1,
+            "group": "Prologue",
+            "name": "Weakness of Vampires: Fire and Sun",
+            "location": "@loc{Southwark}, first hideout",
+            "method": "Take it from the shelf across the room after you barricade the door.",
+            "note": "You can walk back to the hideout later."
+          },
+          {
+            "id": "doc-02",
+            "index": 2,
+            "group": "Chapter 1",
+            "name": "New Practices, New Tactics",
+            "location": "Second @loc{warehouse} on the blood trail",
+            "method": "Search the drained corpse inside."
+          },
+          {
+            "id": "doc-03",
+            "index": 3,
+            "group": "Chapter 1",
+            "name": "About the Use of Garlic and Wooden Stakes",
+            "location": "@loc{Pembroke Hospital} ground floor",
+            "method": "In Thomas Elwood's room, check beside Thelma Howcroft's bed."
+          },
+          {
+            "id": "doc-04",
+            "index": 4,
+            "group": "Chapter 2",
+            "name": "Rare Species of Vampires",
+            "location": "@npc{Swansea}'s office, hospital second floor",
+            "method": "Pick it up in the office."
+          },
+          {
+            "id": "doc-05",
+            "index": 5,
+            "group": "Chapter 2",
+            "name": "The Ban of the Dragon",
+            "location": "@loc{Sewers} by the hospital",
+            "method": "Search the corpse during @mechanic{A Rat in the Hospital}."
+          },
+          {
+            "id": "doc-06",
+            "index": 6,
+            "group": "Chapter 2",
+            "name": "Hail to Our Fallen Comrades!",
+            "location": "Second @loc{Priwen outpost} in Whitechapel",
+            "method": "Follow Thelma's investigation @mechanic{Wrong Target} and open the green safe upstairs.",
+            "note": "Get it while Thelma is alive and the investigation is open.",
+            "missable": true
+          },
+          {
+            "id": "doc-07",
+            "index": 7,
+            "group": "Chapter 2",
+            "name": "The Antique Figure of the Vrykolakas",
+            "location": "@npc{Darius Petrescu}'s house",
+            "method": "Check the storage room."
+          },
+          {
+            "id": "doc-08",
+            "index": 8,
+            "group": "Chapter 2",
+            "name": "Blood as Addiction",
+            "location": "@loc{Whitechapel} hideout east of the dispensary",
+            "method": "Upstairs, open a red KEEP OUT door and defeat the two enemies."
+          },
+          {
+            "id": "doc-09",
+            "index": 9,
+            "group": "Chapter 2",
+            "name": "Professional Vampire Hunters",
+            "location": "Peterson house in @loc{Whitechapel}, upper floor",
+            "method": "Knock, and use Mesmerize if @npc{Harry Peterson} refuses to let you in. Take it from the desk upstairs."
+          },
+          {
+            "id": "doc-10",
+            "index": 10,
+            "group": "Chapter 2",
+            "name": "Fertile Is the Belly of the Beast!",
+            "location": "@npc{Mortimer Goswick}'s flat, south of the hospital",
+            "method": "Eavesdrop on Mortimer and confront Mortimer in the @mechanic{Burn After Reading} investigation to get the key. Embracing Mortimer also gives it.",
+            "note": "Do not lose Mortimer before you have the key.",
+            "missable": true
+          },
+          {
+            "id": "doc-11",
+            "index": 11,
+            "group": "Chapter 3",
+            "name": "Holy Symbols and Orichalcum",
+            "location": "@loc{Stonebridge Cemetery}, north-east side",
+            "method": "Jump up to the small ledge and search the corpse."
+          },
+          {
+            "id": "doc-12",
+            "index": 12,
+            "group": "Chapter 3",
+            "name": "Laughing at the Guard",
+            "location": "@loc{Southwark} foundry",
+            "method": "Kill the beast there for the @item{Foundry Key}. In the second foundry building, unlock the top-floor office and check the back shelf."
+          },
+          {
+            "id": "doc-13",
+            "index": 13,
+            "group": "Chapter 3",
+            "name": "Supremacy of Ekons",
+            "location": "@loc{Sewer Skal lair}",
+            "method": "In the room where Harriet is held, check the left corner."
+          },
+          {
+            "id": "doc-14",
+            "index": 14,
+            "group": "Chapter 3",
+            "name": "Origin of the Skals",
+            "location": "Outside the @loc{Night Asylum}",
+            "method": "After Sean's choice, check the barrel and boxes by the fence near the medicine cart."
+          },
+          {
+            "id": "doc-15",
+            "index": 15,
+            "group": "Chapter 3",
+            "name": "The Vampire Club",
+            "location": "Hidden hideout west of the hospital",
+            "method": "On the map, go left from the H in Hospital to the small blue circle."
+          },
+          {
+            "id": "doc-16",
+            "index": 16,
+            "group": "Chapter 3",
+            "name": "Vampire Factions and Skals",
+            "location": "Night market south of the @loc{Night Asylum}",
+            "method": "Buy it from @npc{Martin Nightingale}.",
+            "note": "Buy it before Martin dies or goes missing.",
+            "missable": true
+          },
+          {
+            "id": "doc-17",
+            "index": 17,
+            "group": "Chapter 4",
+            "name": "The Blood Night Tragedy",
+            "location": "@npc{Lady Ashbury}'s study",
+            "method": "After the long talk, go back into the mansion and check the study table upstairs.",
+            "note": "Take it in Chapter 4. The house can be closed in Chapter 5."
+          },
+          {
+            "id": "doc-18",
+            "index": 18,
+            "group": "Chapter 4",
+            "name": "Vampires Feed on Our Soul!",
+            "location": "@npc{Mason Swanborough}'s home, north-west of the cemetery",
+            "method": "With Mesmerize level 3, force your way into the upstairs home. Check the drawer in the right-hand room.",
+            "note": "Take it while Mason is alive.",
+            "missable": true
+          },
+          {
+            "id": "doc-19",
+            "index": 19,
+            "group": "Chapter 4",
+            "name": "The Blood Goddess Heresy",
+            "location": "Hideout east of the cemetery",
+            "method": "Give Mason the 4 @item{Braille texts}: on the bed upstairs in Cadogan Bates' house, on a corpse in the Docks, on a corpse downstairs in the West End mall dress shop, and in the sewers east of the cemetery. For that fourth one, teleport up where two enemies stand and check the drawer by a broken wall in the tunnel. Use Mason's code on the locked door at that spot, then check the cabinet upstairs in the hideout.",
+            "note": "Do this before Mason dies. If @loc{Whitechapel} is already hostile, the door opens without the code.",
+            "missable": true
+          },
+          {
+            "id": "doc-20",
+            "index": 20,
+            "group": "Chapter 4",
+            "name": "Extermination of the Rodents",
+            "location": "@loc{Sewers} under Stonebridge Cemetery",
+            "method": "Search the corpse beside a burning barrel."
+          },
+          {
+            "id": "doc-21",
+            "index": 21,
+            "group": "Chapter 4",
+            "name": "The Ichor's Threat",
+            "location": "Alley behind the @loc{Grand Theatre}",
+            "method": "Follow the blood trail north-west of Ashbury's manor and search the corpse."
+          },
+          {
+            "id": "doc-22",
+            "index": 22,
+            "group": "Chapter 4",
+            "name": "The Lost Library",
+            "location": "Crossley house near the @loc{Ascalon Club}",
+            "method": "Mesmerize your way in and check the furniture by the upstairs bed.",
+            "note": "Needs Mesmerize level 4. Collect it before the Crossleys die.",
+            "missable": true
+          },
+          {
+            "id": "doc-23",
+            "index": 23,
+            "group": "Chapter 4",
+            "name": "The Heresy of the Pure Blood",
+            "location": "Courtyard north-west of the @loc{Reid mansion}",
+            "method": "Beat the Ekon outside, enter @npc{Kimura Tadao}'s building and check the back table.",
+            "note": "Talk to Kimura before you sleep, or Kimura dies."
+          },
+          {
+            "id": "doc-24",
+            "index": 24,
+            "group": "Chapter 4",
+            "name": "History and Purpose of the Ascalon Club",
+            "location": "@loc{Ascalon Club}, ground floor",
+            "method": "Take it from the desk in the office beside the main staircase."
+          },
+          {
+            "id": "doc-25",
+            "index": 25,
+            "group": "Chapter 4",
+            "name": "Of the Recreational Use of Blood",
+            "location": "@loc{Ascalon Club} basement",
+            "method": "Take the @item{basement key} from a plate facing the bar on the second floor. Then head down to the basement and search the right wall below the stairs."
+          },
+          {
+            "id": "doc-26",
+            "index": 26,
+            "group": "Chapter 5",
+            "name": "The Violence of Vulkods",
+            "location": "Sewers on the way to Dawson's",
+            "method": "Defeat @enemy{Leon Augustin}."
+          },
+          {
+            "id": "doc-27",
+            "index": 27,
+            "group": "Chapter 5",
+            "name": "The Crime of Lost Knowledge",
+            "location": "Under the @loc{Temple Church}",
+            "method": "Take it from the table in front of @npc{Usher Talltree}."
+          },
+          {
+            "id": "doc-28",
+            "index": 28,
+            "group": "Chapter 5",
+            "name": "The Vampire Knight",
+            "location": "@loc{Theatre} basement",
+            "method": "During Swansea's rescue, check the shelf by the small side room door."
+          },
+          {
+            "id": "doc-29",
+            "index": 29,
+            "group": "Chapter 6",
+            "name": "Origin of the Brotherhood",
+            "location": "@npc{Usher Talltree}",
+            "method": "Fetch the notebook as described under @mechanic{Bloody roots}. Return it to Usher unread.",
+            "note": "Reading the notebook loses this document.",
+            "missable": true
+          },
+          {
+            "id": "doc-30",
+            "index": 30,
+            "group": "Chapter 6",
+            "name": "The Myth of the Horned Vampire",
+            "location": "@loc{Sewers} behind the Ascalon Club",
+            "method": "During @mechanic{Guinea Pig}, check the box left of a short staircase.",
+            "note": "Take it before the final boss.",
+            "missable": true
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HYPOCRITICAL",
+      "displayName": "Hippocratic oath",
+      "description": "Heal 10 citizens",
+      "hidden": false,
+      "globalPercent": 34.9,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BEGINNING"
+      ],
+      "lockoutStage": 6,
+      "summary": "Heal 10 citizens.",
+      "guide": {
+        "kind": "standard",
+        "context": "The @mechanic{citizen menu} shows sickness as 1 to 3 yellow spores. Higher levels cost more ingredients. Sleeping makes more citizens sick.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Talk to citizens so their health shows in the menu."
+          },
+          {
+            "id": "s2",
+            "text": "Craft the cure for a sick citizen at a @mechanic{workbench}. Buy headache, migraine and neuralgia cures from @npc{Dorothy Crane} in @loc{Whitechapel}."
+          },
+          {
+            "id": "s3",
+            "text": "Talk to the sick citizen and hand over the medicine. Treat 10 patients."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MECHANICAL",
+      "displayName": "That's better",
+      "description": "Upgrade a weapon with a module",
+      "hidden": false,
+      "globalPercent": 52.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MASTER"
+      ],
+      "lockoutStage": 6,
+      "summary": "Add a module to a weapon.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "After upgrading a weapon at a @mechanic{workbench}, buy one of the @item{module} options."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MASTER",
+      "displayName": "Work in progress",
+      "description": "Upgrade a weapon",
+      "hidden": false,
+      "globalPercent": 63.6,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BEGINNING"
+      ],
+      "lockoutStage": 6,
+      "summary": "Upgrade a weapon.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Upgrade any weapon at a @mechanic{workbench} in a hideout or in your hospital office. Materials come from enemies, containers and merchants."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_DEADLY",
+      "displayName": "Solid metal gear",
+      "description": "Upgrade a weapon to level 5",
+      "hidden": false,
+      "globalPercent": 25.1,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MARY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Upgrade one weapon to level 5.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Upgrade the same weapon at a @mechanic{workbench} until it reaches level 5."
+          },
+          {
+            "id": "s2",
+            "text": "From Chapter 4, @loc{West End} merchants such as the one near the @loc{Ascalon Club} sell most upgrade materials.",
+            "kind": "tip"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_DEAL",
+      "displayName": "Interview with the vampire",
+      "description": "Decide Dorothy Crane's fate in Chapter 2.",
+      "hidden": true,
+      "globalPercent": 44.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "story",
+      "estMinutes": 150,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BEGINNING"
+      ],
+      "summary": "Decide @npc{Dorothy Crane}'s fate in Chapter 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the Chapter 2 story to your confrontation with @npc{Dorothy} and make a choice."
+          },
+          {
+            "id": "s2",
+            "text": "For @mechanic{Not even once}, let @npc{Dorothy} live.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_VENGEANCE",
+      "displayName": "Sacrificial lamb",
+      "description": "Decide Sean Hampton's fate in Chapter 3.",
+      "hidden": true,
+      "globalPercent": 33.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "story",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FERGAL"
+      ],
+      "summary": "Decide @npc{Sean Hampton}'s fate in Chapter 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Every choice unlocks it. For @mechanic{Not even once}, do not embrace Sean. Turning needs both of Sean's @mechanic{hints} and 500 XP. A spared Sean later mutates, which can turn @loc{the Docks} hostile.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "After the sewers, return to the @loc{Night Asylum}, confront @npc{Sean} and choose to spare, embrace or turn Sean."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_POLITICS",
+      "displayName": "Prepare to die",
+      "description": "Decide Aloysius Dawson's fate in Chapter 5.",
+      "hidden": true,
+      "globalPercent": 22.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "story",
+      "estMinutes": 90,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_DORIS"
+      ],
+      "summary": "Decide @npc{Aloysius Dawson}'s fate in Chapter 5.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the story to @loc{Dawson's mansion} and choose what happens to @npc{Aloysius}."
+          },
+          {
+            "id": "s2",
+            "text": "For @mechanic{Not even once}, turn @npc{Aloysius}. This costs XP.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MERCY",
+      "displayName": "The Dying Swansea",
+      "description": "Decide Edgar Swansea's fate at the end of Chapter 5.",
+      "hidden": true,
+      "globalPercent": 21.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "story",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MACCULLUM"
+      ],
+      "summary": "Decide @npc{Edgar Swansea}'s fate at the end of Chapter 5.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the rescue into the @loc{theatre basement} and choose what happens to @npc{Swansea}."
+          },
+          {
+            "id": "s2",
+            "text": "For @mechanic{Not even once}, turn @npc{Swansea}. This costs XP.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ANARCHY",
+      "displayName": "Anarchy in the UK",
+      "description": "Turn a district to hostile status",
+      "hidden": false,
+      "globalPercent": 11.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MERCY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Turn one district hostile.",
+      "guide": {
+        "kind": "standard",
+        "context": "A district turns hostile when its health falls below 50%. Its citizens then die, so take its weapons and documents first.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "In Chapter 6, copy your save folder before you embrace anyone."
+          },
+          {
+            "id": "s2",
+            "text": "To need fewer victims, sleep several nights until citizens show level 3 sickness.",
+            "kind": "tip"
+          },
+          {
+            "id": "s3",
+            "text": "Embrace citizens in one district. With level 3 sickness, 2 to 4 are usually enough."
+          },
+          {
+            "id": "s4",
+            "text": "Sleep at a hideout so the district status updates. If the district holds out, embrace more of its citizens."
+          },
+          {
+            "id": "s5",
+            "text": "After this and @mechanic{London's burning}, close the game and put your copied save back."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_EVIL",
+      "displayName": "A taste for blood",
+      "description": "Finish the game's story.",
+      "hidden": true,
+      "globalPercent": 19.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "story",
+      "estMinutes": 30,
+      "stage": 7,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_DISASTER"
+      ],
+      "summary": "Finish the game's story.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "After the final boss, play Chapter 7 through to the end."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HUMAN",
+      "displayName": "Not even once",
+      "description": "Finish the game on Normal or Hard difficulty without embracing any citizen.",
+      "hidden": true,
+      "globalPercent": 6.8,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "full playthrough",
+      "estMinutes": 120,
+      "stage": 7,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_DISASTER"
+      ],
+      "lockoutStage": 7,
+      "summary": "Finish the game on Normal or Hard difficulty without embracing any citizen.",
+      "guide": {
+        "kind": "standard",
+        "context": "Skals, hunters and other attacking enemies are safe to kill. Citizens who die, vanish or turn into monsters on their own do not void it. Story difficulty cannot unlock it.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Play on @mechanic{Normal} or @mechanic{Hard} and never choose to @mechanic{Embrace} a citizen."
+          },
+          {
+            "id": "s2",
+            "text": "Let @npc{Clay Cox} and @npc{Dorothy Crane} live."
+          },
+          {
+            "id": "s3",
+            "text": "Turn @npc{Sean} if you have the option, otherwise spare Sean."
+          },
+          {
+            "id": "s4",
+            "text": "A spared Sean later mutates, which can turn @loc{the Docks} hostile and cost you weapons and documents there. Do not kill the mutated Sean.",
+            "kind": "warning"
+          },
+          {
+            "id": "s5",
+            "text": "In the @enemy{Mary} fight, do not drink from the wounded @npc{vicar}.",
+            "kind": "warning"
+          },
+          {
+            "id": "s6",
+            "text": "In Chapter 5, turn @npc{Aloysius Dawson}, let @npc{McCullum} go and turn @npc{Swansea}. Turning costs XP."
+          },
+          {
+            "id": "s7",
+            "text": "Finish the story. If you embraced citizens for weapons, restore your backup first."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FERGAL",
+      "displayName": "Defeat the beast",
+      "description": "Defeat Fergal in Chapter 3.",
+      "hidden": true,
+      "globalPercent": 33.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story",
+      "estMinutes": 120,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_DEAL"
+      ],
+      "summary": "Defeat @enemy{Fergal} in Chapter 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the story into the @loc{Docks} sewers and defeat @enemy{Fergal}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MARY",
+      "displayName": "Hail Mary",
+      "description": "Defeat Mary in Chapter 3.",
+      "hidden": true,
+      "globalPercent": 30.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_VENGEANCE"
+      ],
+      "summary": "Defeat @enemy{Mary} in Chapter 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Near a quarter of Mary's health, Mary drains the wounded vicar and recovers about half of it.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Follow the story to the cemetery fight after Sean's choice and defeat @enemy{Mary}."
+          },
+          {
+            "id": "s2",
+            "text": "For @mechanic{Not even once}, do not drink from the wounded @npc{vicar} during this fight.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_DORIS",
+      "displayName": "Death on stage",
+      "description": "Defeat Doris Fletcher in Chapter 4.",
+      "hidden": true,
+      "globalPercent": 24.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story",
+      "estMinutes": 180,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MARY"
+      ],
+      "summary": "Defeat @enemy{Doris Fletcher} in Chapter 4.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Defeat @enemy{Doris} in the @loc{Whitechapel theatre} at the end of Chapter 4."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MACCULLUM",
+      "displayName": "Bury the hatchet",
+      "description": "Defeat McCullum in Chapter 5.",
+      "hidden": true,
+      "globalPercent": 22.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "story",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_POLITICS"
+      ],
+      "summary": "Defeat @enemy{McCullum} in Chapter 5.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "If you are underleveled, upgrade your weapon, health and stamina before the fight.",
+            "kind": "tip"
+          },
+          {
+            "id": "s2",
+            "text": "Defeat @enemy{McCullum} at @loc{Pembroke Hospital}. The @mechanic{Abyss} ultimate holds McCullum still so you can attack."
+          },
+          {
+            "id": "s3",
+            "text": "After the fight, for @mechanic{Not even once}, let @npc{McCullum} go.",
+            "kind": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_DISASTER",
+      "displayName": "Unnatural Disaster",
+      "description": "Defeat the Disaster, the final boss of Chapter 6.",
+      "hidden": true,
+      "globalPercent": 19.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "story",
+      "estMinutes": 60,
+      "stage": 7,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MERCY"
+      ],
+      "summary": "Defeat the @enemy{Disaster}, the final boss of Chapter 6.",
+      "guide": {
+        "kind": "standard",
+        "context": "The boss grows stronger with every citizen you have embraced.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Defeat @enemy{Disaster Harriet} in the sewers."
+          },
+          {
+            "id": "s2",
+            "text": "Defeat the second, faster boss. Keep stamina ready to dodge, strike once, then back off."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_LONDON",
+      "displayName": "London's burning",
+      "description": "Turn all four districts hostile.",
+      "hidden": true,
+      "globalPercent": 3.6,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_ANARCHY"
+      ],
+      "lockoutStage": 6,
+      "summary": "Turn all four districts hostile.",
+      "guide": {
+        "kind": "standard",
+        "context": "The earliest chance is Chapter 4, when West End opens. Chapter 6 with a copied save keeps your main run safe.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Push @loc{the Docks}, @loc{Pembroke Hospital}, @loc{Whitechapel} and @loc{West End} below 50% health by embracing citizens."
+          },
+          {
+            "id": "s2",
+            "text": "Sleep at a hideout to update the status. If a district holds out, embrace more of its citizens."
+          },
+          {
+            "id": "s3",
+            "text": "Restore your copied save afterward."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_SHELTER",
+    "ACH_BEGINNING",
+    "ACH_MEAT",
+    "ACH_DONTNOD",
+    "ACH_MASTER",
+    "ACH_MECHANICAL",
+    "ACH_HYPOCRITICAL",
+    "ACH_RATS",
+    "ACH_DEAL",
+    "ACH_FERGAL",
+    "ACH_VENGEANCE",
+    "ACH_MARY",
+    "ACH_DEADLY",
+    "ACH_STRANGE",
+    "ACH_DORIS",
+    "ACH_POLITICS",
+    "ACH_MACCULLUM",
+    "ACH_MERCY",
+    "ACH_ELEMENTARY",
+    "ACH_EXTRA",
+    "ACH_HUNTER",
+    "ACH_MORTAL",
+    "ACH_ANARCHY",
+    "ACH_LONDON",
+    "ACH_GATHERER",
+    "ACH_DISASTER",
+    "ACH_HUMAN",
+    "ACH_EVIL"
+  ]
+}

@@ -1,0 +1,859 @@
+{
+  "game": {
+    "appid": 2378900,
+    "slug": "the-coffin-of-andy-and-leyley",
+    "title": "The Coffin of Andy and Leyley",
+    "version": "1.0",
+    "lastPatchChecked": "2026-11-01",
+    "estTotalHours": 12,
+    "difficultyRating": 3,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-12-02"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Episode 1",
+      "description": "Finish Episode 1, taking the balcony ending first. Save before the Warden knocks, or just reload after the balcony ending.",
+      "achievementRefs": [
+        "WARDEN_WINS",
+        "EP1_CLEAR"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Episode 2 up to the basement",
+      "description": "Do the cult hideout side trip, the closet ending, and the flower-bridge dream, then shoot the hitman once with \"Shoot.\". Save at the hitman choice and again at the basement.",
+      "achievementRefs": [
+        "SUMMON_LU",
+        "HITMAN_WINS",
+        "PRESENT"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Episode 2 routes",
+      "description": "From one save at the basement choice, play the Burial route to its \"Never\" ending, then reload and play the Decay route for the key door and the end of Episode 2.",
+      "achievementRefs": [
+        "TRUEEND",
+        "VISION_WATCHER",
+        "EP2_CLEAR"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Episode 3 prologue",
+      "description": "On the Decay route, do the prologue: time capsule, gas station, the \"Andy\" ending, the camp kid, and the portal timer. Save before the forest ring puzzle.",
+      "achievementRefs": [
+        "TIME_CAPSULE",
+        "UNDETECTED",
+        "LEYLEYWINS_END",
+        "NO_WITNESSES",
+        "HAPPY_END"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Route 1: Nah, it is okay",
+      "description": "Finish Episode 3 on the branch where Andrew kills Ashley in the dream.",
+      "achievementRefs": [
+        "FULL_MARKS",
+        "MATH",
+        "SISTER_SLAUGHTERER",
+        "EP3D_CLEAR"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Route 2: BANG BANG",
+      "description": "Replay the prologue from the vision save on the branch where Ashley shoots Andrew, then do the tag chase and both ring endings.",
+      "achievementRefs": [
+        "PROPHECY_FULFILLER",
+        "SPLAT",
+        "SHOTSEND"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "EP1_CLEAR",
+      "displayName": "Episode 1 Clear",
+      "description": "Cleared episode 1.",
+      "hidden": false,
+      "globalPercent": 78.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "WARDEN_WINS"
+      ],
+      "summary": "Finish Episode 1 by escaping the apartment.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "finish",
+            "text": "Play Episode 1 through to its end and escape the apartment."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "HITMAN_WINS",
+      "displayName": "Hitman Wins!",
+      "description": "Found the hitman.",
+      "hidden": false,
+      "globalPercent": 62.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "SUMMON_LU"
+      ],
+      "summary": "Get killed by the hitman by opening the closet in the motel room in Episode 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "The game offers a way back, so no save is needed.",
+        "steps": [
+          {
+            "id": "closet",
+            "text": "Once the hitman has gone into your motel room, follow him in and open the closet along the top wall."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "VISION_WATCHER",
+      "displayName": "Vision Watcher",
+      "description": "Found an unexpected spectator.",
+      "hidden": false,
+      "globalPercent": 23.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "PRESENT"
+      ],
+      "summary": "Talk to the demon behind the top door in Ashley's vision on the Decay route in Episode 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. Save at the basement choice before you pick, so you can still play Burial later. Take extra flowers, and do not skip the second black key.",
+        "steps": [
+          {
+            "id": "choice",
+            "text": "At the basement choice, pick \"No. But trust the trinket.\", then \"Reflect\" at the olive branch. Picking \"Fuck that!\" first also starts Decay."
+          },
+          {
+            "id": "first-key",
+            "text": "In the vision, take the flowers beside the door frame to reach the plank. Use the plank to reach the flowers on the right, then use flowers to cross to the island at top left and take the black key."
+          },
+          {
+            "id": "second-key",
+            "text": "A second black key appears next to the locked door. Take it and unlock the door."
+          },
+          {
+            "id": "demon",
+            "text": "In the next area, enter the top doorway, then speak with the @npc{Demon} in the upper-left corner."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "PRESENT",
+      "displayName": "Present",
+      "description": "Found a present.",
+      "hidden": false,
+      "globalPercent": 24.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "HITMAN_WINS"
+      ],
+      "summary": "Pick up the present at the end of the flower-bridge dream in Episode 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "This is Ashley's dream while she sleeps in the hitman's car. It has two areas.",
+        "steps": [
+          {
+            "id": "spare",
+            "text": "Collect every flower in the first area. Walk back over bridges you already built instead of placing new flowers, so you leave the area with 1 spare flower."
+          },
+          {
+            "id": "door",
+            "text": "Take the flower door, not the doors with eyes."
+          },
+          {
+            "id": "bridge",
+            "text": "In the second area, use the spare flower to finish the broken bridge near the exit door, then pick up the present. This also gives Star #4."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "SUMMON_LU",
+      "displayName": "Unknown Summon",
+      "description": "Summoned an unknown entity.",
+      "hidden": false,
+      "globalPercent": 15.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "EP1_CLEAR"
+      ],
+      "summary": "Summon @npc{Lord Unknown} at the cult hideout in Episode 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "This needs a trip back to the hideout after the hitman scene, so do not go into the motel room first. If you enter the room first, the game lets you go back; otherwise reload a save from before that scene.",
+        "steps": [
+          {
+            "id": "skip-room",
+            "text": "When Andrew returns to Ashley and the hitman walks into the motel room, do not follow."
+          },
+          {
+            "id": "hideout",
+            "text": "Return to the cult hideout. Use the doorway beside the elevator, examine the elevator doors at the top, then head to the stairs to start a cutscene."
+          },
+          {
+            "id": "eye",
+            "text": "When the cutscene ends, examine any red eye painted on the floor."
+          },
+          {
+            "id": "candles",
+            "text": "Light all nine candles around the room, then turn on the music at the left end of the counter at the top."
+          },
+          {
+            "id": "leave",
+            "text": "Watch the scene, then leave the hideout."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "EP2_CLEAR",
+      "displayName": "Episode 2 Clear",
+      "description": "Cleared episode 2.",
+      "hidden": false,
+      "globalPercent": 64.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "PRESENT"
+      ],
+      "summary": "Finish Episode 2 by leaving the parents' house in the car.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "finish",
+            "text": "Play Episode 2 through the scene where the siblings drive away from the parents' house."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WARDEN_WINS",
+      "displayName": "Warden Wins",
+      "description": "Got caught.",
+      "hidden": false,
+      "globalPercent": 32.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Get caught by the @npc{Warden} in Episode 1 by going to the balcony.",
+      "guide": {
+        "kind": "standard",
+        "context": "The game lets you go back afterward, so no save is needed.",
+        "steps": [
+          {
+            "id": "balcony",
+            "text": "After Ashley finishes cleaning the blood and the @npc{Warden} knocks, go straight to the balcony door."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "TIME_CAPSULE",
+      "displayName": "Time Capsule",
+      "description": "Found a time capsule.",
+      "hidden": false,
+      "globalPercent": 17.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "EP2_CLEAR",
+        "VISION_WATCHER"
+      ],
+      "summary": "Dig up and open the time capsule in the forest in the Episode 3 prologue.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. At the Episode 2 basement choice, pick \"Fuck that!\", or trust the trinket and then pick \"Reflect\". Save there if you also want Burial.",
+        "steps": [
+          {
+            "id": "trowel",
+            "text": "When Grandma sends you for blueberries, pick up the @item{Trowel} outside the house."
+          },
+          {
+            "id": "dig",
+            "text": "In the forest, go to the bottom right of the map and dig up the mound. Choose \"TIME TO SNOOP!!\"."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "UNDETECTED",
+      "displayName": "Undetected",
+      "description": "Left the gas stop relatively unnoticed.",
+      "hidden": false,
+      "globalPercent": 8.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "TIME_CAPSULE"
+      ],
+      "summary": "Leave the gas station without being spotted by the police officers.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. At the Episode 2 basement choice, pick \"Fuck that!\", or trust the trinket and then pick \"Reflect\". Save there if you also want Burial. Do not interact with the officer; that starts a lying choice instead.",
+        "steps": [
+          {
+            "id": "magazines",
+            "text": "When two officers come in, interact with the magazine rack."
+          },
+          {
+            "id": "move",
+            "text": "After the officer says \"I'm good. Thanks\", move right at once to get away from him."
+          },
+          {
+            "id": "leave",
+            "text": "Knock on the bathroom door for Ashley, return the keys to the cashier, then leave the gas station."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "NO_WITNESSES",
+      "displayName": "No Witnesses",
+      "description": "Left no witnesses.",
+      "hidden": false,
+      "globalPercent": 28.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "LEYLEYWINS_END"
+      ],
+      "summary": "Kill the camper's child at the campsite in Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. At the Episode 2 basement choice, pick \"Fuck that!\", or trust the trinket and then pick \"Reflect\". Save there if you also want Burial.",
+        "steps": [
+          {
+            "id": "chase",
+            "text": "After the campers are sacrificed, follow the child to the parking lot, where he locks himself in a car."
+          },
+          {
+            "id": "rock",
+            "text": "Grab the rock to the right and use it on the driver's door two times to break the window. Talk to the child and choose to kill him."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "HAPPY_END",
+      "displayName": "Happy end!",
+      "description": "The ending you deserve.",
+      "hidden": false,
+      "globalPercent": 17.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "NO_WITNESSES"
+      ],
+      "summary": "Let the police arrive and shoot you by not entering the demon's portal in Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. At the Episode 2 basement choice, pick \"Fuck that!\", or trust the trinket and then pick \"Reflect\". Save there if you also want Burial. The game lets you go back afterward.",
+        "steps": [
+          {
+            "id": "wait",
+            "text": "After dealing with the child, go back to Ashley. When the portal opens and the timer starts, do not enter it. Wait about five seconds."
+          },
+          {
+            "id": "back",
+            "text": "Go back and enter the portal to continue."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "PROPHECY_FULFILLER",
+      "displayName": "Prophecy Fulfiller",
+      "description": "Win at tag, just as the prophecy foretold!",
+      "hidden": false,
+      "globalPercent": 11.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "HAPPY_END"
+      ],
+      "summary": "Catch Ashley in the chase at the large blood circle on Route 2 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 2 only: when Ashley's Episode 2 vision ends, choose \"BANG BANG, MOTHERF.!!!\". You also need bullets, so pick \"Shoot.\" at the hitman, not \"SHOOT!!!!!!\". Save before the chase: failing it continues the route instead.",
+        "steps": [
+          {
+            "id": "chase",
+            "text": "After the camp sacrifice and the portal, Andrew chases Ashley to the large blood circle."
+          },
+          {
+            "id": "catch",
+            "text": "Catch Ashley as fast as you can. The chase is timed."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "LEYLEYWINS_END",
+      "displayName": "_____ in a Box",
+      "description": "Don't grow a spine.",
+      "hidden": false,
+      "globalPercent": 18.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "UNDETECTED"
+      ],
+      "summary": "Answer \"Andy\" in the car in Episode 3 to get the Leyley Wins ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "Decay route only. At the Episode 2 basement choice, pick \"Fuck that!\", or trust the trinket and then pick \"Reflect\". Save there if you also want Burial. The ending lets you go back to the choice afterward.",
+        "steps": [
+          {
+            "id": "car",
+            "text": "In the stolen car, when Ashley asks whether he is \"Andy\" or \"Andrew\", choose \"Andy\" and watch the ending."
+          },
+          {
+            "id": "back",
+            "text": "Go back to the choice and pick \"Andrew\" to keep playing."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FULL_MARKS",
+      "displayName": "Full marks!",
+      "description": "Got full marks on a... test?",
+      "hidden": false,
+      "globalPercent": 9.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "HAPPY_END"
+      ],
+      "summary": "Answer \"False\" to all three phone questions in the murder-scene room on Route 1 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 1 only: it needs \"Nah, it's okay\" when Ashley's Episode 2 vision ends. Save before that choice if you want Route 2 as well.",
+        "steps": [
+          {
+            "id": "docs",
+            "text": "In the room with the outlined body, pick up all seven documents and put them in the folder."
+          },
+          {
+            "id": "phone",
+            "text": "Answer the ringing phone and choose \"FALSE\" for all three questions."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "SISTER_SLAUGHTERER",
+      "displayName": "Sister Slaughterer",
+      "description": "Ran out of Ashleys.",
+      "hidden": false,
+      "globalPercent": 8.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "MATH"
+      ],
+      "summary": "Kill every Ashley clone in the dressing room on Route 1 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 1 only: choose \"Nah, it's okay\" when Ashley's Episode 2 vision ends. Save before that choice if you want Route 2 as well.",
+        "steps": [
+          {
+            "id": "clones",
+            "text": "In the dressing room beside the theatre stage, talk to each Ashley and always pick the middle option until all of them are dead."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "SPLAT",
+      "displayName": "Splat!",
+      "description": "Reached the Deadest of Dead-ends End.",
+      "hidden": false,
+      "globalPercent": 12.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "PROPHECY_FULFILLER"
+      ],
+      "summary": "Drop the ring and reach the rooftop ending on Route 2 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 2 only: when Ashley's Episode 2 vision ends, choose \"BANG BANG, MOTHERF.!!!\", and pick \"Shoot.\" (not \"SHOOT!!!!!!\") at the hitman. Save before those choices. Also save before the ring choice, since \"Hold onto it\" gives Shots and Such instead. This ending is automatic when the forest ring was never collected.",
+        "steps": [
+          {
+            "id": "fail-tag",
+            "text": "Pick \"Andrew\" in the car, then fail to catch Ashley in the chase and keep going."
+          },
+          {
+            "id": "questioning",
+            "text": "In the police questioning, do not pick the most suspicious answers. Failing it ends the run in a different ending."
+          },
+          {
+            "id": "drop",
+            "text": "After waking in the apartment, pick \"Whatever. Drop it\" at the ring choice, then play to the end of the ending."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "SHOTSEND",
+      "displayName": "Shots and Such",
+      "description": "Reached the Shots and Such ending.",
+      "hidden": false,
+      "globalPercent": 10.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "SPLAT"
+      ],
+      "summary": "Hold onto the engagement ring and reach the Shots and Such ending on Route 2 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 2 only: when Ashley's Episode 2 vision ends, choose \"BANG BANG, MOTHERF.!!!\", and pick \"Shoot.\" (not \"SHOOT!!!!!!\") at the hitman. Save before those choices. You must also pick up the ring early in the prologue; missing it gives Splat! automatically. Save before the ring puzzle.",
+        "steps": [
+          {
+            "id": "ring",
+            "text": "Past the gas station, the third forest screen splits into a top path and a footprint path. Save there, take the top path, and push the rocks aside to reach the engagement ring."
+          },
+          {
+            "id": "route",
+            "text": "Pick \"Andrew\" in the car, do not catch Ashley in the chase, and do not pick the most suspicious answers in the police questioning."
+          },
+          {
+            "id": "hold",
+            "text": "After waking in the apartment, pick \"Hold onto it\" at the ring choice and play out the ending."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MATH",
+      "displayName": "Little Mathematician",
+      "description": "Did Leyley's homework right.",
+      "hidden": false,
+      "globalPercent": 20.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "FULL_MARKS"
+      ],
+      "summary": "Answer every question on Leyley's homework correctly on Route 1 of Episode 3.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 1 only: choose \"Nah, it's okay\" when Ashley's Episode 2 vision ends. Save before that choice if you want Route 2 as well.",
+        "steps": [
+          {
+            "id": "homework",
+            "text": "Ashley asks Andrew to sign her suspension notice. Go to her homework on the couch, use it, and choose \"Fine...\"."
+          },
+          {
+            "id": "answers",
+            "text": "The six answers, in order, are 7, 3, 9, 1, 8 and 2 (for five plus two, four minus one, three times three, blank plus seven equals eight, nine minus blank equals one, and blank times three equals six)."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "EP3D_CLEAR",
+      "displayName": "Decaying Along",
+      "description": "Survived Episode 3: Decay.",
+      "hidden": false,
+      "globalPercent": 21.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "SISTER_SLAUGHTERER"
+      ],
+      "summary": "Finish Episode 3 Decay on Route 1 by watching Andrew enter @npc{Lord Unknown}'s portal.",
+      "guide": {
+        "kind": "standard",
+        "context": "Route 1 only: choose \"Nah, it's okay\" when Ashley's Episode 2 vision ends. Save before that choice if you want Route 2 as well.",
+        "steps": [
+          {
+            "id": "finish",
+            "text": "Play on to the end of the route and watch Andrew enter the portal."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "TRUEEND",
+      "displayName": "Cleared Burial",
+      "description": "Reached the Truest of True-ends ending.",
+      "hidden": false,
+      "globalPercent": 4.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "PRESENT"
+      ],
+      "summary": "Choose \"Never\" after the shared dream on the Burial route in Episode 2.",
+      "guide": {
+        "kind": "standard",
+        "context": "Burial route only. Save at the basement choice first: this ending kills both siblings, and the same save lets you play Decay.",
+        "steps": [
+          {
+            "id": "choice",
+            "text": "At the basement, pick \"No. But trust the trinket.\", then \"Decline\" the olive branch. Later, sleep holding the trinket."
+          },
+          {
+            "id": "rooms",
+            "text": "In the dream, solve the crayon room and the plushie room. The third room needs the knife in the trash can and the flowers on the pedestal."
+          },
+          {
+            "id": "order",
+            "text": "In the next room, arrange the symbols as Heart, Sunshine, Broken Heart reading left to right, then walk through the left door."
+          },
+          {
+            "id": "never",
+            "text": "When Andrew asks whether it will ever come to that, choose \"Never\" and play out the scene."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "WARDEN_WINS",
+    "EP1_CLEAR",
+    "SUMMON_LU",
+    "HITMAN_WINS",
+    "PRESENT",
+    "TRUEEND",
+    "EP2_CLEAR",
+    "VISION_WATCHER",
+    "TIME_CAPSULE",
+    "UNDETECTED",
+    "LEYLEYWINS_END",
+    "NO_WITNESSES",
+    "HAPPY_END",
+    "FULL_MARKS",
+    "MATH",
+    "SISTER_SLAUGHTERER",
+    "EP3D_CLEAR",
+    "PROPHECY_FULFILLER",
+    "SPLAT",
+    "SHOTSEND"
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "game": {
+    "appid": 3431040,
+    "slug": "that-s-not-my-neighbor",
+    "title": "That's not my Neighbor",
+    "version": "1.0",
+    "lastPatchChecked": "2026-10-25",
+    "estTotalHours": 14,
+    "difficultyRating": 5,
+    "minPlaythroughs": 4,
+    "createdAt": "2026-12-06"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Easy modes",
+      "description": "Finish the tutorial, add a neighbor in Custom Mode, then play Arcade Mode until you reach 1000 points.",
+      "achievementRefs": [
+        "ACH_TUTORIAL",
+        "ACH_CUSTOM",
+        "ACH_ARCADE"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Careful campaign run",
+      "description": "Play one new campaign and check every person closely. Aim for an S rank on day 1 or 2, refuse a doppelganger until it reveals itself, answer Chester's six questions, beat the clown at cards, and take the clown flyer when it comes to enter the Nightmare ending.",
+      "achievementRefs": [
+        "ACH_S_RANK",
+        "ACH_REVEAL",
+        "ACH_CHESTER",
+        "ACH_UFO",
+        "ACH_UNLIKELY",
+        "ACH_NIGHTMARE_ENDING"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Perfect ending run",
+      "description": "Replay the campaign and let no resident die to reach the Employee of the Month ending.",
+      "achievementRefs": [
+        "ACH_MONTH"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Ending runs",
+      "description": "Run three short campaigns on purpose: kill some residents, call the DDD on everyone, and let everyone in. Then play the Conspirator route with Afton at home.",
+      "achievementRefs": [
+        "ACH_NEIGHBOR",
+        "ACH_JUST_LIKE",
+        "ACH_JAIL",
+        "ACH_RIP",
+        "ACH_RECORD_7"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Nightmare Mode",
+      "description": "Enter Nightmare Mode through the clown flyer call. Finish a match, catch the mask ghost, and answer Evil Chester's seven questions.",
+      "achievementRefs": [
+        "ACH_NIGHTMARE",
+        "ACH_HAUNTED",
+        "ACH_EVIL_CHESTER"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Counters and posters",
+      "description": "Most of the 100 doppelgangers and 40 matches come from the earlier runs. Finish them, then grind the missing wanted posters last.",
+      "achievementRefs": [
+        "ACH_ONE_HUNDRED",
+        "ACH_FORTY",
+        "ACH_WANTED"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_TUTORIAL",
+      "displayName": "TRAINED EMPLOYEE",
+      "description": "Complete the tutorial.",
+      "hidden": false,
+      "globalPercent": 95.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Finish the tutorial.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "finish-tutorial",
+            "text": "Start the tutorial from the main menu and play it to the end."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NEIGHBOR",
+      "displayName": "WORK ACCIDENT",
+      "description": "Remove a neighbor",
+      "hidden": false,
+      "globalPercent": 54.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Have the DDD remove a real neighbor.",
+      "guide": {
+        "kind": "standard",
+        "context": "The achievement unlocks when the day ends. Arcade Mode works too.",
+        "steps": [
+          {
+            "id": "remove-resident",
+            "text": "When a real resident reaches the window, press the red button to call the DDD on them."
+          },
+          {
+            "id": "end-day",
+            "text": "Finish the day to get the achievement."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_REVEAL",
+      "displayName": "GOT YOU!",
+      "description": "Make a doppelganger reveal itself to you",
+      "hidden": false,
+      "globalPercent": 37.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Make a doppelganger reveal its true form after you refuse it entry.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do not call the DDD. A doppelganger that is turned away gets angry and shows what it is. It can take several tries.",
+        "steps": [
+          {
+            "id": "spot",
+            "text": "Find a person whose documents or face are wrong."
+          },
+          {
+            "id": "refuse",
+            "text": "Refuse them entry, and keep refusing each time they argue, until they show their true form."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_S_RANK",
+      "displayName": "BETTER THAN HENRY",
+      "description": "Get an S rank",
+      "hidden": false,
+      "globalPercent": 46.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Get an S rank at the end of a Campaign day.",
+      "guide": {
+        "kind": "standard",
+        "context": "Time does not matter, so take your time. Day 1 or 2 is easiest. If you make a mistake, restart the day from the pause menu.",
+        "steps": [
+          {
+            "id": "check",
+            "text": "Check every person's ID, entry pass and face against the roster before you decide."
+          },
+          {
+            "id": "no-doppel",
+            "text": "Let no doppelganger in and turn no real resident away."
+          },
+          {
+            "id": "finish",
+            "text": "Finish the day to see the S rank."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ONE_HUNDRED",
+      "displayName": "HUNTER",
+      "description": "Capture 100 doppelgangers",
+      "hidden": false,
+      "globalPercent": 4.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "3 hours",
+      "estMinutes": 180,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Call the DDD on 100 doppelgangers.",
+      "guide": {
+        "kind": "standard",
+        "context": "Calls count in Campaign, Nightmare and Arcade. Calling the DDD on everyone in the Campaign is the fastest way, and it also adds to Bounty Hunting and Quarantine.",
+        "steps": [
+          {
+            "id": "call",
+            "text": "Press the red button for each doppelganger until the counter reaches 100."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FORTY",
+      "displayName": "QUARANTINE",
+      "description": "Complete 40 matches",
+      "hidden": false,
+      "globalPercent": 3.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "3 hours",
+      "estMinutes": 180,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Complete 40 matches.",
+      "guide": {
+        "kind": "standard",
+        "context": "Each finished Campaign day counts as one match. Finished Nightmare and Arcade matches count too.",
+        "steps": [
+          {
+            "id": "play",
+            "text": "Finish matches in any mode until you reach 40."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_WANTED",
+      "displayName": "BOUNTY HUNTING",
+      "description": "Get all the Wanted Posters",
+      "hidden": false,
+      "globalPercent": 1.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 8,
+      "estTime": "6 hours",
+      "estMinutes": 360,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Collect all 32 wanted posters.",
+      "guide": {
+        "kind": "collectible",
+        "context": "A poster is earned when that double shows up at your window. Doubles with a third eye, googly eyes, holes, small arms or a small mouth on the cheek (except Elenois) do not count. Check your records page in the main menu against this list to see what is missing.\n\nEach Campaign day brings a wanted double of someone on that day's list, so thin out the residents. Start a new Campaign and call the DDD on everyone except the people whose posters you still need. Around day 4 few residents are left, so the missing doubles come up often. Do not finish day 4: restart it from the pause menu until every poster is yours.",
+        "collectibles": [
+          {
+            "id": "p1",
+            "index": 1,
+            "name": "Roman Stilnsky (double 1)",
+            "location": "Double of Roman Stilnsky",
+            "method": "Six eyes, no nose and no unibrow. It comes with Roman Stilnsky on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p2",
+            "index": 2,
+            "name": "Roman Stilnsky (double 2)",
+            "location": "Double of Roman Stilnsky",
+            "method": "A giant fingerprint instead of a face. Its name reads 42. It comes with Roman Stilnsky on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p3",
+            "index": 3,
+            "name": "Lois Stilnsky (double 1)",
+            "location": "Double of Lois Stilnsky",
+            "method": "Purple skin, yellow eyes and a frog-like look. It comes with Lois Stilnsky on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p4",
+            "index": 4,
+            "name": "Robertsky Peachman (double 1)",
+            "location": "Double of Robertsky Peachman",
+            "method": "A big open mouth with buck teeth and slanted bloodshot eyes. Its name reads Peach. It comes with Robertsky Peachman on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p5",
+            "index": 5,
+            "name": "Albertsky Peachman (double 1)",
+            "location": "Double of Albertsky Peachman",
+            "method": "One eye and no eyebrows. It comes with Albertsky Peachman on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p6",
+            "index": 6,
+            "name": "Albertsky Peachman (double 2)",
+            "location": "Double of Albertsky Peachman",
+            "method": "An exposed pulsating brain instead of hair. It comes with Albertsky Peachman on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p7",
+            "index": 7,
+            "name": "Angus Ciprianni (double 1)",
+            "location": "Double of Angus Ciprianni",
+            "method": "A huge mass of hair in place of the head. It comes with Angus Ciprianni on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p8",
+            "index": 8,
+            "name": "Angus Ciprianni (double 2)",
+            "location": "Double of Angus Ciprianni",
+            "method": "A freakishly long neck. It comes with Angus Ciprianni on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p9",
+            "index": 9,
+            "name": "Elenois Sverchzt (double 1)",
+            "location": "Double of Elenois Sverchzt",
+            "method": "A mouth on the right cheek. It comes with Elenois Sverchzt on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p10",
+            "index": 10,
+            "name": "Elenois Sverchzt (double 2)",
+            "location": "Double of Elenois Sverchzt",
+            "method": "Bendy arms. It comes with Elenois Sverchzt on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p11",
+            "index": 11,
+            "name": "Selenne Sverchzt (double 1)",
+            "location": "Double of Selenne Sverchzt",
+            "method": "A huge sharp-toothed mouth where the face should be. It comes with Selenne Sverchzt on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p12",
+            "index": 12,
+            "name": "Selenne Sverchzt (double 2)",
+            "location": "Double of Selenne Sverchzt",
+            "method": "Face skin folded in on itself, no hair, and a little blood. It comes with Selenne Sverchzt on the day's list.",
+            "missable": false,
+            "group": "First floor"
+          },
+          {
+            "id": "p13",
+            "index": 13,
+            "name": "Arnold Schmicht (double 1)",
+            "location": "Double of Arnold Schmicht",
+            "method": "A stretched-out face with no eyebrows and no mustache. It comes with Arnold Schmicht on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p14",
+            "index": 14,
+            "name": "Gloria Schmicht (double 1)",
+            "location": "Double of Gloria Schmicht",
+            "method": "Two huge lips where the face should be. It comes with Gloria Schmicht on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p15",
+            "index": 15,
+            "name": "Izaack Gauss (double 1)",
+            "location": "Double of Izaack Gauss",
+            "method": "A melted face, exposed skull and messy hair. It comes with Izaack Gauss on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p16",
+            "index": 16,
+            "name": "Izaack Gauss (double 2)",
+            "location": "Double of Izaack Gauss",
+            "method": "Two noses and no eyes. It comes with Izaack Gauss on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p17",
+            "index": 17,
+            "name": "Margarette Bubbles (double 1)",
+            "location": "Double of Margarette Bubbles",
+            "method": "A melted face. It comes with Margarette Bubbles on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p18",
+            "index": 18,
+            "name": "Nacha Mikaelys (double 1)",
+            "location": "Double of Nacha Mikaelys",
+            "method": "Eyes and mouth sewn shut. It comes with Nacha Mikaelys on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p19",
+            "index": 19,
+            "name": "Anastacha Mikaelys (double 1)",
+            "location": "Double of Anastacha Mikaelys",
+            "method": "A giant zipper across the face. It comes with Anastacha Mikaelys on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p20",
+            "index": 20,
+            "name": "Anastacha Mikaelys (double 2)",
+            "location": "Double of Anastacha Mikaelys",
+            "method": "No skin on the face. It comes with Anastacha Mikaelys on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p21",
+            "index": 21,
+            "name": "Anastacha Mikaelys (double 3)",
+            "location": "Double of Anastacha Mikaelys",
+            "method": "Reptile eyes. It comes with Anastacha Mikaelys on the day's list.",
+            "missable": false,
+            "group": "Second floor"
+          },
+          {
+            "id": "p22",
+            "index": 22,
+            "name": "Mia Stone (double 1)",
+            "location": "Double of Mia Stone",
+            "method": "Snail eyes. It comes with Mia Stone on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p23",
+            "index": 23,
+            "name": "Mia Stone (double 2)",
+            "location": "Double of Mia Stone",
+            "method": "A head that spins constantly. It comes with Mia Stone on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p24",
+            "index": 24,
+            "name": "Dr. W. Afton (double 1)",
+            "location": "Double of Dr. W. Afton",
+            "method": "A lobotomy scar and eyes that follow your mouse cursor. No nose, no eyebrows and no glasses. It comes with Dr. W. Afton on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p25",
+            "index": 25,
+            "name": "Francis Mosses (double 1)",
+            "location": "Double of Francis Mosses",
+            "method": "Elephant ears. It comes with Francis Mosses on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p26",
+            "index": 26,
+            "name": "Francis Mosses (double 2)",
+            "location": "Double of Francis Mosses",
+            "method": "Hollow eyes and mouth, no nose and no eyebrows. It comes with Francis Mosses on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p27",
+            "index": 27,
+            "name": "Steven Rudboys (double 1)",
+            "location": "Double of Steven Rudboys",
+            "method": "A giant brain with many eyes instead of a head. It comes with Steven Rudboys on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p28",
+            "index": 28,
+            "name": "Steven Rudboys (double 2)",
+            "location": "Double of Steven Rudboys",
+            "method": "A sticky note with a smiley drawn on it as the face. It comes with Steven Rudboys on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p29",
+            "index": 29,
+            "name": "Mclooy Rudboys (double 1)",
+            "location": "Double of Mclooy Rudboys",
+            "method": "A giant nose instead of a head, with no eyes, no mouth and no goatee. Nose hair replaces the mustache. It comes with Mclooy Rudboys on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p30",
+            "index": 30,
+            "name": "Alf Cappuccin (double 1)",
+            "location": "Double of Alf Cappuccin",
+            "method": "Eyes drawn with a marker. It comes with Alf Cappuccin on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p31",
+            "index": 31,
+            "name": "Rafttellyn Cappuccin (double 1)",
+            "location": "Double of Rafttellyn Cappuccin",
+            "method": "Hollow eyes and mouth, and no nose. It comes with Rafttellyn Cappuccin on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          },
+          {
+            "id": "p32",
+            "index": 32,
+            "name": "Rafttellyn Cappuccin (double 2)",
+            "location": "Double of Rafttellyn Cappuccin",
+            "method": "The left eye has fallen out of its socket. It comes with Rafttellyn Cappuccin on the day's list.",
+            "missable": false,
+            "group": "Third floor"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_CHESTER",
+      "displayName": "THE BEST IN THE CLASS",
+      "description": "Complete Chester's quiz",
+      "hidden": false,
+      "globalPercent": 14.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Answer all of Chester's Campaign quiz questions correctly.",
+      "guide": {
+        "kind": "standard",
+        "context": "Chester comes once a day in the Campaign and asks one question each day for six days. The questions are the same every run.",
+        "steps": [
+          {
+            "id": "q1",
+            "text": "Day 1: the question about life, the universe and everything. Answer 42."
+          },
+          {
+            "id": "q2",
+            "text": "Day 2: the permutations of the Mersenne prime that matters most in computing. Answer 302400."
+          },
+          {
+            "id": "q3",
+            "text": "Day 3: the size of the power set of happy palindromic numbers under 10,000. Answer 536870912."
+          },
+          {
+            "id": "q4",
+            "text": "Day 4: At minimum, how many folds of a 0.01 mm sheet of paper cover the distance from the Shire to Mordor? Answer 38."
+          },
+          {
+            "id": "q5",
+            "text": "Day 5: the permutations of the power set's cardinality for a set as large as the first happy perfect number. Answer 45360."
+          },
+          {
+            "id": "q6",
+            "text": "Day 6: how many numbers below the total of Chester's ASCII codes share no factor with that total. Answer 358."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_UNLIKELY",
+      "displayName": "UNLIKELY",
+      "description": "Defeat the Clown.",
+      "hidden": false,
+      "globalPercent": 27.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Beat the Clown at cards.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Clown comes at least once in every Campaign. If you lose, the card game opens in Card Mode after you finish the Campaign, so you can try again there.",
+        "steps": [
+          {
+            "id": "play",
+            "text": "When the Clown offers a card game, play it and plan each move before you place a card."
+          },
+          {
+            "id": "retry",
+            "text": "If you lose, finish the Campaign and play the Clown again in Card Mode."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ARCADE",
+      "displayName": "OVERTIME",
+      "description": "Complete a match in Arcade mode.",
+      "hidden": false,
+      "globalPercent": 5.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Score 1000 points or more in one Arcade Mode match.",
+      "guide": {
+        "kind": "standard",
+        "context": "Calling the DDD on a doppelganger adds bonus points, and refusing one does not. A faster finish adds a time bonus.",
+        "steps": [
+          {
+            "id": "sort",
+            "text": "Let real residents in quickly and call the DDD on every doppelganger."
+          },
+          {
+            "id": "fast",
+            "text": "Finish the match as fast as you can until your score is 1000 or more."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RECORD_7",
+      "displayName": "NOVICE CONSPIRATOR",
+      "description": "Get this ending in Campaign mode.",
+      "hidden": false,
+      "globalPercent": 3.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "unverified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Get the Conspirator ending in Campaign Mode.",
+      "guide": {
+        "kind": "standard",
+        "context": "Afton must be at home when you call. Killing only Afton no longer works.",
+        "steps": [
+          {
+            "id": "newspaper",
+            "text": "Play the Campaign. After a day ends, read the secret code in the newspaper on the end screen. It decodes to 1111."
+          },
+          {
+            "id": "check-afton",
+            "text": "On a later day, call Afton's apartment to make sure he is home."
+          },
+          {
+            "id": "call",
+            "text": "Dial 1111 on the phone. The voice says someone will visit Afton soon."
+          },
+          {
+            "id": "let-in",
+            "text": "When the visitor reaches the entrance, let him in, and finish the Campaign."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_CUSTOM",
+      "displayName": "LANDLORD",
+      "description": "Add a neighbor to your building in Custom Mode",
+      "hidden": false,
+      "globalPercent": 18.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Create a new neighbor for your building in Custom Mode.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "create",
+            "text": "Open Custom Mode from the main menu, build your own character and save it to your building."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NIGHTMARE",
+      "displayName": "WAKE UP!",
+      "description": "Complete a match in Nightmare Mode.",
+      "hidden": false,
+      "globalPercent": 19.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_NIGHTMARE_ENDING"
+      ],
+      "summary": "Complete a match in Nightmare Mode.",
+      "guide": {
+        "kind": "standard",
+        "context": "Nightmare doppelgangers can also have teeth, stitches, scars, tattoos and horns. Two wrong DDD calls on real people kill you, and letting a doppelganger in kills you at once. Anyone not on the list must be refused. Enter Nightmare Mode with the 6666 call from the Nightmare achievement.",
+        "steps": [
+          {
+            "id": "check",
+            "text": "Check each person against the roster, including teeth, stitches, scars, tattoos and horns."
+          },
+          {
+            "id": "refuse",
+            "text": "Refuse anyone who is not on the list, and call the DDD only when you are sure."
+          },
+          {
+            "id": "finish",
+            "text": "Survive to the end of the match."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HAUNTED",
+      "displayName": "HAUNTED",
+      "description": "Capture the ghost of the mask.",
+      "hidden": false,
+      "globalPercent": 7.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_NIGHTMARE_ENDING"
+      ],
+      "summary": "Call the DDD on the mask ghost in Nightmare Mode.",
+      "guide": {
+        "kind": "standard",
+        "context": "The woman with the mask may show up at any time. If she does not show, restart it. The mask ghost kills you if it reaches the middle of the room.",
+        "steps": [
+          {
+            "id": "warning",
+            "text": "Play Nightmare Mode until the woman with a mask warns you about the mask ghost."
+          },
+          {
+            "id": "ghost",
+            "text": "When the ghost wearing the mask from the achievement icon appears, press the red button before it reaches the middle of the room."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RIP",
+      "displayName": "6 FEET UNDERGROUND",
+      "description": "Get this ending in Campaign Mode",
+      "hidden": false,
+      "globalPercent": 8.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Finish the Campaign after letting every person in, doppelgangers too.",
+      "guide": {
+        "kind": "standard",
+        "context": "Call the DDD on no one and refuse no one. If you slip, restart the day from the pause menu.",
+        "steps": [
+          {
+            "id": "start",
+            "text": "Start a new Campaign."
+          },
+          {
+            "id": "let-in",
+            "text": "On every day, let in every person who reaches the window."
+          },
+          {
+            "id": "finish",
+            "text": "Finish the last day to get the ending."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_JAIL",
+      "displayName": "WITH THE RIGHT TO A CALL",
+      "description": "Get this ending in Campaign Mode",
+      "hidden": false,
+      "globalPercent": 5.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Finish the Campaign after calling the DDD on every person, residents too.",
+      "guide": {
+        "kind": "standard",
+        "context": "Let no one in. If you slip, restart the day from the pause menu.",
+        "steps": [
+          {
+            "id": "start",
+            "text": "Start a new Campaign."
+          },
+          {
+            "id": "call",
+            "text": "On every day, press the red button for each person who reaches the window."
+          },
+          {
+            "id": "finish",
+            "text": "Finish the last day to get the ending."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_JUST_LIKE",
+      "displayName": "JUST LIKE HENRY",
+      "description": "Get this ending in Campaign Mode",
+      "hidden": false,
+      "globalPercent": 43.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Finish the Campaign with some residents dead.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "start",
+            "text": "Start a new Campaign."
+          },
+          {
+            "id": "kill",
+            "text": "Call the DDD on a few real residents, or let a doppelganger in, so some residents die."
+          },
+          {
+            "id": "finish",
+            "text": "Stay alive and finish the last day to get the ending."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MONTH",
+      "displayName": "EMPLOYEE OF THE MONTH",
+      "description": "Get this ending in Campaign Mode",
+      "hidden": false,
+      "globalPercent": 11.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "1.5 hours",
+      "estMinutes": 90,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Finish the Campaign without any resident dying.",
+      "guide": {
+        "kind": "standard",
+        "context": "Doppelgangers cannot pick up the phone. Selenne and Elenois look the same except for the side of their mole. If a doppelganger gets in, restart the day, or call 3312 to have it removed (turn the real resident away first if they are already at the entrance).",
+        "steps": [
+          {
+            "id": "docs",
+            "text": "Check each ID and entry pass: the DDD symbol, photo, spelling of name and number, and the roster's floor and apartment. The expiry date must be after 1955."
+          },
+          {
+            "id": "face",
+            "text": "Match the face to the roster feature by feature, such as hair, eyes, ears, nose, mouth, moles (small ones are easy to miss), freckles, chin, beard and scars."
+          },
+          {
+            "id": "phone",
+            "text": "If anything looks off, call the resident's apartment or a roommate. Nobody answers a doppelganger's apartment."
+          },
+          {
+            "id": "finish",
+            "text": "Call the DDD only on sure doppelgangers, and finish the Campaign with every real resident alive."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_EVIL_CHESTER",
+      "displayName": "NIGHTMARE QUIZ",
+      "description": "Complete Evil Chester's quiz.",
+      "hidden": false,
+      "globalPercent": 0.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_NIGHTMARE_ENDING"
+      ],
+      "summary": "Answer all seven of Evil Chester's questions correctly in Nightmare Mode.",
+      "guide": {
+        "kind": "standard",
+        "context": "Evil Chester asks all seven questions in a row. If he does not appear, keep restarting the day's first visitor until he shows. If an answer with spaces is rejected, type it without spaces.",
+        "steps": [
+          {
+            "id": "a1",
+            "text": "Australian animal that changes in appearance out of its habitat: Psychrolutes Marcidus."
+          },
+          {
+            "id": "a2",
+            "text": "Only sport where you punch the opponent in the face for capturing a knight: Chess Boxing."
+          },
+          {
+            "id": "a3",
+            "text": "Global warming results from fewer what, according to F.M.S.: Pirates."
+          },
+          {
+            "id": "a4",
+            "text": "Surname of the man whose face is on the famous online mask: Fawkes."
+          },
+          {
+            "id": "a5",
+            "text": "Hairiest lieutenant of World War II: Wojtek."
+          },
+          {
+            "id": "a6",
+            "text": "Temple where a god caused the largest pandemic: Zul'Gurub."
+          },
+          {
+            "id": "a7",
+            "text": "Codename of the organism that clones what touches its bark: SCP-038."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_UFO",
+      "displayName": "COSMOS",
+      "description": "Get this ending in Campaign mode.",
+      "hidden": false,
+      "globalPercent": 0.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_CHESTER"
+      ],
+      "summary": "Answer Yes to Chester's invitation after answering his six Campaign questions correctly.",
+      "guide": {
+        "kind": "standard",
+        "context": "The answers are in The Best in the Class.",
+        "steps": [
+          {
+            "id": "quiz",
+            "text": "Answer all six of Chester's Campaign questions correctly. Refusing everyone on those days saves time."
+          },
+          {
+            "id": "yes",
+            "text": "When he asks you to travel with him, choose Yes."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NIGHTMARE_ENDING",
+      "displayName": "NIGHTMARE",
+      "description": "Get this ending in Campaign mode.",
+      "hidden": false,
+      "globalPercent": 1.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Get the Nightmare ending by dying in Nightmare Mode during the Campaign.",
+      "guide": {
+        "kind": "standard",
+        "context": "Dialing 6666 before you have the flyer freezes the screen at the Yes/No prompt, so restart the day if that happens. The flyer comes around day 3. The day resets afterward.",
+        "steps": [
+          {
+            "id": "flyer",
+            "text": "Play the Campaign until a visitor wearing a clown mask gives you a flyer showing a phone number."
+          },
+          {
+            "id": "call",
+            "text": "Dial 6666 and answer Yes to travel to Nightmare Mode."
+          },
+          {
+            "id": "die",
+            "text": "Fail the Nightmare day. Any death works, and the clown then eats you in the office."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_TUTORIAL",
+    "ACH_CUSTOM",
+    "ACH_ARCADE",
+    "ACH_REVEAL",
+    "ACH_S_RANK",
+    "ACH_UNLIKELY",
+    "ACH_CHESTER",
+    "ACH_UFO",
+    "ACH_NIGHTMARE_ENDING",
+    "ACH_MONTH",
+    "ACH_NEIGHBOR",
+    "ACH_JUST_LIKE",
+    "ACH_RIP",
+    "ACH_JAIL",
+    "ACH_RECORD_7",
+    "ACH_EVIL_CHESTER",
+    "ACH_NIGHTMARE",
+    "ACH_HAUNTED",
+    "ACH_ONE_HUNDRED",
+    "ACH_FORTY",
+    "ACH_WANTED"
+  ]
+}

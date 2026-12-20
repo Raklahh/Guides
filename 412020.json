@@ -24,7 +24,7 @@
     {
       "step": 1,
       "title": "Main campaign with the good ending",
-      "description": "Play the whole campaign once. Spare enemies, keep Duke, Damir and Alyosha alive for the good ending, finish the Taiga unseen, and take every diary page, postcard and suit upgrade.",
+      "description": "If you played the Enhanced Edition, first turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe, or kill counts and collectibles can stay stuck. Play the whole campaign once. Spare surrendered enemies, slaves and prisoners, keep Duke, Damir and Alyosha alive for the good ending, finish the Taiga without being seen or attacking any human, and take every diary page, postcard and suit upgrade.",
       "achievementRefs": [
         "coachman",
         "exodus",
@@ -133,7 +133,7 @@
       "hidden": true,
       "globalPercent": 5.0,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -144,13 +144,12 @@
       "estMinutes": 5,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "story",
       "sortReason": "Missable while crossing the final Moscow train; both levers are in the same sequence.",
       "summary": "Detach every train car on the enemy train in the Moscow level.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you miss a car, replay Moscow through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -162,7 +161,7 @@
           },
           {
             "id": "s3",
-            "text": "Pull the levers in order. Taking the second lever first can lock you out of the first one; reload an autosave if that happens.",
+            "text": "There are two levers. Pull the one in the car with two soldiers first, then the one at the far end of the next car. If the second one blocks the first, reload an autosave.",
             "kind": "warning"
           }
         ]
@@ -220,6 +219,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded in the Winter intermission when the radio finds the station.",
+      "prerequisites": [
+        "exodus"
+      ],
       "summary": "Tune the radio on the train to the station that names the locomotive.",
       "guide": {
         "kind": "standard",
@@ -227,7 +229,7 @@
         "steps": [
           {
             "id": "s1",
-            "text": "At the start of Winter, sit at the radio and tune it until the Ark Project station comes in."
+            "text": "At the start of Winter, sit at the radio and tune the dial to 350 for the Ark Project station."
           }
         ]
       }
@@ -252,6 +254,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded when boarding the first rowboat on the Volga.",
+      "prerequisites": [
+        "aurora"
+      ],
       "summary": "Get into a boat.",
       "guide": {
         "kind": "standard",
@@ -284,6 +289,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded after the Catfish is killed at the Terminal.",
+      "prerequisites": [
+        "regatta"
+      ],
       "summary": "Get into the trolley.",
       "guide": {
         "kind": "standard",
@@ -316,10 +324,13 @@
       "confidence": "verified",
       "group": "collect",
       "sortReason": "Both items are on the Volga main island and silo.",
+      "prerequisites": [
+        "regatta"
+      ],
       "summary": "Pick up the guitar and Nastya's teddy bear on the Volga.",
       "guide": {
         "kind": "standard",
-        "context": "Free the prisoner at the guitar camp. It earns a moral point for Duke.",
+        "context": "Free the prisoner at the guitar camp. It earns a moral point for Duke. If you leave the Volga without both, replay it through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -360,6 +371,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the Volga passenger car.",
+      "prerequisites": [
+        "railwayman"
+      ],
       "summary": "Find the passenger train car on the Volga.",
       "guide": {
         "kind": "standard",
@@ -387,7 +401,7 @@
       "hidden": false,
       "globalPercent": 27.6,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -398,13 +412,15 @@
       "estMinutes": 10,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "story",
       "sortReason": "Altar trap in the Volga Terminal before the trolley.",
+      "prerequisites": [
+        "regatta"
+      ],
       "summary": "Kill the Catfish in the Terminal on the Volga.",
       "guide": {
         "kind": "standard",
-        "context": "You have three attempts, one per body. Reload your quicksave if all three fail.",
+        "context": "You have three attempts, one per body. Reload your quicksave if all three fail. If it gets away, replay the Volga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -428,7 +444,7 @@
       "hidden": true,
       "globalPercent": 29.3,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -439,13 +455,15 @@
       "estMinutes": 20,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "crew",
       "sortReason": "Needs stealth and rescues on the Volga.",
+      "prerequisites": [
+        "regatta"
+      ],
       "summary": "Keep Duke alive through the Volga level.",
       "guide": {
         "kind": "standard",
-        "context": "These are the five Volga moral points. If you fail them, Duke is wounded on the bridge and is lost. Reload when spotted.",
+        "context": "These are the five Volga moral points. If you fail them, Duke is wounded on the bridge and is lost. Reload when spotted. If you lose Duke, replay the Volga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -461,7 +479,7 @@
           },
           {
             "id": "s4",
-            "text": "Sneak through the Shantytown to the bridge control room without being seen."
+            "text": "Sneak through the Shantytown to the bridge control room without being seen or killing anyone."
           }
         ]
       }
@@ -486,6 +504,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the end of the Volga.",
+      "prerequisites": [
+        "long_distance_passenger"
+      ],
       "summary": "Complete the Volga level.",
       "guide": {
         "kind": "standard",
@@ -521,7 +542,7 @@
       "summary": "Kill 90 cannibals.",
       "guide": {
         "kind": "standard",
-        "context": "Progress carries across reloads on the same save.",
+        "context": "Progress carries across reloads on the same save. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you leave Yamantau short of 90, replay it through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -554,6 +575,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the end of Yamantau.",
+      "prerequisites": [
+        "lower_the_b"
+      ],
       "summary": "Complete the Yamantau level.",
       "guide": {
         "kind": "standard",
@@ -586,6 +610,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded on first driving the Bukhanka.",
+      "prerequisites": [
+        "spoiled_dinner"
+      ],
       "summary": "Drive the Bukhanka van on the Caspian.",
       "guide": {
         "kind": "standard",
@@ -618,10 +645,13 @@
       "confidence": "verified",
       "group": "kills",
       "sortReason": "Run over mutants with the Caspian van.",
+      "prerequisites": [
+        "driver"
+      ],
       "summary": "Kill 50 enemies by running them over with the Bukhanka.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you finish the Caspian before it unlocks, replay the level through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -654,6 +684,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Oasis stealth section on the Caspian.",
+      "prerequisites": [
+        "all_road_map"
+      ],
       "summary": "Ride the bucket lift to the top of the Oasis on the Caspian.",
       "guide": {
         "kind": "standard",
@@ -669,7 +702,7 @@
           },
           {
             "id": "s3",
-            "text": "Ride the water wheel in the centre up to the upper level."
+            "text": "Ride the water wheel (the bucket lift) in the centre up to the upper level."
           }
         ]
       }
@@ -694,6 +727,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded in the Caspian bunker.",
+      "prerequisites": [
+        "driver"
+      ],
       "summary": "Find the maps in the bunker laboratory on the Caspian.",
       "guide": {
         "kind": "standard",
@@ -717,7 +753,7 @@
       "hidden": true,
       "globalPercent": 17.0,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -728,13 +764,15 @@
       "estMinutes": 30,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "crew",
       "sortReason": "Needs the Caspian moral points.",
+      "prerequisites": [
+        "spoiled_dinner"
+      ],
       "summary": "Keep Damir with the crew at the end of the Caspian.",
       "guide": {
         "kind": "standard",
-        "context": "There are nine Caspian moral points. If they are not met, Damir leaves with Giul after the Baron dies.",
+        "context": "There are nine Caspian moral points. If they are not met, Damir leaves with Giul after the Baron dies. If you lose Damir, replay the Caspian through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -742,19 +780,19 @@
           },
           {
             "id": "s2",
-            "text": "Get to the lighthouse with no kills and knock out the slave attacking outside it."
+            "text": "Make a quicksave, then stealthily knock out all six thugs in the shipwreck slave camp. Do not kill anyone."
           },
           {
             "id": "s3",
-            "text": "Find Giul's mother's photo in the bunker side room beside the Image Analysis diary page, and hand it to Giul."
+            "text": "Stay unseen through the cave and the lighthouse fight. Kill no one, and knock out the slave attacking outside the lighthouse."
           },
           {
             "id": "s4",
-            "text": "Knock out all six thugs in the shipwreck slave camp. Do not kill anyone."
+            "text": "Find Giul's mother's photo in the bunker side room beside the Image Analysis diary page, and hand it to Giul."
           },
           {
             "id": "s5",
-            "text": "Free the slaves on the prison ship without being seen."
+            "text": "On the large coastal ship, stay unseen and pull the lever with the blue light on the control room's outside balcony. This frees the slaves."
           },
           {
             "id": "s6",
@@ -762,7 +800,11 @@
           },
           {
             "id": "s7",
-            "text": "Leave the Baron's refuge undetected. Kill no slaves anywhere."
+            "text": "Leave the Baron's refuge undetected. Kill no slaves and no surrendered thugs anywhere."
+          },
+          {
+            "id": "s8",
+            "text": "Inside the Baron's fortress, keep your weapon holstered. Near the stairs, follow the thug who pushes a slave into a room. Knock him out unseen and put out the lantern."
           }
         ]
       }
@@ -787,6 +829,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the end of the Caspian.",
+      "prerequisites": [
+        "roller_coaster"
+      ],
       "summary": "Complete the Caspian level.",
       "guide": {
         "kind": "standard",
@@ -819,6 +864,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the Summer wedding.",
+      "prerequisites": [
+        "new_order"
+      ],
       "summary": "Attend the wedding in the Summer level.",
       "guide": {
         "kind": "standard",
@@ -851,10 +899,13 @@
       "confidence": "verified",
       "group": "misc",
       "sortReason": "Statue at the start of the Taiga.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Break the large statue outside the children's camp on the Taiga.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you leave the Taiga without breaking it, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -870,7 +921,7 @@
       "hidden": false,
       "globalPercent": 27.5,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -881,13 +932,15 @@
       "estMinutes": 10,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "story",
       "sortReason": "Cemetery fight in the second half of the Taiga.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Stand and fight the Bear at the cemetery until it runs off.",
       "guide": {
         "kind": "standard",
-        "context": "Do not climb the rope ladder to escape, or the fight is skipped.",
+        "context": "Do not climb the rope ladder to escape, or the fight is skipped. If you take the ladder, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -928,10 +981,13 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Admiral's tea party in the Taiga.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Have tea with the Admiral on the Taiga and play the guitar until he sleeps.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you miss the tea party, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -951,7 +1007,7 @@
       "hidden": false,
       "globalPercent": 2.7,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -962,13 +1018,15 @@
       "estMinutes": 60,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "crew",
       "sortReason": "The hardest base achievement; Taiga stealth without any attack.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Complete the Taiga level without attacking or being noticed by any human.",
       "guide": {
         "kind": "standard",
-        "context": "Scripted encounters do not count: the pirates who warn you at the bridge, the surrendering alchemist and trap guards, Olga and the Admiral. If an item needs you to be seen, grab it and reload. It stays collected.",
+        "context": "Scripted encounters do not count: the pirates who warn you at the bridge, the surrendering alchemist and trap guards, Olga and the Admiral. If an item needs you to be seen, grab it and reload. It stays collected. If you fail, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -996,7 +1054,7 @@
       "hidden": true,
       "globalPercent": 29.3,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -1007,13 +1065,15 @@
       "estMinutes": 0,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "crew",
       "sortReason": "Granted by a clean Taiga run.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Do not let Alyosha be wounded at the end of the Taiga.",
       "guide": {
         "kind": "standard",
-        "context": "A clean Forest Child run gives this achievement automatically.",
+        "context": "A clean Forest Child run gives this achievement automatically. If Alyosha is wounded, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -1021,7 +1081,7 @@
           },
           {
             "id": "s2",
-            "text": "Do not kill any pirate or pioneer, and do not be seen in the camps."
+            "text": "Do not kill any bandit, pirate or pioneer, and do not be seen in their camps."
           },
           {
             "id": "s3",
@@ -1050,6 +1110,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded at the end of the Taiga.",
+      "prerequisites": [
+        "gorko"
+      ],
       "summary": "Complete the Taiga level.",
       "guide": {
         "kind": "standard",
@@ -1082,6 +1145,9 @@
       "confidence": "verified",
       "group": "story",
       "sortReason": "Awarded in the Dead City metro.",
+      "prerequisites": [
+        "sword_of_damocles"
+      ],
       "summary": "Pass the putrid tunnel in the Dead City.",
       "guide": {
         "kind": "standard",
@@ -1101,7 +1167,7 @@
       "hidden": false,
       "globalPercent": 14.6,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -1112,13 +1178,15 @@
       "estMinutes": 15,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "story",
       "sortReason": "Institute without killing a Blind One.",
+      "prerequisites": [
+        "putrification"
+      ],
       "summary": "Pass the Research Facility in the Dead City without killing a Blind One.",
       "guide": {
         "kind": "standard",
-        "context": "You may be detected. Only killing one breaks the requirement.",
+        "context": "You may be detected. Only killing one breaks the requirement. If you kill one, replay the Dead City through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -1161,14 +1229,14 @@
         "d2",
         "a3"
       ],
-      "summary": "Finish the game with Duke, Damir and Alyosha all alive and unhurt.",
+      "summary": "Finish the game with Duke and Damir still in the crew and Alyosha unwounded.",
       "guide": {
         "kind": "standard",
         "context": "",
         "steps": [
           {
             "id": "s1",
-            "text": "Meet the Duke, Damir and Alyosha requirements in the Volga, Caspian and Taiga. It unlocks at the end of the game."
+            "text": "Meet the Duke, Damir and Alyosha requirements in one playthrough. It unlocks at the end of the game."
           }
         ]
       }
@@ -1233,11 +1301,11 @@
       "summary": "Get the bad ending by losing at least two of Duke, Damir and Alyosha.",
       "guide": {
         "kind": "standard",
-        "context": "Kill surrendering enemies and prisoners too. Lose any two crew members and you get this ending.",
+        "context": "",
         "steps": [
           {
             "id": "s1",
-            "text": "Volga: kill cultists in the church and get seen on the bridge so Duke dies."
+            "text": "Volga: kill cultists in the church, kill prisoners in the bandit camp, and get seen on the bridge so Duke dies."
           },
           {
             "id": "s2",
@@ -1314,7 +1382,7 @@
       "summary": "Get a kill with each of the ten weapon types.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1382,7 +1450,7 @@
       "summary": "Fit one mod from each of the five categories on a single weapon.",
       "guide": {
         "kind": "standard",
-        "context": "The Kalash found on the small island in the Volga bay has a Red Laser, which completes five for it.",
+        "context": "The Kalash on the small island in the Volga bay has a Red Laser. You can use it as the gadget mod.",
         "steps": [
           {
             "id": "s1",
@@ -1414,15 +1482,15 @@
       "summary": "Use 500 chemical resources to clean weapons.",
       "guide": {
         "kind": "standard",
-        "context": "The Volga is easiest because of its water and workbenches. Quicksave is off on Ranger Hardcore.",
+        "context": "The Volga is easiest because of its water and workbenches. Do this below Ranger Hardcore, which has no quicksave.",
         "steps": [
           {
             "id": "s1",
-            "text": "Jump in water or mud so all weapons get dirty, then quicksave at a workbench."
+            "text": "Jump in water or mud and switch between all three weapons until each is dirty. Quicksave at a workbench."
           },
           {
             "id": "s2",
-            "text": "Clean the weapons, reload the quicksave once Artyom has readied his weapon, and repeat."
+            "text": "Clean the weapons and leave the workbench. After Artyom readies the weapon, reload the quicksave and repeat."
           },
           {
             "id": "s3",
@@ -1471,7 +1539,7 @@
       "hidden": false,
       "globalPercent": 6.1,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -1482,13 +1550,12 @@
       "estMinutes": 60,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "collect",
       "sortReason": "Eight Volga and five Caspian pickups; lost if the Caspian is left.",
       "summary": "Find every upgrade for Artyom's suit on the Volga and Caspian.",
       "guide": {
         "kind": "collectible",
-        "context": "Chapter select does not carry suit upgrades between runs. If you miss one, replay from that point.",
+        "context": "If you miss one, replay that level and keep playing forward through the Caspian without jumping with chapter select. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "collectibles": [
           {
             "id": "c01",
@@ -1496,7 +1563,7 @@
             "group": "Volga",
             "name": "Compass",
             "location": "@loc{Crashed plane} near the Aurora",
-            "method": "Go to the cockpit and take it from the floor between the pilot seats."
+            "method": "Go to the cockpit and take it from the floor between the pilot seats. On Reader from the start, you already have it. If you lowered to Reader later and it is missing, restart the Volga on a higher difficulty."
           },
           {
             "id": "c02",
@@ -1504,7 +1571,7 @@
             "group": "Volga",
             "name": "Battery Charge Controller",
             "location": "@loc{Port}, east end, villager house",
-            "method": "Refuel the generator in the container with the blue gas can, flip the house switch, charge the electric box with the battery charger and take it from the pinned Humanimal."
+            "method": "Fuel the generator in the nearby container with the blue gas can and flip the switch in the house. Go through the opened room to the roof and drop through the hole. Charge the box there and turn its switch. Take the upgrade from the pinned Humanimal in the newly opened room."
           },
           {
             "id": "c03",
@@ -1520,7 +1587,7 @@
             "group": "Volga",
             "name": "Ammo Pouches",
             "location": "@loc{North-east bandit compound}",
-            "method": "It sits on a crate in the sleeping area west of the exit door."
+            "method": "Go to the exit door at the west end of the compound. The sleeping area is just left of that door. Take it from the crate there."
           },
           {
             "id": "c05",
@@ -1696,7 +1763,7 @@
       "summary": "Kill 300 mutants.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1728,7 +1795,7 @@
       "summary": "Kill 50 enemies at long distance.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1768,7 +1835,7 @@
       "summary": "Kill 30 enemies with the Tikhar.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1800,7 +1867,7 @@
       "summary": "Kill 30 enemies with the Helsing crossbow.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1836,7 +1903,7 @@
       "summary": "Kill 300 human enemies.",
       "guide": {
         "kind": "standard",
-        "context": "Do not count on cannibals in Yamantau.",
+        "context": "Do not count on cannibals in Yamantau. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1872,7 +1939,7 @@
       "summary": "Melee-kill or stun 50 enemies.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1908,7 +1975,7 @@
       "summary": "Get three kills through a sniper scope while your gas mask is on and your night vision goggles are active.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "steps": [
           {
             "id": "s1",
@@ -1924,7 +1991,7 @@
           },
           {
             "id": "s4",
-            "text": "Kill three humanimals in the Terminal."
+            "text": "Aim through the scope and kill three humanimals in the Terminal."
           }
         ]
       }
@@ -1988,7 +2055,7 @@
       "summary": "Find every hidden diary page in the base game.",
       "guide": {
         "kind": "collectible",
-        "context": "The achievement lists 70 pages, but there are 71. The pause menu's Collectibles tab shows what you are missing by level.",
+        "context": "The achievement lists 70 pages, but there are 71. The pause menu's Collectibles tab shows what you are missing by level. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you miss a page, get it through chapter select.",
         "collectibles": [
           {
             "id": "d01",
@@ -2612,7 +2679,7 @@
       "summary": "Find all 21 postcards in the base game.",
       "guide": {
         "kind": "collectible",
-        "context": "The pause menu's Collectibles tab lists postcards by level.",
+        "context": "The pause menu's Collectibles tab lists postcards by level. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you miss a postcard, replay its level through chapter select.",
         "collectibles": [
           {
             "id": "p01",
@@ -2653,7 +2720,7 @@
             "group": "The Volga",
             "name": "Postcard 5",
             "location": "@loc{Rail-car safe house} north of the rail bridge",
-            "method": "Above the door on the radio equipment."
+            "method": "On the radio gear, high up and right of the entry door."
           },
           {
             "id": "p06",
@@ -2834,7 +2901,7 @@
       "hidden": false,
       "globalPercent": 2.1,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -2847,10 +2914,11 @@
       "confidence": "verified",
       "group": "ng",
       "sortReason": "Three NG+ toys in the open levels.",
+      "lockoutStage": 5,
       "summary": "Find the three toys in New Game+: the Fish, the Sun and the Bear.",
       "guide": {
         "kind": "collectible",
-        "context": "Start New Game+ first. Nastya's teddy bear does not count. Toy positions can differ between saves.",
+        "context": "Start New Game+ first. Nastya's teddy bear does not count. Toy positions can differ between saves. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. Take each toy before you leave its level.",
         "collectibles": [
           {
             "id": "toy01",
@@ -2866,7 +2934,7 @@
             "group": "Caspian",
             "name": "Sun",
             "location": "@loc{Hermit's ship}, upper room",
-            "method": "Look on a shelf stacked with cardboard boxes. It can also hang in the second floor of Giul's lighthouse."
+            "method": "Look on a shelf stacked with cardboard boxes. It can also hang in the second floor of Giul's lighthouse. A third spot is a pole just before you slide down to the old village with Damir."
           },
           {
             "id": "toy03",
@@ -3001,7 +3069,7 @@
       "dlcAppid": 889920,
       "group": "dlc1",
       "sortReason": "Story choice in The Two Colonels.",
-      "summary": "Choose between two moral options during The Two Colonels chapter.",
+      "summary": "Choose how much of Petrovich's stock to confiscate in The Two Colonels chapter.",
       "guide": {
         "kind": "standard",
         "context": "",
@@ -3086,7 +3154,7 @@
       "hidden": false,
       "globalPercent": 3.0,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -3100,10 +3168,11 @@
       "dlcAppid": 889920,
       "group": "dlc1",
       "sortReason": "Nine pages in The Two Colonels.",
+      "lockoutStage": 3,
       "summary": "Collect the 9 diary pages hidden in The Two Colonels chapter.",
       "guide": {
         "kind": "collectible",
-        "context": "",
+        "context": "A page you pass cannot be revisited in that run. Check the Collectibles tab, and if one is missing, replay The Two Colonels up to that page. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "collectibles": [
           {
             "id": "tc01",
@@ -3239,6 +3308,9 @@
       "lockoutStage": 3,
       "group": "dlc1",
       "sortReason": "Final Blind One fight.",
+      "prerequisites": [
+        "dlc_01_quite_heavy"
+      ],
       "summary": "Avoid every throw from the Blind One in the final fight of The Two Colonels.",
       "guide": {
         "kind": "standard",
@@ -3317,7 +3389,7 @@
       "hidden": false,
       "globalPercent": 7.1,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -3331,10 +3403,11 @@
       "dlcAppid": 889921,
       "group": "dlc2",
       "sortReason": "Projector in the theatre.",
+      "lockoutStage": 4,
       "summary": "Show a documentary on the projector in Sam's Story.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Do this before you pass the car scrapyard. If you miss it, you need a new run of Sam's Story.",
         "steps": [
           {
             "id": "s1",
@@ -3342,7 +3415,7 @@
           },
           {
             "id": "s2",
-            "text": "Cross the plank to the music room, then enter the room off the hallway to the right and take the new tape from the shelf at the back."
+            "text": "Leave the projector for the hallway at the other end of this floor. Take the new tape from the back shelf of the room beside the window with the plank."
           },
           {
             "id": "s3",
@@ -3546,7 +3619,7 @@
       "hidden": false,
       "globalPercent": 2.7,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -3560,10 +3633,11 @@
       "dlcAppid": 889921,
       "group": "dlc2",
       "sortReason": "Eight stashes.",
+      "lockoutStage": 4,
       "summary": "Find all 8 Night Hunter secret stashes in Sam's Story.",
       "guide": {
         "kind": "collectible",
-        "context": "The stashes are listed in play order.",
+        "context": "Take stash 5 before you leave the Captain's hideout. Take stashes 1-4 and 6 before you pass the car scrapyard. If you miss one, you need a new run of Sam's Story. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "ordered": true,
         "collectibles": [
           {
@@ -3612,7 +3686,7 @@
             "group": "Find A Boat",
             "name": "Stash 6: Night Vision Amplifier",
             "location": "@loc{Wrecked building} south of the Scout outpost",
-            "method": "Crawl under the table in the next room to reach the locked blue door."
+            "method": "In the next room down the hall, crawl under the corner table to get into the room behind the locked blue door."
           },
           {
             "id": "st07",
@@ -3620,7 +3694,7 @@
             "group": "Find A Boat",
             "name": "Stash 7: Consumables Carrier",
             "location": "@loc{Bandit building} near the fire depot",
-            "method": "Press the three red switches in order 3-1-2 to open the door."
+            "method": "Press the three red switches in order 3-1-2, counting from left to right, to open the door."
           },
           {
             "id": "st08",
@@ -3640,7 +3714,7 @@
       "hidden": false,
       "globalPercent": 2.5,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -3654,23 +3728,24 @@
       "dlcAppid": 889921,
       "group": "dlc2",
       "sortReason": "Nine melodies.",
+      "lockoutStage": 4,
       "summary": "Collect all 9 harmonica melodies in Sam's Story.",
       "guide": {
         "kind": "collectible",
-        "context": "Sam already knows the first melody, so the in-game count is 10. Nine are found.",
+        "context": "Take melody 4 before you leave the Captain's hideout. Take melodies 1-3 and 5 before you pass the car scrapyard. If you miss one, you need a new run of Sam's Story. Sam already knows one melody, so the game counts 10. You only need to find the nine listed here. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "collectibles": [
           {
             "id": "m01",
             "index": 1,
-            "group": "The Theatre",
+            "group": "Find the Captain",
             "name": "Melody 1",
-            "location": "@loc{Classroom} in the building after the submarine",
+            "location": "@loc{Classroom} in the second building, with the barricaded stairs",
             "method": "On the wall right of the piano."
           },
           {
             "id": "m02",
             "index": 2,
-            "group": "The Theatre",
+            "group": "Find the Captain",
             "name": "Melody 2",
             "location": "@loc{Theatre}, music room",
             "method": "Cross the plank from the second floor window. It is on the board on the wall."
@@ -3741,7 +3816,7 @@
       "hidden": false,
       "globalPercent": 7.9,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -3755,34 +3830,35 @@
       "dlcAppid": 889921,
       "group": "dlc2",
       "sortReason": "Eighteen weapon upgrades.",
+      "lockoutStage": 4,
       "summary": "Collect every upgrade for the Sammy rifle and the Stallion pistol in Sam's Story.",
       "guide": {
         "kind": "collectible",
-        "context": "Yellow-highlighted parts are for these two guns. Keep the locator wrist upgrade on to find them.",
+        "context": "Take the upgrades in each area before you move on. The Captain's hideout and everything before the car scrapyard close behind you. If you miss one, you need a new run of Sam's Story. Yellow-highlighted parts are for these two guns. Keep the locator wrist upgrade on to find them. If you played the Enhanced Edition, this progress can stay stuck. Before your first original Metro Exodus playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
         "collectibles": [
           {
             "id": "w01",
             "index": 1,
             "group": "Sammy rifle",
             "name": "Burst Fire System",
-            "location": "@loc{Throwing Weapon Harness stash} area",
-            "method": "On a rifle on the ledge behind the stash."
+            "location": "@loc{First flooded building} after the submarine",
+            "method": "From level two, go through the wall hole, over the planks and down to the floating ones. The rifle is behind the stash there."
           },
           {
             "id": "w02",
             "index": 2,
             "group": "Sammy rifle",
             "name": "Standard Magazine",
-            "location": "@loc{Throwing Weapon Harness stash} area",
-            "method": "On the same rifle."
+            "location": "@loc{First flooded building} after the submarine",
+            "method": "Same rifle as the Burst Fire System."
           },
           {
             "id": "w03",
             "index": 3,
             "group": "Sammy rifle",
             "name": "Reflex Sight",
-            "location": "@loc{Second building} by the barricaded stairs",
-            "method": "On a rifle on the table in the room left of the stairs."
+            "location": "@loc{Second building}, one boat ride left of the first stash building",
+            "method": "Climb in the window and take the door left of the barricaded stairs. The rifle is on the table."
           },
           {
             "id": "w04",
@@ -3817,8 +3893,16 @@
             "method": "On the same rifle."
           },
           {
-            "id": "w08",
+            "id": "w18",
             "index": 8,
+            "group": "Sammy rifle",
+            "name": "Scope 6X",
+            "location": "@loc{Bandit Sniper's room}",
+            "method": "On his modded rifle."
+          },
+          {
+            "id": "w08",
+            "index": 9,
             "group": "Stallion pistol",
             "name": "Short Barrel and Suppressor",
             "location": "@loc{Flooded passage} under the theatre",
@@ -3826,101 +3910,111 @@
           },
           {
             "id": "w09",
-            "index": 9,
+            "index": 10,
             "group": "Stallion pistol",
             "name": "Balanced Grip",
-            "location": "@loc{Apartment building} with the Night Vision Scope stash",
-            "method": "On the pistol on broken concrete by the window."
+            "location": "@loc{Apartment building} where the Captain fights",
+            "method": "Cut the rope you see through a wall hole to open the red door. The pistol lies on broken concrete by the window."
           },
           {
             "id": "w10",
-            "index": 10,
+            "index": 11,
             "group": "Stallion pistol",
             "name": "Reflex Sight",
-            "location": "@loc{Stash 4 room}",
-            "method": "On the pistol on the desk."
+            "location": "@loc{Building at the Bandit Sniper's boat stop}",
+            "method": "Go up to the white skull, pass behind the cloth by the step ladder and crawl under the table. The pistol is on the desk."
           },
           {
             "id": "w11",
-            "index": 11,
+            "index": 12,
             "group": "Stallion pistol",
             "name": "Extended Magazine",
-            "location": "@loc{Apartment building} with the Night Vision Scope stash",
-            "method": "On the pistol that holds the Balanced Grip."
+            "location": "@loc{Apartment building} where the Captain fights",
+            "method": "Same pistol as the Balanced Grip."
           },
           {
             "id": "w12",
-            "index": 12,
+            "index": 13,
             "group": "Stallion pistol",
             "name": "Closed Reflex Sight",
-            "location": "@loc{Night Vision Amplifier stash}",
-            "method": "On the pistol on the table."
+            "location": "@loc{Wrecked building} south of the Scout outpost",
+            "method": "Crawl under a table in the next room to get behind the locked blue door. The pistol is on the table."
           },
           {
             "id": "w13",
-            "index": 13,
+            "index": 14,
             "group": "Stallion pistol",
             "name": "High Capacity Magazine",
-            "location": "@loc{Night Vision Amplifier stash}",
-            "method": "On the same pistol."
+            "location": "@loc{Wrecked building} south of the Scout outpost",
+            "method": "Same pistol as the Closed Reflex Sight."
           },
           {
             "id": "w14",
-            "index": 14,
+            "index": 15,
             "group": "Stallion pistol",
             "name": "Heavy Grip",
-            "location": "@loc{Stash 7 room}",
-            "method": "On the pistol in the stash."
+            "location": "@loc{Bandit building} near the fire depot",
+            "method": "Set the three red switches in order 3-1-2, counting from left to right, to open the door. Take the pistol inside."
           },
           {
             "id": "w15",
-            "index": 15,
+            "index": 16,
             "group": "Stallion pistol",
             "name": "Long Barrel With Full Auto",
-            "location": "@loc{Stash 7 room}",
-            "method": "On the same pistol."
+            "location": "@loc{Bandit building} near the fire depot",
+            "method": "Same pistol as the Heavy Grip."
           },
           {
             "id": "w16",
-            "index": 16,
+            "index": 17,
             "group": "Shared",
             "name": "Red Laser",
-            "location": "@loc{Second building} by the barricaded stairs",
+            "location": "@loc{Second building}, one boat ride left of the first stash building",
             "method": "On the same rifle as the Reflex Sight. Fits the pistol too."
           },
           {
             "id": "w17",
-            "index": 17,
+            "index": 18,
             "group": "Shared",
             "name": "Green Laser",
             "location": "@loc{Flooded passage} under the theatre",
             "method": "On the same pistol as the Short Barrel. Fits the rifle too."
-          },
-          {
-            "id": "w18",
-            "index": 18,
-            "group": "Shared",
-            "name": "Scope 6X",
-            "location": "@loc{Bandit Sniper's room}",
-            "method": "On his modded rifle."
           }
         ]
       }
     }
   ],
   "completionOrder": [
-    "full_armor_set",
     "all_good",
-    "d1",
-    "d2",
-    "a3",
-    "full_band",
-    "forest_child",
     "coachman",
-    "fisherman",
-    "master_of_the_forest",
-    "guide",
+    "exodus",
+    "aurora",
+    "regatta",
     "crew_friend",
+    "kaleidoscope",
+    "fisherman",
+    "railwayman",
+    "long_distance_passenger",
+    "d1",
+    "lower_the_b",
+    "spoiled_dinner",
+    "driver",
+    "carmaheddon",
+    "all_road_map",
+    "roller_coaster",
+    "d2",
+    "full_armor_set",
+    "new_order",
+    "gorko",
+    "forest_child",
+    "decommunization",
+    "master_of_the_forest",
+    "5oclock",
+    "a3",
+    "sword_of_damocles",
+    "putrification",
+    "guide",
+    "full_band",
     "old_world_pictures",
     "librarian",
     "firebird",
@@ -3928,50 +4022,32 @@
     "righteous_vengeance",
     "mutant_killer",
     "robin_hood",
-    "kaleidoscope",
-    "carmaheddon",
     "sniper",
     "silent_marksman",
     "martian",
-    "decommunization",
     "gunsmith",
     "last_minute_man",
     "constructor",
-    "exodus",
-    "aurora",
-    "regatta",
-    "railwayman",
-    "long_distance_passenger",
-    "lower_the_b",
-    "spoiled_dinner",
-    "driver",
-    "all_road_map",
-    "new_order",
-    "gorko",
-    "sword_of_damocles",
-    "putrification",
     "on_the_air",
-    "5oclock",
-    "roller_coaster",
     "polite_saboteur",
     "headhunter",
     "tidyman",
-    "dlc_01_dodge_master",
     "dlc_01_just_scratch",
     "dlc_01_new_year",
     "dlc_01_duty_and_conscience",
     "dlc_01_father_and_son",
-    "dlc_01_real_colonel",
     "dlc_01_quite_heavy",
+    "dlc_01_dodge_master",
     "dlc_01_the_whole_picture",
+    "dlc_01_real_colonel",
     "dlc_02_trapper",
     "dlc_02_a_man_of_principle",
     "dlc_02_untouchable",
-    "dlc_02_the_last_hero",
     "dlc_02_cinephile",
     "dlc_02_music_lover",
     "dlc_02_great_owl",
     "dlc_02_lord_of_war",
+    "dlc_02_the_last_hero",
     "all_bad",
     "mutation_1",
     "toy_seller",

@@ -24,7 +24,7 @@
     {
       "step": 1,
       "title": "Main campaign with the good ending",
-      "description": "If you played the original Metro Exodus, first turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe, or kill counts, resource counts and collectibles can stay stuck. Play the whole campaign once. Spare enemies, keep Duke, Damir and Alyosha alive for the good ending, finish the Taiga unseen, and take every diary page, postcard and suit upgrade.",
+      "description": "If you played the original Metro Exodus, first turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe, or kill counts, resource counts and collectibles can stay stuck. Play the whole campaign once. Spare surrendered enemies, slaves and prisoners, keep Duke, Damir and Alyosha alive for the good ending, finish the Taiga without being seen or attacking any human, and take every diary page, postcard and suit upgrade.",
       "achievementRefs": [
         "coachman",
         "exodus",
@@ -335,7 +335,7 @@
       "summary": "Pick up the guitar and Nastya's teddy bear on the Volga.",
       "guide": {
         "kind": "standard",
-        "context": "Free the prisoner at the guitar camp. It earns a moral point for Duke.",
+        "context": "Free the prisoner at the guitar camp. It earns a moral point for Duke. If you leave the Volga without both, replay it through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -547,7 +547,7 @@
       "summary": "Kill 90 cannibals.",
       "guide": {
         "kind": "standard",
-        "context": "Progress carries across reloads on the same save. If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
+        "context": "Progress carries across reloads on the same save. If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you leave Yamantau short of 90, replay it through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -656,7 +656,7 @@
       "summary": "Kill 50 enemies by running them over with the Bukhanka.",
       "guide": {
         "kind": "standard",
-        "context": "If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
+        "context": "If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. If you finish the Caspian before it unlocks, replay the level through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -785,7 +785,7 @@
           },
           {
             "id": "s2",
-            "text": "Knock out all six thugs in the shipwreck slave camp. Do not kill anyone."
+            "text": "Make a quicksave, then stealthily knock out all six thugs in the shipwreck slave camp. Do not kill anyone."
           },
           {
             "id": "s3",
@@ -910,7 +910,7 @@
       "summary": "Break the large statue outside the children's camp on the Taiga.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you leave the Taiga without breaking it, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -992,7 +992,7 @@
       "summary": "Have tea with the Admiral on the Taiga and play the guitar until he sleeps.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "If you miss the tea party, replay the Taiga through chapter select.",
         "steps": [
           {
             "id": "s1",
@@ -1086,7 +1086,7 @@
           },
           {
             "id": "s2",
-            "text": "Do not kill any pirate or pioneer, and do not be seen in the camps."
+            "text": "Do not kill any bandit, pirate or pioneer, and do not be seen in their camps."
           },
           {
             "id": "s3",
@@ -1234,14 +1234,14 @@
         "d2",
         "a3"
       ],
-      "summary": "Finish the game with Duke, Damir and Alyosha all alive and unhurt.",
+      "summary": "Finish the game with Duke and Damir still in the crew and Alyosha unwounded.",
       "guide": {
         "kind": "standard",
         "context": "",
         "steps": [
           {
             "id": "s1",
-            "text": "Meet the Duke, Damir and Alyosha requirements in the Volga, Caspian and Taiga. It unlocks at the end of the game."
+            "text": "Meet the Duke, Damir and Alyosha requirements in one playthrough. It unlocks at the end of the game."
           }
         ]
       }
@@ -1491,11 +1491,11 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Jump in water or mud so all weapons get dirty, then quicksave at a workbench."
+            "text": "Jump in water or mud and switch between all three weapons until each is dirty. Quicksave at a workbench."
           },
           {
             "id": "s2",
-            "text": "Clean the weapons, reload the quicksave once Artyom has readied his weapon, and repeat."
+            "text": "Clean the weapons and leave the workbench. After Artyom readies the weapon, reload the quicksave and repeat."
           },
           {
             "id": "s3",
@@ -1544,7 +1544,7 @@
       "hidden": false,
       "globalPercent": 4.3,
       "flags": {
-        "missable": true,
+        "missable": false,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -1555,7 +1555,6 @@
       "estMinutes": 60,
       "stage": 1,
       "confidence": "verified",
-      "lockoutStage": 1,
       "group": "collect",
       "sortReason": "Eight Volga and five Caspian pickups; lost if the Caspian is left.",
       "summary": "Find every upgrade for Artyom's suit on the Volga and Caspian.",
@@ -1577,7 +1576,7 @@
             "group": "Volga",
             "name": "Battery Charge Controller",
             "location": "@loc{Port}, east end, villager house",
-            "method": "Refuel the generator in the container with the blue gas can, flip the house switch, charge the electric box with the battery charger and take it from the pinned Humanimal."
+            "method": "Fuel the generator in the nearby container with the blue gas can and flip the switch in the house. Go through the opened room to the roof and drop through the hole. Charge the box there and turn its switch. Take the upgrade from the pinned Humanimal in the newly opened room."
           },
           {
             "id": "c03",
@@ -1593,7 +1592,7 @@
             "group": "Volga",
             "name": "Ammo Pouches",
             "location": "@loc{North-east bandit compound}",
-            "method": "It sits on a crate in the sleeping area west of the exit door."
+            "method": "Go to the exit door at the west end of the compound. The sleeping area is just left of that door. Take it from the crate there."
           },
           {
             "id": "c05",
@@ -2907,7 +2906,7 @@
       "hidden": false,
       "globalPercent": 1.4,
       "flags": {
-        "missable": false,
+        "missable": true,
         "online": false,
         "grind": false,
         "glitched": false,
@@ -2920,10 +2919,11 @@
       "confidence": "verified",
       "group": "ng",
       "sortReason": "Three NG+ toys in the open levels.",
+      "lockoutStage": 5,
       "summary": "Find the three toys in New Game+: the Fish, the Sun and the Bear.",
       "guide": {
         "kind": "collectible",
-        "context": "Start New Game+ first. Nastya's teddy bear does not count. Toy positions can differ between saves. If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe.",
+        "context": "Start New Game+ first. Nastya's teddy bear does not count. Toy positions can differ between saves. If you played the original Metro Exodus, this progress can stay stuck. Before your first Enhanced Edition playthrough, turn off Steam Cloud and move the Saved Games\\metro exodus folder somewhere safe. Take each toy before you leave its level.",
         "collectibles": [
           {
             "id": "toy01",
@@ -3742,7 +3742,7 @@
           {
             "id": "m01",
             "index": 1,
-            "group": "The Theatre",
+            "group": "Find the Captain",
             "name": "Melody 1",
             "location": "@loc{Classroom} in the second building, with the barricaded stairs",
             "method": "On the wall right of the piano."
@@ -3750,7 +3750,7 @@
           {
             "id": "m02",
             "index": 2,
-            "group": "The Theatre",
+            "group": "Find the Captain",
             "name": "Melody 2",
             "location": "@loc{Theatre}, music room",
             "method": "Cross the plank from the second floor window. It is on the board on the wall."
@@ -3846,24 +3846,24 @@
             "index": 1,
             "group": "Sammy rifle",
             "name": "Burst Fire System",
-            "location": "@loc{Throwing Weapon Harness stash} area",
-            "method": "On a rifle on the ledge behind the stash."
+            "location": "@loc{First flooded building} after the submarine",
+            "method": "From level two, go through the wall hole, over the planks and down to the floating ones. The rifle is behind the stash there."
           },
           {
             "id": "w02",
             "index": 2,
             "group": "Sammy rifle",
             "name": "Standard Magazine",
-            "location": "@loc{Throwing Weapon Harness stash} area",
-            "method": "On the same rifle."
+            "location": "@loc{First flooded building} after the submarine",
+            "method": "Same rifle as the Burst Fire System."
           },
           {
             "id": "w03",
             "index": 3,
             "group": "Sammy rifle",
             "name": "Reflex Sight",
-            "location": "@loc{Second building} by the barricaded stairs",
-            "method": "On a rifle on the table in the room left of the stairs."
+            "location": "@loc{Second building}, one boat ride left of the first stash building",
+            "method": "Climb in the window and take the door left of the barricaded stairs. The rifle is on the table."
           },
           {
             "id": "w04",
@@ -3918,63 +3918,63 @@
             "index": 10,
             "group": "Stallion pistol",
             "name": "Balanced Grip",
-            "location": "@loc{Apartment building} with the Night Vision Scope stash",
-            "method": "On the pistol on broken concrete by the window."
+            "location": "@loc{Apartment building} where the Captain fights",
+            "method": "Cut the rope you see through a wall hole to open the red door. The pistol lies on broken concrete by the window."
           },
           {
             "id": "w10",
             "index": 11,
             "group": "Stallion pistol",
             "name": "Reflex Sight",
-            "location": "@loc{Stash 4 room}",
-            "method": "On the pistol on the desk."
+            "location": "@loc{Building at the Bandit Sniper's boat stop}",
+            "method": "Go up to the white skull, pass behind the cloth by the step ladder and crawl under the table. The pistol is on the desk."
           },
           {
             "id": "w11",
             "index": 12,
             "group": "Stallion pistol",
             "name": "Extended Magazine",
-            "location": "@loc{Apartment building} with the Night Vision Scope stash",
-            "method": "On the pistol that holds the Balanced Grip."
+            "location": "@loc{Apartment building} where the Captain fights",
+            "method": "Same pistol as the Balanced Grip."
           },
           {
             "id": "w12",
             "index": 13,
             "group": "Stallion pistol",
             "name": "Closed Reflex Sight",
-            "location": "@loc{Night Vision Amplifier stash}",
-            "method": "On the pistol on the table."
+            "location": "@loc{Wrecked building} south of the Scout outpost",
+            "method": "Crawl under a table in the next room to get behind the locked blue door. The pistol is on the table."
           },
           {
             "id": "w13",
             "index": 14,
             "group": "Stallion pistol",
             "name": "High Capacity Magazine",
-            "location": "@loc{Night Vision Amplifier stash}",
-            "method": "On the same pistol."
+            "location": "@loc{Wrecked building} south of the Scout outpost",
+            "method": "Same pistol as the Closed Reflex Sight."
           },
           {
             "id": "w14",
             "index": 15,
             "group": "Stallion pistol",
             "name": "Heavy Grip",
-            "location": "@loc{Stash 7 room}",
-            "method": "On the pistol in the stash."
+            "location": "@loc{Bandit building} near the fire depot",
+            "method": "Set the three red switches in order 3-1-2, counting from left to right, to open the door. Take the pistol inside."
           },
           {
             "id": "w15",
             "index": 16,
             "group": "Stallion pistol",
             "name": "Long Barrel With Full Auto",
-            "location": "@loc{Stash 7 room}",
-            "method": "On the same pistol."
+            "location": "@loc{Bandit building} near the fire depot",
+            "method": "Same pistol as the Heavy Grip."
           },
           {
             "id": "w16",
             "index": 17,
             "group": "Shared",
             "name": "Red Laser",
-            "location": "@loc{Second building} by the barricaded stairs",
+            "location": "@loc{Second building}, one boat ride left of the first stash building",
             "method": "On the same rifle as the Reflex Sight. Fits the pistol too."
           },
           {
@@ -3990,7 +3990,6 @@
     }
   ],
   "completionOrder": [
-    "full_armor_set",
     "all_good",
     "coachman",
     "exodus",
@@ -4009,6 +4008,7 @@
     "all_road_map",
     "roller_coaster",
     "d2",
+    "full_armor_set",
     "new_order",
     "gorko",
     "forest_child",
@@ -4016,10 +4016,10 @@
     "master_of_the_forest",
     "5oclock",
     "a3",
-    "full_band",
     "sword_of_damocles",
     "putrification",
     "guide",
+    "full_band",
     "old_world_pictures",
     "librarian",
     "firebird",

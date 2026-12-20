@@ -1,0 +1,740 @@
+{
+  "game": {
+    "appid": 589590,
+    "slug": "kindergarten",
+    "title": "Kindergarten",
+    "version": "1.0",
+    "lastPatchChecked": "2023-01-31",
+    "estTotalHours": 3,
+    "difficultyRating": 3,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-12-20"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Start with Cindy and Jerome",
+      "description": "Neither quest needs an item from another day. Cindy gives a flower and Jerome gives a key mold.",
+      "achievementRefs": [
+        "CindyAchievement",
+        "JeromeAchievement"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Do Nugget and the teacher",
+      "description": "Nugget needs Cindy's flower and gives Billy's note. The teacher gives the lunch pass.",
+      "achievementRefs": [
+        "NuggetAchievement",
+        "TeacherAchievement"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Do Monty and Buggs",
+      "description": "Monty needs the key mold and lunch pass. Buggs needs the lunch pass. These give the office key and the teacher's phone.",
+      "achievementRefs": [
+        "MontyAchievement",
+        "BuggsAchievement"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Save Billy with Lily",
+      "description": "Bring the office key, phone and note.",
+      "achievementRefs": [
+        "LilyAchievement"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Finish the card set",
+      "description": "Collect any Monstermon cards you still lack, then take all 25 into the Nugget Cave.",
+      "achievementRefs": [
+        "WorldEnder"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "CindyAchievement",
+      "displayName": "Best Boyfriend Ever",
+      "description": "Unlocked the flower.",
+      "hidden": false,
+      "globalPercent": 54.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Finish @npc{Cindy}'s quest to receive @item{Cindy's flower}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Start the day with @item{$10}. @npc{Buggs} only demands money if you bring more than @item{$3}.",
+        "steps": [
+          {
+            "id": "cindy-1",
+            "text": "In the yard, give @npc{Buggs} half your money. Tell @npc{Ms. Applegate}, agree to fight, provoke @npc{Buggs} until he swings, then call for the teacher. Refuse when she asks you to get more students in trouble."
+          },
+          {
+            "id": "cindy-2",
+            "text": "Tell @npc{Cindy} you will be her boyfriend and accept her @item{gum} task against @npc{Lily}."
+          },
+          {
+            "id": "cindy-3",
+            "text": "In the morning, put the gum in @npc{Lily}'s hair and tell @npc{Cindy}."
+          },
+          {
+            "id": "cindy-4",
+            "text": "Get a bathroom pass from @npc{Ms. Applegate}, show it to the @npc{hall monitor}, wash at the sink, and return. Play house and stay agreeable, answering @mechanic{Yes dear}."
+          },
+          {
+            "id": "cindy-5",
+            "text": "At lunch, get food and talk to @npc{Cindy}. Bring her something vegan: a @item{Biscuit Ball} from the @npc{janitor} or a @item{salad} from @npc{Monty}."
+          },
+          {
+            "id": "cindy-6",
+            "text": "Accept @npc{Cindy}'s errand in the @loc{janitor's closet}. The only thing to pick up there is the @item{blood bucket}."
+          },
+          {
+            "id": "cindy-7",
+            "text": "At recess, speak with @npc{Cindy}. Go up the climbing bars and pour the bucket over @npc{Lily}.",
+            "note": "Dumping it on Cindy gives a card instead of the flower.",
+            "kind": "warning"
+          },
+          {
+            "id": "cindy-8",
+            "text": "Show @item{Cindy's flower} at Show and Tell."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "NuggetAchievement",
+      "displayName": "Nugget Hoarder",
+      "description": "Unlocked the note.",
+      "hidden": false,
+      "globalPercent": 44.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "CindyAchievement"
+      ],
+      "summary": "Finish @npc{Nugget}'s quest to receive @item{Billy's note}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Bring @item{Cindy's flower} and @item{$2.50}.",
+        "steps": [
+          {
+            "id": "nugget-1",
+            "text": "In the yard, buy a @item{yo-yo} from @npc{Monty}. Get the @item{gum} from @npc{Cindy}, show it to @npc{Lily}, and tell her she is not ugly. This earns her trust."
+          },
+          {
+            "id": "nugget-2",
+            "text": "Befriend @npc{Nugget} and give him the flower."
+          },
+          {
+            "id": "nugget-3",
+            "text": "In the morning, talk to @npc{Nugget}. Give @npc{Jerome} the yo-yo, take the hidden nugget from the cubby while the teacher is distracted, and show it to @npc{Nugget}."
+          },
+          {
+            "id": "nugget-4",
+            "text": "Carry @npc{Nugget}'s love letter over to @npc{Lily}. Return to him afterwards."
+          },
+          {
+            "id": "nugget-5",
+            "text": "At lunch, collect @npc{Nugget}'s poisoned nugget. Persuade @npc{Buggs} to eat it: call him a @mechanic{sissy} and say @npc{Cindy} agrees."
+          },
+          {
+            "id": "nugget-6",
+            "text": "Report back to @npc{Nugget}, then get the @item{donut} from @npc{Lily}.",
+            "note": "Keep the donut. You need it to pay off Ms. Applegate at recess.",
+            "kind": "warning"
+          },
+          {
+            "id": "nugget-7",
+            "text": "When recess starts, find @npc{Nugget}. Plant his device by the statue of the principal, then bring up @npc{Billy} with @npc{Lily}. Hand @npc{Ms. Applegate} the donut."
+          },
+          {
+            "id": "nugget-8",
+            "text": "Speak with @npc{Nugget} again and jump down into the @loc{Nugget Cave}. Lay the flower at the memorial inside."
+          },
+          {
+            "id": "nugget-9",
+            "text": "Show a nugget at Show and Tell. After school, talk to @npc{Nugget} to get the note."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "TeacherAchievement",
+      "displayName": "Teacher's Pet",
+      "description": "Unlocked the lunch pass.",
+      "hidden": false,
+      "globalPercent": 49.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Finish @npc{Ms. Applegate}'s quest to receive the @item{lunch pass}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Start the day with @item{$10}.",
+        "steps": [
+          {
+            "id": "teacher-1",
+            "text": "In the yard, @npc{Buggs} gets half your money. Report him and accept the fight. Bother him until he attacks, shout for help, and say yes to removing more kids."
+          },
+          {
+            "id": "teacher-2",
+            "text": "Get a @item{voice recorder} from @npc{Monty}, then confront @npc{Cindy}. Answer in this order: @mechanic{Sure}; next @mechanic{Isn't our love enough?}; then @mechanic{Why?}; @mechanic{You don't seem like any of those things}, @mechanic{I'd like to see you try}."
+          },
+          {
+            "id": "teacher-3",
+            "text": "In the principal's office, show him the recording."
+          },
+          {
+            "id": "teacher-4",
+            "text": "In the morning, buy a @item{yo-yo}. Talk to @npc{Ms. Applegate} and agree to trick @npc{Jerome}, then give him the yo-yo.",
+            "note": "Talk to the teacher before you hand over the yo-yo.",
+            "kind": "warning"
+          },
+          {
+            "id": "teacher-5",
+            "text": "Take the hall pass from @npc{Jerome} and report him to @npc{Ms. Applegate}. Befriend @npc{Nugget} by eating his nugget."
+          },
+          {
+            "id": "teacher-6",
+            "text": "At lunch, ask @npc{Nugget} for a poisoned nugget. Persuade @npc{Buggs} to eat it: call him a @mechanic{sissy} and say @npc{Cindy} agrees. Visit @npc{Nugget} once more."
+          },
+          {
+            "id": "teacher-7",
+            "text": "Chat with @npc{Monty} and end with never mind. Then report to the @npc{janitor} that @npc{Monty} fixed his spelling of biscuits."
+          },
+          {
+            "id": "teacher-8",
+            "text": "Ask the @npc{lunch lady} to use the bathroom and give her @npc{Monty}'s glasses."
+          },
+          {
+            "id": "teacher-9",
+            "text": "Outside, @npc{Lily} waits by the principal's office. Knock on that door and accuse her of listening in."
+          },
+          {
+            "id": "teacher-10",
+            "text": "At recess, talk to @npc{Nugget}, go into the @loc{Nugget Cave}, and take @npc{Cindy}'s dog. Give the dog to @npc{Ms. Applegate}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "JeromeAchievement",
+      "displayName": "Too Cool For School",
+      "description": "Unlocked the key mold.",
+      "hidden": false,
+      "globalPercent": 54.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Finish @npc{Jerome}'s quest to receive the @item{key mold}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Start the day with @item{$10}.",
+        "steps": [
+          {
+            "id": "jerome-1",
+            "text": "In the yard, let @npc{Buggs} take half your money. Buy the @item{yo-yo}, @item{cigarettes}, and @item{screwdriver} from @npc{Monty}."
+          },
+          {
+            "id": "jerome-2",
+            "text": "In the morning, offer @npc{Jerome} the yo-yo and agree to his distraction. Once the @npc{hall monitor} has seen your pass, slip into the @loc{janitor's closet}."
+          },
+          {
+            "id": "jerome-3",
+            "text": "Use the screwdriver on the side of the shelf with the @item{stolen stuff} box. Take the @item{laser pointer} and leave."
+          },
+          {
+            "id": "jerome-4",
+            "text": "When lunch starts, stash the pointer in the trash can before doing anything else. Wait for the @npc{janitor} to carry the trash off. Then go to @npc{Jerome} and agree to his offer to bribe the @npc{lunch lady}."
+          },
+          {
+            "id": "jerome-5",
+            "text": "Give the @npc{hall monitor} the cigarettes. Take the laser pointer from the bag by the bathroom sink and return."
+          },
+          {
+            "id": "jerome-6",
+            "text": "At recess, get the @item{device} from @npc{Monty}, place it behind the @npc{janitor}, and talk to @npc{Monty} again."
+          },
+          {
+            "id": "jerome-7",
+            "text": "Show the screwdriver at Show and Tell. @npc{Jerome} hands over the key mold after school."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MontyAchievement",
+      "displayName": "Money Bags",
+      "description": "Unlocked the office key.",
+      "hidden": false,
+      "globalPercent": 40.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "JeromeAchievement",
+        "TeacherAchievement"
+      ],
+      "summary": "Finish @npc{Monty}'s quest to receive the @item{office key}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Bring the @item{key mold}, the @item{lunch pass}, and @item{$10}. @npc{Monty} wants @item{$20} by the end of the day.",
+        "steps": [
+          {
+            "id": "monty-1",
+            "text": "In the yard, let @npc{Buggs} take half. Ask @npc{Monty} about the key, sell him the lunch pass, and buy a @item{yo-yo}."
+          },
+          {
+            "id": "monty-2",
+            "text": "Keep bringing up @npc{Billy} with @npc{Nugget} to land in the principal's office. Claim to be sad and accept the @item{pills}."
+          },
+          {
+            "id": "monty-3",
+            "text": "In the morning, sell the pills to @npc{Monty}. Give @npc{Jerome} the yo-yo, accept his distraction, and let the @npc{hall monitor} see that pass."
+          },
+          {
+            "id": "monty-4",
+            "text": "Enter the @loc{janitor's closet} and take the @item{$5} from the box at the bottom left."
+          },
+          {
+            "id": "monty-5",
+            "text": "At lunch, sell the principal's pass from @npc{Jerome} to @npc{Monty}.",
+            "note": "You should now have about $21. Do not spend below $20."
+          },
+          {
+            "id": "monty-6",
+            "text": "Pick up the @item{Monstermon card} behind the playground to show at Show and Tell."
+          },
+          {
+            "id": "monty-7",
+            "text": "After school, pay @npc{Monty} when he comes to you."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "BuggsAchievement",
+      "displayName": "Super Bully",
+      "description": "Unlocked the phone.",
+      "hidden": false,
+      "globalPercent": 43.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TeacherAchievement"
+      ],
+      "summary": "Finish @npc{Buggs}' quest to receive the @item{teacher's phone}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Bring the @item{lunch pass} and @item{$10}.",
+        "steps": [
+          {
+            "id": "buggs-1",
+            "text": "In the yard, let @npc{Buggs} take half. Tell @npc{Ms. Applegate}, but refuse to fight."
+          },
+          {
+            "id": "buggs-2",
+            "text": "Pester @npc{Nugget} for news of @npc{Billy} until it gets you called to the office. There, accuse the principal of eavesdropping to receive @item{pills} and a @item{device}."
+          },
+          {
+            "id": "buggs-3",
+            "text": "Back in class, give @npc{Ms. Applegate} a pill and take the nugget from the cubby."
+          },
+          {
+            "id": "buggs-4",
+            "text": "Talk to @npc{Buggs}, agree to his plan, and take the @item{knife}."
+          },
+          {
+            "id": "buggs-5",
+            "text": "Pay @npc{Monty} @item{$1.50} to turn your device into a distraction. Tell @npc{Buggs} you have it, then place it under a front table."
+          },
+          {
+            "id": "buggs-6",
+            "text": "Use the lunch pass to have lunch with @npc{Ms. Applegate}."
+          },
+          {
+            "id": "buggs-7",
+            "text": "At lunch, set off the distraction and stab @npc{Ms. Applegate}."
+          },
+          {
+            "id": "buggs-8",
+            "text": "At recess, check in with @npc{Buggs}. Show @npc{Nugget} your nugget so he lets you stash the knife down in his cave."
+          },
+          {
+            "id": "buggs-9",
+            "text": "At Show and Tell, @npc{Buggs} gives you the phone when the principal calls him over."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "LilyAchievement",
+      "displayName": "Savior of the School",
+      "description": "Saved Billy.",
+      "hidden": true,
+      "globalPercent": 38.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "MontyAchievement",
+        "BuggsAchievement",
+        "NuggetAchievement"
+      ],
+      "summary": "Finish @npc{Lily}'s quest and save @npc{Billy}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Bring the @item{office key}, the @item{teacher's phone}, @item{Billy's note}, and @item{$2.50}.",
+        "steps": [
+          {
+            "id": "lily-1",
+            "text": "In the yard, show @npc{Lily} the note. Pay @npc{Monty} @item{$1} to read it, then buy @item{cigarettes} from him."
+          },
+          {
+            "id": "lily-2",
+            "text": "Speak with @npc{Lily} again. Next, pester @npc{Nugget} for news of @npc{Billy} until you land in the principal's office."
+          },
+          {
+            "id": "lily-3",
+            "text": "Say you are sad to get the pills. Check the bloody rug to find the hatch."
+          },
+          {
+            "id": "lily-4",
+            "text": "Morning: tell @npc{Lily} what happened, then take the teacher's bathroom pass. Inspect each stall, send the @npc{janitor} to scrub the filthy one, and tell him the rest are occupied."
+          },
+          {
+            "id": "lily-5",
+            "text": "While the @npc{janitor} is busy, take what is left of @npc{Billy} from the bloody box."
+          },
+          {
+            "id": "lily-6",
+            "text": "At lunch, talk to @npc{Monty} for the code. Show @npc{Lily} what you took from the box and follow her into the bathroom. Hand your cigarettes to the @npc{hall monitor} and your phone to @npc{Lily}."
+          },
+          {
+            "id": "lily-7",
+            "text": "Unlock the principal's office door with the @item{office key}. Inside, enter the code on the desk drawer, take the new key, and open the hatch."
+          },
+          {
+            "id": "lily-8",
+            "text": "At the lab panel on the left, press @mechanic{Yellow}, @mechanic{Red}, @mechanic{Yellow}, @mechanic{Green}.",
+            "note": "If you make a mistake, you can start the sequence again."
+          },
+          {
+            "id": "lily-9",
+            "text": "When the principal confronts you, press @mechanic{Blue}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "WorldEnder",
+      "displayName": "World Ender",
+      "description": "Presented the 25 talismans.",
+      "hidden": true,
+      "globalPercent": 19.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "1-2 hours",
+      "estMinutes": 90,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "LilyAchievement"
+      ],
+      "summary": "Use all 25 @item{Monstermon cards} on the sign in the @loc{Nugget Cave}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "A card is only kept if you finish the day alive with it. Once you have all 25, take the stack from the middle of the card circle in your bedroom. Bring @item{Cindy's flower} and @item{$2.50}, follow @npc{Nugget}'s quest into the @loc{Nugget Cave}, and use the cards on the sign at the back.",
+        "collectibles": [
+          {
+            "id": "card-cactus",
+            "index": 1,
+            "group": "School yard",
+            "name": "Cactus Outlaw",
+            "location": "@npc{Buggs}, in the yard",
+            "method": "Get a pack of @item{cigarettes} from @npc{Monty} and hand it to @npc{Buggs}."
+          },
+          {
+            "id": "card-freezy",
+            "index": 2,
+            "group": "Morning",
+            "name": "Freezy Guy Jim",
+            "location": "A cubby in the classroom",
+            "method": "Pester @npc{Nugget} for news of @npc{Billy} until you are called to the office, and tell the principal you are sad about @npc{Billy} to get the pills. Let @npc{Ms. Applegate} have one, then search the cubby."
+          },
+          {
+            "id": "card-beetle",
+            "index": 3,
+            "group": "Morning",
+            "name": "King Tower Beetle",
+            "location": "@npc{Nugget}, in the classroom",
+            "method": "Pester @npc{Nugget} for news of @npc{Billy} until you are called to the office, and tell the principal you are sad about @npc{Billy} to get the pills. Give @npc{Ms. Applegate} one. Ask @npc{Nugget} what he is busy with, take the @item{magnifying glass} from @npc{Lily}'s cubby, and hand it to him."
+          },
+          {
+            "id": "card-giraffe",
+            "index": 4,
+            "group": "Morning",
+            "name": "Giraffe Serpent",
+            "location": "Playing house with @npc{Cindy}",
+            "method": "In the yard, agree to date @npc{Cindy} and accept her gum. Pester @npc{Nugget} for news of @npc{Billy} to reach the office, and tell the principal you are sad about @npc{Billy} to get the pills. Stick the gum on @npc{Lily} and report back. Play house and pick, one after another: @mechanic{Yes dear}; then @mechanic{No honey, I'm just tired}; next @mechanic{Is that a breathalyzer?}; after that @mechanic{I'll take the test}; @mechanic{Be a father?}; @mechanic{We can work through this}; @mechanic{Yes I do}; then @mechanic{Put it up for adoption}; finally @mechanic{You can have one of these pills}."
+          },
+          {
+            "id": "card-tornado",
+            "index": 5,
+            "group": "Morning",
+            "name": "Tornado Fly",
+            "location": "Air vent in the hallway",
+            "method": "Buy a @item{yo-yo} and @item{screwdriver} from @npc{Monty}. Give @npc{Jerome} the yo-yo and accept the distraction. Show the pass to the @npc{hall monitor}, then unscrew the vent."
+          },
+          {
+            "id": "card-snake",
+            "index": 6,
+            "group": "Morning",
+            "name": "Sneaky Snake",
+            "location": "Bottom-left box in the @loc{janitor's closet}",
+            "method": "Buy a @item{yo-yo} from @npc{Monty}, give it to @npc{Jerome}, and accept the distraction. Show the hall pass, enter the closet, and take the card from the box."
+          },
+          {
+            "id": "card-eye",
+            "index": 7,
+            "group": "Morning",
+            "name": "Eye of the Buttholder",
+            "location": "Middle box in the bathroom",
+            "method": "Take the bathroom pass from @npc{Ms. Applegate}. The @npc{hall monitor} must see it. Once inside, inspect each stall, send the @npc{janitor} to scrub the filthy one, and say the other stalls are in use. While he is busy, search the middle box."
+          },
+          {
+            "id": "card-arm",
+            "index": 8,
+            "group": "Morning",
+            "name": "Man-With-Long-Arm",
+            "location": "@npc{Janitor}, in the bathroom",
+            "method": "Buy a @item{yo-yo} from @npc{Monty}. Give it to @npc{Jerome} and accept the distraction. Let the @npc{hall monitor} see your pass, then head to the bathroom, not the closet. Talk to the @npc{janitor} and pick, one after another: @mechanic{What's in those bags?}; then @mechanic{Those bags}; next @mechanic{It's bleeding}; after that @mechanic{How did that judgement get passed down?}; @mechanic{Sounds riveting}; @mechanic{I'm morbidly curious}; @mechanic{But it's okay for me to see a bloody bag in a bin?}; @mechanic{A nickel won't cut it}; @mechanic{Give me more, or I'm telling about the bloody bag}; @mechanic{Applegate is expecting me back}. Show the pass, then choose @mechanic{That's right}; @mechanic{I don't really care. I just wanted the pass}; finally @mechanic{Cool}."
+          },
+          {
+            "id": "card-flimflam",
+            "index": 9,
+            "group": "Morning",
+            "name": "Spiky Flim Flam",
+            "location": "Principal's office",
+            "method": "Get called to the office by pestering @npc{Nugget} about @npc{Billy}. Answer the principal, in turn: @mechanic{Who told you that?}; then @mechanic{I'm not sad about Billy}; next @mechanic{I'm not}; after that @mechanic{Billy and I were friends}; @mechanic{We had a fight}; @mechanic{Monstermon cards}."
+          },
+          {
+            "id": "card-castle",
+            "index": 10,
+            "group": "Morning",
+            "name": "Wall of Castle",
+            "location": "Trash can in the principal's office",
+            "method": "Get called to the office by pestering @npc{Nugget} about @npc{Billy}. Search the bin while you are inside."
+          },
+          {
+            "id": "card-orbman",
+            "index": 11,
+            "group": "Lunch",
+            "name": "Martian Orb Man",
+            "location": "Floor tile in the hallway, in front of @npc{Buggs}",
+            "method": "Start with @item{$10}. In the yard, report @npc{Buggs} for robbing you, win the fight by shouting for help, and say yes to getting more students in trouble. Buy the @item{voice recorder}. Confront @npc{Cindy} and answer: @mechanic{Sure}; next @mechanic{Isn't our love enough?}; then @mechanic{Why?}; after that @mechanic{You don't seem like any of those things}; finally @mechanic{I'd like to see you try}. In the office, play the recording. Ask @npc{Jerome} for a hall pass, complain to the teacher, and take the @item{knife} from the cubbies. Next buy a @item{yo-yo}, trade it to @npc{Jerome}, hand the teacher that pass, and eat a nugget with @npc{Nugget}. At lunch, visit @npc{Nugget}, then stab @npc{Buggs}. Chat with @npc{Monty} and report his spelling complaint to the @npc{janitor}. Trade the dropped glasses to the @npc{lunch lady} and check the tile outside."
+          },
+          {
+            "id": "card-jelly",
+            "index": 12,
+            "group": "Lunch",
+            "name": "Doom Jelly",
+            "location": "@npc{Cindy}, in the lunchroom",
+            "method": "Ignore @npc{Cindy} until lunch, then agree to her gum job. Chat with @npc{Monty} and tell the @npc{janitor} about the spelling complaint. Trade the glasses to the @npc{lunch lady}, gum @npc{Lily} outside, and report to @npc{Cindy}."
+          },
+          {
+            "id": "card-golem",
+            "index": 13,
+            "group": "Lunch",
+            "name": "Oglebop Golem",
+            "location": "Under @npc{Nugget}'s lunch table",
+            "method": "Check under the table."
+          },
+          {
+            "id": "card-thwarter",
+            "index": 14,
+            "group": "Lunch",
+            "name": "Evil Thwarter",
+            "location": "@npc{Janitor}, in the lunchroom",
+            "method": "Date @npc{Cindy} and gum @npc{Lily} as her quest asks. At lunch, get some food and talk to @npc{Cindy} until she wants something vegan. Buy one @item{Biscuit Ball} off the @npc{janitor}, give it to her, then speak with the @npc{janitor} again."
+          },
+          {
+            "id": "card-cake",
+            "index": 15,
+            "group": "Lunch",
+            "name": "Uneaten Cake",
+            "location": "@npc{Lunch lady}",
+            "method": "Get slop and throw it away. Repeat until your third helping."
+          },
+          {
+            "id": "card-falcon",
+            "index": 16,
+            "group": "Lunch",
+            "name": "Faptain Calcon",
+            "location": "Silly Meal with @npc{Ms. Applegate}",
+            "method": "Bring the @item{lunch pass} and use it to eat with the teacher."
+          },
+          {
+            "id": "card-shroom",
+            "index": 17,
+            "group": "Recess",
+            "name": "Shroom Turtle",
+            "location": "@npc{Buggs}, at recess",
+            "method": "Start with @item{$2.50} and do not report @npc{Buggs}, so he is still around at recess. Accept @npc{Cindy}'s gum, stick it on @npc{Lily}, and report back. While playing house, answer @mechanic{Yes dear}; then @mechanic{No honey, I'm just tired}; next @mechanic{Is that a breathalyzer?} to get it. Hand it to @npc{Buggs} at recess."
+          },
+          {
+            "id": "card-grass",
+            "index": 18,
+            "group": "Recess",
+            "name": "Literally Grass",
+            "location": "Behind the playground",
+            "method": "Walk behind the playground and pick it up."
+          },
+          {
+            "id": "card-ofaka",
+            "index": 19,
+            "group": "Recess",
+            "name": "Oh Faka Tornado",
+            "location": "@npc{Cindy}, at recess",
+            "method": "Follow @npc{Cindy}'s quest and keep at least @item{$1}. In the closet, take the @item{note} from the bottom box instead of the bucket. At recess, show @npc{Cindy}, pay @npc{Monty} to read it, then tell @npc{Cindy}."
+          },
+          {
+            "id": "card-star",
+            "index": 20,
+            "group": "Recess",
+            "name": "Really Bright Star",
+            "location": "@npc{Ms. Applegate}, at recess",
+            "method": "Play @npc{Cindy}'s quest up to the climbing bars, then tip the bucket onto @npc{Cindy} herself."
+          },
+          {
+            "id": "card-worm",
+            "index": 21,
+            "group": "Recess",
+            "name": "Wizard Worm",
+            "location": "@loc{Nugget Cave}, next to the skulls",
+            "method": "Befriend @npc{Nugget} and go into the cave with him at recess."
+          },
+          {
+            "id": "card-duck",
+            "index": 22,
+            "group": "Recess",
+            "name": "Cyclops Duckling",
+            "location": "Duck riders in the playground",
+            "method": "Hear @npc{Jerome}'s riddle. Press the ducks: two yellow, two blue, one red, one yellow, one blue."
+          },
+          {
+            "id": "card-knight",
+            "index": 23,
+            "group": "Recess",
+            "name": "Holy Knight",
+            "location": "@npc{Monty}, at recess",
+            "method": "Bring @item{$10} and the @item{lunch pass}. Let @npc{Buggs} take half, trade the pass to @npc{Monty}, and accept @npc{Cindy}'s gum. Pester @npc{Nugget} for news of @npc{Billy} to reach the office, tell the principal you are sad about @npc{Billy} to get the pills, and sell them to @npc{Monty}. Gum @npc{Lily}, then play house. Answer @mechanic{Yes dear}; then @mechanic{No honey, I'm just tired}; next @mechanic{Is that a breathalyzer?}; after that @mechanic{I told you I'm FINE!} to get both the breathalyzer and the flask. Sell both to @npc{Monty} and buy the card for @item{$15}."
+          },
+          {
+            "id": "card-airship",
+            "index": 24,
+            "group": "End of day",
+            "name": "Magical Airship",
+            "location": "Silly Meal, shown at Show and Tell",
+            "method": "@npc{Monty} sells a @item{Silly Meal} at lunch for @item{$2.50}. Keep its card and present it at Show and Tell."
+          },
+          {
+            "id": "card-dragon",
+            "index": 25,
+            "group": "End of day",
+            "name": "Blue Eyes Gold Dragon",
+            "location": "Reward from @npc{Lily}'s quest",
+            "method": "Finish @npc{Lily}'s quest and save @npc{Billy}."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "CindyAchievement",
+    "JeromeAchievement",
+    "TeacherAchievement",
+    "NuggetAchievement",
+    "BuggsAchievement",
+    "MontyAchievement",
+    "LilyAchievement",
+    "WorldEnder"
+  ]
+}

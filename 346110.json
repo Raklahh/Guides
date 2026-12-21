@@ -4,7 +4,7 @@
     "slug": "ark-survival-evolved",
     "title": "ARK: Survival Evolved",
     "version": "1.0",
-    "lastPatchChecked": "2026-07-10",
+    "lastPatchChecked": "2026-12-15",
     "estTotalHours": 529,
     "difficultyRating": 8,
     "minPlaythroughs": 1,
@@ -60,13 +60,12 @@
     {
       "step": 4,
       "title": "Late game",
-      "description": "Reach max survivor level, clear the Center guardians, Gamma and Beta ascensions.",
+      "description": "Reach max survivor level, clear the Center guardians, then the Gamma and Beta ascensions.",
       "achievementRefs": [
         "ACHIEVEMENT_11",
         "ACHIEVEMENT_33",
         "ACHIEVEMENT_19",
-        "ACHIEVEMENT_20",
-        "ACHIEVEMENT_31"
+        "ACHIEVEMENT_20"
       ]
     },
     {
@@ -75,7 +74,8 @@
       "description": "Complete the Alpha Ascension, tame every creature and collect every Explorer Note.",
       "achievementRefs": [
         "ACHIEVEMENT_32",
-        "ACHIEVEMENT_21"
+        "ACHIEVEMENT_21",
+        "ACHIEVEMENT_31"
       ]
     }
   ],
@@ -98,18 +98,834 @@
       "estMinutes": 1500,
       "stage": 3,
       "confidence": "unverified",
-      "summary": "Find all of Helena's Dino Dossiers.",
+      "summary": "Find all of Helena's Dino Dossiers on @loc{The Island}.",
       "guide": {
-        "kind": "standard",
-        "context": "Dossiers are Explorer Notes about single creatures. They appear on The Island and on the Scorched Earth, Aberration and Extinction maps. Some are in caves or behind waterfalls, such as the Archaeopteryx dossier at Winter's Mouth.",
-        "steps": [
+        "kind": "collectible",
+        "context": "Dossiers are Explorer Notes about single creatures. The positions below are map coordinates on @loc{The Island}.",
+        "collectibles": [
           {
-            "id": "s1",
-            "text": "Find each creature dossier on the map by walking or flying into it."
+            "id": "c1",
+            "index": 1,
+            "group": "Central Cave",
+            "name": "Araneo Dossier",
+            "location": "Latitude 39.6, longitude 45.8",
+            "method": "Walk or fly into the note."
           },
           {
-            "id": "s2",
-            "text": "Tame a creature if its dossier unlocks that way, such as the Carcharodontosaurus."
+            "id": "c2",
+            "index": 2,
+            "group": "Central Cave",
+            "name": "Megalodon Dossier",
+            "location": "Latitude 41, longitude 47.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c3",
+            "index": 3,
+            "group": "Cragg's Island",
+            "name": "Leedsichthys Dossier",
+            "location": "Latitude 83.1, longitude 23.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "group": "Cragg's Island",
+            "name": "Quetzal Dossier",
+            "location": "Latitude 87.4, longitude 23.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "group": "Cragg's Island",
+            "name": "Raptor Dossier",
+            "location": "Latitude 86.8, longitude 25",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c6",
+            "index": 6,
+            "group": "Far's Peak",
+            "name": "Baryonyx Dossier",
+            "location": "Latitude 30, longitude 78.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c7",
+            "index": 7,
+            "group": "Far's Peak",
+            "name": "Dimetrodon Dossier",
+            "location": "Latitude 28.5, longitude 74.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c8",
+            "index": 8,
+            "group": "Far's Peak",
+            "name": "Electrophorus Dossier",
+            "location": "Latitude 36.4, longitude 81.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c9",
+            "index": 9,
+            "group": "Lava Cave",
+            "name": "Manta Dossier",
+            "location": "Latitude 68.9, longitude 86.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c10",
+            "index": 10,
+            "group": "Lava Cave",
+            "name": "Megaloceros Dossier",
+            "location": "Latitude 67.5, longitude 85.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c11",
+            "index": 11,
+            "group": "Lower South Cave",
+            "name": "Kaprosuchus Dossier",
+            "location": "Latitude 82.9, longitude 51.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c12",
+            "index": 12,
+            "group": "Lower South Cave",
+            "name": "Leech Dossier",
+            "location": "Latitude 85.3, longitude 53.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c13",
+            "index": 13,
+            "group": "North East Cave",
+            "name": "Megalosaurus Dossier",
+            "location": "Latitude 16.6, longitude 84.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c14",
+            "index": 14,
+            "group": "North East Cave",
+            "name": "Mesopithecus Dossier",
+            "location": "Latitude 16.1, longitude 84.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c15",
+            "index": 15,
+            "group": "North East Cave",
+            "name": "Mosasaurus Dossier",
+            "location": "Latitude 16.4, longitude 84.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c16",
+            "index": 16,
+            "group": "Northern Plains",
+            "name": "Anglerfish Dossier",
+            "location": "Latitude 24.6, longitude 40.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c17",
+            "index": 17,
+            "group": "Northern Shores",
+            "name": "Arthropleura Dossier",
+            "location": "Latitude 14.2, longitude 69.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c18",
+            "index": 18,
+            "group": "Northern Shores",
+            "name": "Diplocaulus Dossier",
+            "location": "Latitude 27.6, longitude 82.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c19",
+            "index": 19,
+            "group": "Smuggler's Pass",
+            "name": "Giganotosaurus Dossier",
+            "location": "Latitude 44, longitude 66.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c20",
+            "index": 20,
+            "group": "South Haven",
+            "name": "Hesperornis Dossier",
+            "location": "Latitude 81.7, longitude 84.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c21",
+            "index": 21,
+            "group": "South Haven",
+            "name": "Megalania Dossier",
+            "location": "Latitude 84.4, longitude 84.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c22",
+            "index": 22,
+            "group": "Southeastern Shores",
+            "name": "Stegosaurus Dossier",
+            "location": "Latitude 78.3, longitude 79.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c23",
+            "index": 23,
+            "group": "Southeastern Shores",
+            "name": "Hyaenodon Dossier",
+            "location": "Latitude 80.9, longitude 81.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c24",
+            "index": 24,
+            "group": "Southeastern Shores",
+            "name": "Ichthyosaurus Dossier",
+            "location": "Latitude 52.9, longitude 79.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c25",
+            "index": 25,
+            "group": "Southern Islets",
+            "name": "Achatina Dossier",
+            "location": "Latitude 75.8, longitude 78.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c26",
+            "index": 26,
+            "group": "Southern Islets",
+            "name": "Ammonite Dossier",
+            "location": "Latitude 87.5, longitude 51.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c27",
+            "index": 27,
+            "group": "Southern Islets",
+            "name": "Daeodon Dossier",
+            "location": "Latitude 88.1, longitude 53",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c28",
+            "index": 28,
+            "group": "Southern Islets",
+            "name": "Ichthyornis Dossier",
+            "location": "Latitude 72.8, longitude 64.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c29",
+            "index": 29,
+            "group": "Southern Islets",
+            "name": "Ovis Dossier",
+            "location": "Latitude 73.3, longitude 74.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c30",
+            "index": 30,
+            "group": "Southern Islets",
+            "name": "Pegomastax Dossier",
+            "location": "Latitude 82.2, longitude 62.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c31",
+            "index": 31,
+            "group": "Southern Islets",
+            "name": "Pelagornis Dossier",
+            "location": "Latitude 71.3, longitude 47.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c32",
+            "index": 32,
+            "group": "Southern Islets",
+            "name": "Piranha Dossier",
+            "location": "Latitude 68.1, longitude 67.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c33",
+            "index": 33,
+            "group": "Southern Islets",
+            "name": "Procoptodon Dossier",
+            "location": "Latitude 72.3, longitude 78.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c34",
+            "index": 34,
+            "group": "Southern Islets",
+            "name": "Pteranodon Dossier",
+            "location": "Latitude 66.9, longitude 76.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c35",
+            "index": 35,
+            "group": "Southern Islets",
+            "name": "Pulmonoscorpius Dossier",
+            "location": "Latitude 80.6, longitude 61.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c36",
+            "index": 36,
+            "group": "Southern Islets",
+            "name": "Sabertooth Salmon Dossier",
+            "location": "Latitude 87.5, longitude 52.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c37",
+            "index": 37,
+            "group": "Southern Islets",
+            "name": "Sarco Dossier",
+            "location": "Latitude 77.9, longitude 42.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c38",
+            "index": 38,
+            "group": "Southern Islets",
+            "name": "Spino Dossier",
+            "location": "Latitude 75.7, longitude 79.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c39",
+            "index": 39,
+            "group": "Southern Islets",
+            "name": "Troodon Dossier",
+            "location": "Latitude 75, longitude 78.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c40",
+            "index": 40,
+            "group": "Southern Jungle",
+            "name": "Kentrosaurus Dossier",
+            "location": "Latitude 78.3, longitude 23.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c41",
+            "index": 41,
+            "group": "Southern Jungle",
+            "name": "Liopleurodon Dossier",
+            "location": "Latitude 78.2, longitude 24.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c42",
+            "index": 42,
+            "group": "Southern Jungle",
+            "name": "Megatherium Dossier",
+            "location": "Latitude 75, longitude 21.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c43",
+            "index": 43,
+            "group": "Southern Jungle",
+            "name": "Moschops Dossier",
+            "location": "Latitude 64.3, longitude 17.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c44",
+            "index": 44,
+            "group": "Southern Jungle",
+            "name": "Onyc Dossier",
+            "location": "Latitude 66.4, longitude 19.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c45",
+            "index": 45,
+            "group": "Southern Jungle",
+            "name": "Pachyrhinosaurus Dossier",
+            "location": "Latitude 77.6, longitude 20.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c46",
+            "index": 46,
+            "group": "Southern Jungle",
+            "name": "Sabertooth Dossier",
+            "location": "Latitude 77.1, longitude 26.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c47",
+            "index": 47,
+            "group": "Southern Jungle",
+            "name": "Yutyrannus Dossier",
+            "location": "Latitude 73.9, longitude 23.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c48",
+            "index": 48,
+            "group": "Swamp Cave",
+            "name": "Tapejara Dossier",
+            "location": "Latitude 62.3, longitude 40.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c49",
+            "index": 49,
+            "group": "Swamp Cave",
+            "name": "Terror Bird Dossier",
+            "location": "Latitude 62.2, longitude 40.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c50",
+            "index": 50,
+            "group": "Swamp Cave",
+            "name": "Titanosaur Dossier",
+            "location": "Latitude 61.8, longitude 40.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c51",
+            "index": 51,
+            "group": "The Caverns of Lost Faith",
+            "name": "Tusoteuthis Dossier",
+            "location": "Latitude 59.9, longitude 21.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c52",
+            "index": 52,
+            "group": "The Caverns of Lost Hope",
+            "name": "Cnidaria Dossier",
+            "location": "Latitude 49.8, longitude 81.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c53",
+            "index": 53,
+            "group": "The Dead Island",
+            "name": "Beelzebufo Dossier",
+            "location": "Latitude 14.8, longitude 81.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c54",
+            "index": 54,
+            "group": "The Dead Island",
+            "name": "Dung Beetle Dossier",
+            "location": "Latitude 16.5, longitude 85",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c55",
+            "index": 55,
+            "group": "The Eastern Forest",
+            "name": "Dire Bear Dossier",
+            "location": "Latitude 40.4, longitude 83.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c56",
+            "index": 56,
+            "group": "The Eastern Forest",
+            "name": "Kairuku Dossier",
+            "location": "Latitude 42.5, longitude 79.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c57",
+            "index": 57,
+            "group": "The Footpaw",
+            "name": "Woolly Rhino Dossier",
+            "location": "Latitude 79.2, longitude 32.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c58",
+            "index": 58,
+            "group": "The Frozen Tooth",
+            "name": "Otter Dossier",
+            "location": "Latitude 35.7, longitude 59.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c59",
+            "index": 59,
+            "group": "The Frozen Tooth",
+            "name": "Thylacoleo Dossier",
+            "location": "Latitude 32.4, longitude 66.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c60",
+            "index": 60,
+            "group": "The Grand Hills",
+            "name": "Carnotaurus Dossier",
+            "location": "Latitude 33.3, longitude 41",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c61",
+            "index": 61,
+            "group": "The Grand Hills",
+            "name": "Compy Dossier",
+            "location": "Latitude 41.2, longitude 49.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c62",
+            "index": 62,
+            "group": "The Grand Hills",
+            "name": "Purlovia Dossier",
+            "location": "Latitude 36.6, longitude 34.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c63",
+            "index": 63,
+            "group": "The Hidden Lake",
+            "name": "Castoroides Dossier",
+            "location": "Latitude 25.1, longitude 71.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c64",
+            "index": 64,
+            "group": "The Hidden Lake",
+            "name": "Dimorphodon Dossier",
+            "location": "Latitude 26.6, longitude 70.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c65",
+            "index": 65,
+            "group": "The Maw",
+            "name": "Coelacanth Dossier",
+            "location": "Latitude 37, longitude 49.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c66",
+            "index": 66,
+            "group": "The Maw",
+            "name": "Dunkleosteus Dossier",
+            "location": "Latitude 44, longitude 55.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c67",
+            "index": 67,
+            "group": "The Maw",
+            "name": "Eurypterid Dossier",
+            "location": "Latitude 44.1, longitude 49",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c68",
+            "index": 68,
+            "group": "The Maw",
+            "name": "Gallimimus Dossier",
+            "location": "Latitude 45.6, longitude 62.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c69",
+            "index": 69,
+            "group": "The Redwood Forests",
+            "name": "Equus Dossier",
+            "location": "Latitude 63.6, longitude 33.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c70",
+            "index": 70,
+            "group": "The Redwood Forests",
+            "name": "Meganeura Dossier",
+            "location": "Latitude 54.3, longitude 41.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c71",
+            "index": 71,
+            "group": "The Redwood Forests",
+            "name": "Pachy Dossier",
+            "location": "Latitude 65.5, longitude 40.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c72",
+            "index": 72,
+            "group": "The Redwood Forests",
+            "name": "Paraceratherium Dossier",
+            "location": "Latitude 65.1, longitude 31.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c73",
+            "index": 73,
+            "group": "The Western Approach",
+            "name": "Basilosaurus Dossier",
+            "location": "Latitude 52.4, longitude 17.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c74",
+            "index": 74,
+            "group": "The Western Approach",
+            "name": "Dodo Dossier",
+            "location": "Latitude 56.7, longitude 21.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c75",
+            "index": 75,
+            "group": "The Western Approach",
+            "name": "Microraptor Dossier",
+            "location": "Latitude 48.5, longitude 21.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c76",
+            "index": 76,
+            "group": "The Western Approach",
+            "name": "Oviraptor Dossier",
+            "location": "Latitude 58.9, longitude 23.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c77",
+            "index": 77,
+            "group": "The Western Plains",
+            "name": "Direwolf Dossier",
+            "location": "Latitude 42.5, longitude 20.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c78",
+            "index": 78,
+            "group": "The Western Plains",
+            "name": "Doedicurus Dossier",
+            "location": "Latitude 47, longitude 27.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c79",
+            "index": 79,
+            "group": "The Writhing Swamps",
+            "name": "Bee Dossier",
+            "location": "Latitude 70.7, longitude 61.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c80",
+            "index": 80,
+            "group": "The Writhing Swamps",
+            "name": "Iguanodon Dossier",
+            "location": "Latitude 62.4, longitude 24.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c81",
+            "index": 81,
+            "group": "The Writhing Swamps",
+            "name": "Parasaur Dossier",
+            "location": "Latitude 71.5, longitude 32.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c82",
+            "index": 82,
+            "group": "The Writhing Swamps",
+            "name": "Phiomia Dossier",
+            "location": "Latitude 72.5, longitude 53.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c83",
+            "index": 83,
+            "group": "The Writhing Swamps",
+            "name": "Plesiosaur Dossier",
+            "location": "Latitude 68.4, longitude 59.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c84",
+            "index": 84,
+            "group": "The Writhing Swamps",
+            "name": "Therizinosaur Dossier",
+            "location": "Latitude 67.6, longitude 48.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c85",
+            "index": 85,
+            "group": "Underwater Cave",
+            "name": "Allosaurus Dossier",
+            "location": "Latitude 16.4, longitude 10.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c86",
+            "index": 86,
+            "group": "Underwater Cave",
+            "name": "Carbonemys Dossier",
+            "location": "Latitude 10.9, longitude 40.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c87",
+            "index": 87,
+            "group": "Underwater Cave",
+            "name": "Dilophosaur Dossier",
+            "location": "Latitude 84.3, longitude 10.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c88",
+            "index": 88,
+            "group": "Underwater Cave",
+            "name": "Rex Dossier",
+            "location": "Latitude 53.1, longitude 92.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c89",
+            "index": 89,
+            "group": "Underwater Cave",
+            "name": "Titanoboa Dossier",
+            "location": "Latitude 36.1, longitude 92",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c90",
+            "index": 90,
+            "group": "Underwater Cave",
+            "name": "Titanomyrma Dossier",
+            "location": "Latitude 49.3, longitude 11.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c91",
+            "index": 91,
+            "group": "Underwater Cave",
+            "name": "Triceratops Dossier",
+            "location": "Latitude 87.4, longitude 91",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c92",
+            "index": 92,
+            "group": "Underwater Cave",
+            "name": "Trilobite Dossier",
+            "location": "Latitude 11, longitude 22.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c93",
+            "index": 93,
+            "group": "Upper South Cave",
+            "name": "Lystrosaurus Dossier",
+            "location": "Latitude 68.6, longitude 59.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c94",
+            "index": 94,
+            "group": "Upper South Cave",
+            "name": "Mammoth Dossier",
+            "location": "Latitude 71.3, longitude 59.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c95",
+            "index": 95,
+            "group": "Whitesky Peak",
+            "name": "Ankylosaurus Dossier",
+            "location": "Latitude 15.8, longitude 26.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c96",
+            "index": 96,
+            "group": "Whitesky Peak",
+            "name": "Brontosaurus Dossier",
+            "location": "Latitude 31.6, longitude 17.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c97",
+            "index": 97,
+            "group": "Whitesky Peak",
+            "name": "Chalicotherium Dossier",
+            "location": "Latitude 31.3, longitude 28.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c98",
+            "index": 98,
+            "group": "Whitesky Peak",
+            "name": "Diplodocus Dossier",
+            "location": "Latitude 25.1, longitude 13.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c99",
+            "index": 99,
+            "group": "Whitesky Peak",
+            "name": "Gigantopithecus Dossier",
+            "location": "Latitude 26.6, longitude 23.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c100",
+            "index": 100,
+            "group": "Winter's Mouth",
+            "name": "Archaeopteryx Dossier",
+            "location": "Latitude 18.7, longitude 42.8, hidden behind a waterfall",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c101",
+            "index": 101,
+            "group": "Winter's Mouth",
+            "name": "Argentavis Dossier",
+            "location": "Latitude 21.6, longitude 53.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c102",
+            "index": 102,
+            "group": "No fixed spot",
+            "name": "Carcharodontosaurus Dossier",
+            "location": "No note to walk into",
+            "method": "Claim or tame a Carcharodontosaurus to unlock the dossier."
+          },
+          {
+            "id": "c103",
+            "index": 103,
+            "group": "No fixed spot",
+            "name": "Rhyniognatha Dossier",
+            "location": "No note to walk into",
+            "method": "Claim or tame a Rhyniognatha to unlock the dossier."
           }
         ]
       }
@@ -139,11 +955,13 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Collect the @item{Artifact of the Clever}, @item{Artifact of the Hunter} and @item{Artifact of the Massive}."
+            "text": "Collect three Artifacts: @item{Clever}, @item{Hunter} and @item{Massive}.",
+            "note": "Artifact Archaeologist lists the cave for each one."
           },
           {
             "id": "s2",
-            "text": "At player level 30 or higher, put them in an @mechanic{Obelisk} or @mechanic{Supply Crate} and press Generate Portal."
+            "text": "At player level 30 or higher, put them in the @mechanic{Green Obelisk} and press Generate Portal.",
+            "note": "In single player on The Island only the Green Obelisk opens this portal."
           },
           {
             "id": "s3",
@@ -170,23 +988,90 @@
       "estMinutes": 1500,
       "stage": 3,
       "confidence": "verified",
-      "summary": "Personally retrieve all the Artifacts.",
+      "summary": "Personally retrieve all 10 Artifacts of @loc{The Island}.",
       "guide": {
-        "kind": "standard",
-        "context": "The Island has 10 Artifacts. Clever, Hunter and Massive are for Broodmother Lysrix; Brute, Devourer and Pack are for Megapithecus; Cunning, Immune, Skylord and Strong are for the Dragon. A looted Artifact must go into your own inventory.",
-        "steps": [
+        "kind": "collectible",
+        "context": "A pulsing distortion on cave walls shows that an Artifact is nearby. If a looted crate stays and blocks a respawn, restart the server.",
+        "collectibles": [
           {
-            "id": "s1",
-            "text": "Clear each cave and the other remote spots that hold an Artifact crate."
+            "id": "c1",
+            "index": 1,
+            "group": "For Broodmother Lysrix",
+            "name": "Artifact of the Clever",
+            "location": "Central Cave, latitude 41.5, longitude 46.9",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
           },
           {
-            "id": "s2",
-            "text": "Take every Artifact from its crate yourself."
+            "id": "c2",
+            "index": 2,
+            "group": "For Broodmother Lysrix",
+            "name": "Artifact of the Hunter",
+            "location": "Lower South Cave, latitude 80.2, longitude 53.5",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
           },
           {
-            "id": "s3",
-            "text": "Use the pulsing distortion on cave walls to tell when an Artifact is nearby.",
-            "note": "If a looted crate stays and blocks a respawn, restart the server."
+            "id": "c3",
+            "index": 3,
+            "group": "For Broodmother Lysrix",
+            "name": "Artifact of the Massive",
+            "location": "Lava Cave, latitude 70.6, longitude 86.1",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "group": "For Megapithecus",
+            "name": "Artifact of the Devourer",
+            "location": "North East Cave, latitude 14.7, longitude 85.4",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "group": "For Megapithecus",
+            "name": "Artifact of the Pack",
+            "location": "Upper South Cave, latitude 68.3, longitude 56.1",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c6",
+            "index": 6,
+            "group": "For Megapithecus",
+            "name": "Artifact of the Brute",
+            "location": "The Caverns of Lost Faith (underwater), latitude 53.7, longitude 10.4",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c7",
+            "index": 7,
+            "group": "For Dragon",
+            "name": "Artifact of the Skylord",
+            "location": "North West Cave, latitude 19.2, longitude 19.0",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c8",
+            "index": 8,
+            "group": "For Dragon",
+            "name": "Artifact of the Immune",
+            "location": "Swamp Cave, latitude 62.6, longitude 37.2",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c9",
+            "index": 9,
+            "group": "For Dragon",
+            "name": "Artifact of the Strong",
+            "location": "Snow Cave, latitude 29.4, longitude 32.0",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
+          },
+          {
+            "id": "c10",
+            "index": 10,
+            "group": "For Dragon",
+            "name": "Artifact of the Cunning",
+            "location": "The Caverns of Lost Hope (underwater), latitude 45.8, longitude 89.3",
+            "method": "Loot the crate yourself and keep the artifact in your own inventory."
           }
         ]
       }
@@ -216,11 +1101,13 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Collect the @item{Artifact of the Brute}, @item{Artifact of the Devourer} and @item{Artifact of the Pack}."
+            "text": "Collect three Artifacts: @item{Brute}, @item{Devourer} and @item{Pack}.",
+            "note": "Artifact Archaeologist lists the cave for each one."
           },
           {
             "id": "s2",
-            "text": "At player level 45 or higher, put them in an @mechanic{Obelisk} or @mechanic{Supply Crate} and press Generate Portal."
+            "text": "At player level 45 or higher, put them in the @mechanic{Blue Obelisk} and press Generate Portal.",
+            "note": "In single player on The Island only the Blue Obelisk opens this portal."
           },
           {
             "id": "s3",
@@ -254,11 +1141,13 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Collect the @item{Artifact of the Cunning}, @item{Artifact of the Immune}, @item{Artifact of the Skylord} and @item{Artifact of the Strong}."
+            "text": "Collect four Artifacts: @item{Cunning}, @item{Immune}, @item{Skylord} and @item{Strong}.",
+            "note": "Artifact Archaeologist lists the cave for each one."
           },
           {
             "id": "s2",
-            "text": "At player level 55 or higher, put them in an @mechanic{Obelisk} or @mechanic{Supply Crate} and press Generate Portal."
+            "text": "At player level 55 or higher, put them in the @mechanic{Red Obelisk} and press Generate Portal.",
+            "note": "In single player on The Island only the Red Obelisk opens this portal."
           },
           {
             "id": "s3",
@@ -288,19 +1177,19 @@
       "summary": "Defeat @enemy{Broodmother Lysrix}, @enemy{Megapithecus} and the @enemy{Dragon} in their boss arenas.",
       "guide": {
         "kind": "standard",
-        "context": "The achievement unlocks once all three have died with you near them in their own arenas.",
+        "context": "",
         "steps": [
           {
             "id": "s1",
-            "text": "Defeat @enemy{Broodmother Lysrix} in her arena."
+            "text": "Unlock Veteran Survivor to defeat @enemy{Broodmother Lysrix}."
           },
           {
             "id": "s2",
-            "text": "Defeat @enemy{Megapithecus} in his arena."
+            "text": "Unlock Expert Survivor to defeat @enemy{Megapithecus}."
           },
           {
             "id": "s3",
-            "text": "Defeat the @enemy{Dragon} in its arena."
+            "text": "Unlock Master Survivor to defeat the @enemy{Dragon}."
           }
         ]
       }
@@ -310,7 +1199,7 @@
       "displayName": "Your first day...",
       "description": "You Survived a full day and night on the ARK!",
       "hidden": false,
-      "globalPercent": 57.2,
+      "globalPercent": 57.3,
       "flags": {
         "missable": false,
         "online": false,
@@ -340,7 +1229,7 @@
       "displayName": "Your first Dino...",
       "description": "You Tamed a Dinosaur!",
       "hidden": false,
-      "globalPercent": 56.1,
+      "globalPercent": 56.2,
       "flags": {
         "missable": false,
         "online": false,
@@ -395,7 +1284,15 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Tame a dinosaur that can be ridden and mount it."
+            "text": "Knock out a @enemy{Parasaur} and feed it crops until it is tamed."
+          },
+          {
+            "id": "s2",
+            "text": "At level 9, learn the @item{Parasaur Saddle} and craft it from 80 Hide, 50 Fiber and 15 Wood."
+          },
+          {
+            "id": "s3",
+            "text": "Put the saddle on the @enemy{Parasaur} and mount it."
           }
         ]
       }
@@ -405,7 +1302,7 @@
       "displayName": "Maximum Survivor",
       "description": "You reached the Maximum Survivor Level!",
       "hidden": false,
-      "globalPercent": 16.3,
+      "globalPercent": 16.2,
       "flags": {
         "missable": false,
         "online": false,
@@ -421,7 +1318,7 @@
       "summary": "Reach your survivor's maximum level.",
       "guide": {
         "kind": "standard",
-        "context": "The maximum is 105 with no bonuses. Alpha ascensions add 15 levels each, all Explorer Notes add 10, Fjordur runes add 10 and a level-6 Chibi-Pet adds 5, so the cap is higher once you have earned them.",
+        "context": "The cap is 105 with no bonuses. Each @loc{Tek Cave} tier you clear adds 5 levels, all Explorer Notes add 10, Fjordur runes add 10 and a level-6 Chibi-Pet adds 5. Reaching 105 before you earn any of these is the shortest way. If a rare bug stops the unlock, start a new survivor.",
         "steps": [
           {
             "id": "s1",
@@ -469,7 +1366,7 @@
       "displayName": "Rex Rider",
       "description": "You rode on the back of a T-Rex!",
       "hidden": false,
-      "globalPercent": 30.1,
+      "globalPercent": 30.2,
       "flags": {
         "missable": false,
         "online": false,
@@ -489,11 +1386,16 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Tame a @enemy{Rex}."
+            "text": "Find a @enemy{Rex} around the @loc{Volcanic Maw} or the @loc{Grand Hills}, knock it out and feed it until it is tamed.",
+            "note": "Raw Mutton and Raw Prime Meat are preferred foods."
           },
           {
             "id": "s2",
-            "text": "Mount it."
+            "text": "At level 74, learn the @item{Rex Saddle} and craft it at a Smithy from 380 Hide, 200 Fiber and 50 Metal Ingots."
+          },
+          {
+            "id": "s3",
+            "text": "Put the saddle on the @enemy{Rex} and mount it."
           }
         ]
       }
@@ -503,7 +1405,7 @@
       "displayName": "Giga Rider",
       "description": "You rode on the back of a Giganotosaurus!",
       "hidden": false,
-      "globalPercent": 16.8,
+      "globalPercent": 16.9,
       "flags": {
         "missable": false,
         "online": false,
@@ -523,11 +1425,16 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Find and tame a @enemy{Giganotosaurus}."
+            "text": "Find a @enemy{Giganotosaurus} around the @loc{Grand Hills} or the @loc{Volcanic Maw}, knock it out and feed it until it is tamed.",
+            "note": "Raw Mutton and Raw Prime Meat are preferred foods."
           },
           {
             "id": "s2",
-            "text": "Mount it."
+            "text": "At level 96, learn the @item{Giganotosaurus Saddle} and craft it at a Smithy from 680 Hide, 350 Fiber and 120 Metal Ingots."
+          },
+          {
+            "id": "s3",
+            "text": "Put the saddle on it and mount it."
           }
         ]
       }
@@ -587,7 +1494,12 @@
         "steps": [
           {
             "id": "s1",
-            "text": "Climb or fly to the top of the highest mountain peaks on the map, one after another, until the achievement unlocks."
+            "text": "Go to the @loc{Volcano} on @loc{The Island} and reach the flat part of its rim at latitude 42.6, longitude 39.0."
+          },
+          {
+            "id": "s2",
+            "text": "Walk around on the rim until the achievement unlocks.",
+            "note": "You can stay on your mount."
           }
         ]
       }
@@ -613,11 +1525,15 @@
       "summary": "Get to the ocean floor at the deepest point of the ARK.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Bring a water mount or plenty of oxygen, because the dive is long.",
         "steps": [
           {
             "id": "s1",
-            "text": "Dive down to the lowest point of the sea bed."
+            "text": "Swim to the edge of @loc{The Island} map, for example the middle of the south edge."
+          },
+          {
+            "id": "s2",
+            "text": "Dive straight down along the edge until you touch the sea floor."
           }
         ]
       }
@@ -643,11 +1559,12 @@
       "summary": "Cure yourself of @mechanic{Swamp Fever} using a @item{Lesser Antidote}.",
       "guide": {
         "kind": "standard",
-        "context": "Wearing a Gas Mask blocks airborne Swamp Fever, and leveling up clears diseases, so drink the antidote before you gain a level.",
+        "context": "The Prevent Disease setting makes you immune, so turn it off. Curing the fever another way, such as with a Tek Sleeping Pod or Nameless Venom, does not count.",
         "steps": [
           {
             "id": "s1",
-            "text": "Catch @mechanic{Swamp Fever} by touching a @enemy{Diseased Leech} or from an infected human or tamed @enemy{Dodo} nearby."
+            "text": "Catch @mechanic{Swamp Fever} by touching a @enemy{Diseased Leech} in a swamp.",
+            "note": "Do not wear a Gas Mask. Infected tribemates can also pass it on."
           },
           {
             "id": "s2",
@@ -656,7 +1573,7 @@
           {
             "id": "s3",
             "text": "At a Mortar and Pestle, craft the antidote from 3 Leech Blood or Horns, 5 Narcoberry, 1 Narcotic, 10 Rare Flower, 10 Rare Mushroom, 1 Raw Meat and 1 Spoiled Meat.",
-            "note": "It spoils in 3 days, so craft it close to when you need it."
+            "note": "It spoils in 3 days."
           },
           {
             "id": "s4",
@@ -686,11 +1603,12 @@
       "summary": "Ascend off the ARK at Gamma difficulty.",
       "guide": {
         "kind": "standard",
-        "context": "Tributes are not consumed. The Tek Cave door stays open for 5 minutes, then you have 60 minutes to clear the cave and start the @enemy{Overseer} fight. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
+        "context": "The @loc{Tek Cave} does not use up your trophies or other entry items. On servers, the @loc{Tek Cave} door stays open for 5 minutes and you then have 60 minutes to start the @enemy{Overseer} fight. Single player has no cave timer. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
         "steps": [
           {
             "id": "s1",
-            "text": "Defeat Gamma @enemy{Broodmother Lysrix}, @enemy{Megapithecus} and the @enemy{Dragon} to earn their trophies."
+            "text": "Defeat Gamma @enemy{Broodmother Lysrix}, @enemy{Megapithecus} and the @enemy{Dragon} to earn their trophies.",
+            "note": "Veteran Survivor, Expert Survivor and Master Survivor show how to open each arena."
           },
           {
             "id": "s2",
@@ -724,11 +1642,25 @@
       "summary": "Ascend off the ARK at Beta difficulty.",
       "guide": {
         "kind": "standard",
-        "context": "Ascend Gamma before Beta. Tributes are not consumed. The Tek Cave door stays open for 5 minutes, then you have 60 minutes to clear the cave and start the @enemy{Overseer} fight. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
+        "context": "The @loc{Tek Cave} does not use up your trophies or other entry items. On servers, the @loc{Tek Cave} door stays open for 5 minutes and you then have 60 minutes to start the @enemy{Overseer} fight. Single player has no cave timer. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
         "steps": [
           {
             "id": "s1",
-            "text": "Defeat Beta @enemy{Broodmother Lysrix}, @enemy{Megapithecus} and the @enemy{Dragon} to earn their trophies."
+            "text": "Gather 5 of each @item{Argentavis Talon}, @item{Sarcosuchus Skin}, @item{Sauropod Vertebra} and @item{Titanoboa Venom} for Broodmother.",
+            "note": "Harvest these from the bodies of the matching creatures. The Sauropod Vertebra is in the inventory of a dead @enemy{Brontosaurus}."
+          },
+          {
+            "id": "t2",
+            "text": "Gather 5 of each @item{Megalania Toxin}, @item{Megalodon Tooth}, @item{Spinosaurus Sail}, @item{Therizino Claws} and @item{Thylacoleo Hook-Claw} for Megapithecus."
+          },
+          {
+            "id": "t3",
+            "text": "Gather 5 of each @item{Allosaurus Brain}, @item{Basilosaurus Blubber}, @item{Tusoteuthis Tentacle}, @item{Tyrannosaurus Arm} and @item{Yutyrannus Lungs}, plus 1 @item{Giganotosaurus Heart}, for the Dragon."
+          },
+          {
+            "id": "t4",
+            "text": "With fresh artifacts for each fight, defeat Beta @enemy{Broodmother Lysrix} (player level 50), @enemy{Megapithecus} (player level 65) and the @enemy{Dragon} (player level 75) to earn their trophies.",
+            "note": "Open each arena on Beta: Broodmother at the Green @mechanic{Obelisk}, Megapithecus at the Blue and the Dragon at the Red. Veteran Survivor, Expert Survivor and Master Survivor cover each fight; Artifact Archaeologist lists the caves."
           },
           {
             "id": "s2",
@@ -766,11 +1698,25 @@
       "summary": "Ascend off the ARK at Alpha difficulty.",
       "guide": {
         "kind": "standard",
-        "context": "Ascend Gamma, then Beta, then Alpha; ascending at a lower difficulty after Alpha breaks the character profile. Tributes are not consumed. The Tek Cave door stays open for 5 minutes, then you have 60 minutes to clear the cave and start the @enemy{Overseer} fight. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
+        "context": "Do not ascend at a lower difficulty after Alpha, because it breaks the character profile. The @loc{Tek Cave} does not use up your trophies or other entry items. On servers, the @loc{Tek Cave} door stays open for 5 minutes and you then have 60 minutes to start the @enemy{Overseer} fight. Single player has no cave timer. Put Element and other items that cannot be uploaded into a tamed creature's inventory before the final countdown ends.",
         "steps": [
           {
             "id": "s1",
-            "text": "Defeat Alpha @enemy{Broodmother Lysrix}, @enemy{Megapithecus} and the @enemy{Dragon} to earn their trophies."
+            "text": "Gather 10 of each @item{Argentavis Talon}, @item{Sarcosuchus Skin}, @item{Sauropod Vertebra} and @item{Titanoboa Venom} for Broodmother.",
+            "note": "Harvest these from the bodies of the matching creatures. The Sauropod Vertebra is in the inventory of a dead @enemy{Brontosaurus}."
+          },
+          {
+            "id": "t2",
+            "text": "Gather 10 of each @item{Megalania Toxin}, @item{Megalodon Tooth}, @item{Spinosaurus Sail}, @item{Therizino Claws} and @item{Thylacoleo Hook-Claw} for Megapithecus."
+          },
+          {
+            "id": "t3",
+            "text": "Gather 10 of each @item{Allosaurus Brain}, @item{Basilosaurus Blubber}, @item{Tusoteuthis Tentacle} and @item{Yutyrannus Lungs}, plus 15 @item{Tyrannosaurus Arm} and 2 @item{Giganotosaurus Heart}, for the Dragon."
+          },
+          {
+            "id": "t4",
+            "text": "With fresh artifacts for each fight, defeat Alpha @enemy{Broodmother Lysrix} (player level 70), @enemy{Megapithecus} (player level 85) and the @enemy{Dragon} (player level 100) to earn their trophies.",
+            "note": "Open each arena on Alpha: Broodmother at the Green @mechanic{Obelisk}, Megapithecus at the Blue and the Dragon at the Red. Veteran Survivor, Expert Survivor and Master Survivor cover each fight; Artifact Archaeologist lists the caves."
           },
           {
             "id": "s2",
@@ -808,7 +1754,7 @@
       "summary": "Discover 10% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "Count every note on The Island. Also count the Genesis and Genesis 2 Chronicle notes if HLN-A is available to you. Beating the @enemy{Overseer} unlocks the Bosses and Epilogue entries. Extinction Chronicles do not count.",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}. Collecting a note also gives bonus experience.",
         "steps": [
           {
             "id": "s1",
@@ -838,7 +1784,7 @@
       "summary": "Discover 20% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -868,7 +1814,7 @@
       "summary": "Discover 30% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -898,7 +1844,7 @@
       "summary": "Discover 40% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -928,7 +1874,7 @@
       "summary": "Discover 50% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -958,7 +1904,7 @@
       "summary": "Discover 60% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -988,7 +1934,7 @@
       "summary": "Discover 70% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -1018,7 +1964,7 @@
       "summary": "Discover 80% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -1048,7 +1994,7 @@
       "summary": "Discover 90% of the Explorer Notes.",
       "guide": {
         "kind": "standard",
-        "context": "",
+        "context": "Explorer Notes are collected by walking or flying into them. Perfect Explorer lists the note positions on @loc{The Island}.",
         "steps": [
           {
             "id": "s1",
@@ -1073,20 +2019,1079 @@
       "difficulty": 6,
       "estTime": "~40 h",
       "estMinutes": 2400,
-      "stage": 4,
+      "stage": 5,
       "confidence": "verified",
+      "prerequisites": [
+        "ACHIEVEMENT_19"
+      ],
       "summary": "Discover 100% of the Explorer Notes.",
       "guide": {
-        "kind": "standard",
-        "context": "Count every note on The Island. Also count the Genesis and Genesis 2 Chronicle notes if HLN-A is available to you. Beating the @enemy{Overseer} unlocks the Bosses and Epilogue entries. Extinction Chronicles do not count.",
-        "steps": [
+        "kind": "collectible",
+        "context": "This list covers @loc{The Island}. The HLN-A group counts only if you have access to HLN-A. Extinction Chronicles notes are not needed. Notes in the @loc{Tek Cave} ascension area can only be reached by clearing that cave.",
+        "collectibles": [
           {
-            "id": "s1",
-            "text": "Walk or fly into Explorer Notes until you have found 100% of them."
+            "id": "c1",
+            "index": 1,
+            "group": "Central Cave",
+            "name": "Rockwell Record #17",
+            "location": "Latitude 40.8, longitude 47.7",
+            "method": "Walk or fly into the note."
           },
           {
-            "id": "s2",
-            "text": "Beat the @enemy{Overseer} so the Bosses and Epilogue notes unlock, then collect them."
+            "id": "c2",
+            "index": 2,
+            "group": "Cragg's Island",
+            "name": "Rockwell Record #2",
+            "location": "Latitude 83.2, longitude 24.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c3",
+            "index": 3,
+            "group": "Cragg's Island",
+            "name": "Rockwell Record #19",
+            "location": "Latitude 83.8, longitude 27.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c4",
+            "index": 4,
+            "group": "Cragg's Island",
+            "name": "Rockwell Record #20",
+            "location": "Latitude 86.4, longitude 26.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c5",
+            "index": 5,
+            "group": "Cragg's Island",
+            "name": "Nerva Note #11",
+            "location": "Latitude 82.7, longitude 27.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c6",
+            "index": 6,
+            "group": "Far's Peak",
+            "name": "Mei Yin Note #21",
+            "location": "Latitude 32.4, longitude 73.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c7",
+            "index": 7,
+            "group": "Far's Peak",
+            "name": "Mei Yin Note #22",
+            "location": "Latitude 30.1, longitude 82.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c8",
+            "index": 8,
+            "group": "Far's Peak",
+            "name": "Nerva Note #2",
+            "location": "Latitude 35.7, longitude 78.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c9",
+            "index": 9,
+            "group": "Lava Cave",
+            "name": "Rockwell Record #18",
+            "location": "Latitude 68.7, longitude 86.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c10",
+            "index": 10,
+            "group": "Lower South Cave",
+            "name": "Helena Note #12",
+            "location": "Latitude 84.1, longitude 52.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c11",
+            "index": 11,
+            "group": "Northern Plains",
+            "name": "Mei Yin Note #11",
+            "location": "Latitude 20.5, longitude 40.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c12",
+            "index": 12,
+            "group": "Northern Plains",
+            "name": "Mei Yin Note #13",
+            "location": "Latitude 21.3, longitude 40.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c13",
+            "index": 13,
+            "group": "Northern Plains",
+            "name": "Mei Yin Note #15",
+            "location": "Latitude 26.8, longitude 39.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c14",
+            "index": 14,
+            "group": "Northern Shores",
+            "name": "Mei Yin Note #20",
+            "location": "Latitude 39.1, longitude 71.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c15",
+            "index": 15,
+            "group": "Smuggler's Pass",
+            "name": "Helena Note #23",
+            "location": "Latitude 23.9, longitude 65.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c16",
+            "index": 16,
+            "group": "Southern Islets",
+            "name": "Helena Note #5",
+            "location": "Latitude 81.5, longitude 44.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c17",
+            "index": 17,
+            "group": "Southern Islets",
+            "name": "Helena Note #6",
+            "location": "Latitude 77.2, longitude 76.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c18",
+            "index": 18,
+            "group": "Southern Islets",
+            "name": "Helena Note #8",
+            "location": "Latitude 61.2, longitude 81.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c19",
+            "index": 19,
+            "group": "Southern Islets",
+            "name": "Helena Note #17",
+            "location": "Latitude 76.8, longitude 77.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c20",
+            "index": 20,
+            "group": "Southern Islets",
+            "name": "Helena Note #18",
+            "location": "Latitude 76.6, longitude 70.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c21",
+            "index": 21,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #10",
+            "location": "Latitude 75.7, longitude 71.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c22",
+            "index": 22,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #11",
+            "location": "Latitude 80, longitude 67.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c23",
+            "index": 23,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #12",
+            "location": "Latitude 82.6, longitude 51.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c24",
+            "index": 24,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #22",
+            "location": "Latitude 76, longitude 46.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c25",
+            "index": 25,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #23",
+            "location": "Latitude 75.5, longitude 74",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c26",
+            "index": 26,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #24",
+            "location": "Latitude 76.5, longitude 68.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c27",
+            "index": 27,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #25",
+            "location": "Latitude 75, longitude 65.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c28",
+            "index": 28,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #26",
+            "location": "Latitude 75.8, longitude 75.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c29",
+            "index": 29,
+            "group": "Southern Islets",
+            "name": "Rockwell Record #28",
+            "location": "Latitude 78.3, longitude 47.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c30",
+            "index": 30,
+            "group": "Southern Islets",
+            "name": "Nerva Note #13",
+            "location": "Latitude 69.6, longitude 84.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c31",
+            "index": 31,
+            "group": "Southern Jungle",
+            "name": "Nerva Note #12",
+            "location": "Latitude 77.4, longitude 16.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c32",
+            "index": 32,
+            "group": "Southern Jungle",
+            "name": "Nerva Note #15",
+            "location": "Latitude 62.1, longitude 20.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c33",
+            "index": 33,
+            "group": "Southern Jungle",
+            "name": "Nerva Note #26",
+            "location": "Latitude 73.8, longitude 17.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c34",
+            "index": 34,
+            "group": "Tek Cave",
+            "name": "Helena Note #30",
+            "location": "Latitude 19.2, longitude 77.1, ascension area",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c35",
+            "index": 35,
+            "group": "Tek Cave",
+            "name": "Rockwell Record #29",
+            "location": "Latitude 14.2, longitude 75.6, ascension area",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c36",
+            "index": 36,
+            "group": "Tek Cave",
+            "name": "Mei Yin Note #31",
+            "location": "Latitude 13.3, longitude 73.9, ascension area",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c37",
+            "index": 37,
+            "group": "The Caverns of Lost Faith",
+            "name": "Rockwell Record #9",
+            "location": "Latitude 61.7, longitude 16.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c38",
+            "index": 38,
+            "group": "The Caverns of Lost Faith",
+            "name": "Nerva Note #9",
+            "location": "Latitude 58.2, longitude 19.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c39",
+            "index": 39,
+            "group": "The Caverns of Lost Hope",
+            "name": "Helena Note #9",
+            "location": "Latitude 49.4, longitude 79.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c40",
+            "index": 40,
+            "group": "The Caverns of Lost Hope",
+            "name": "Rockwell Record #6",
+            "location": "Latitude 46.4, longitude 83.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c41",
+            "index": 41,
+            "group": "The Caverns of Lost Hope",
+            "name": "Mei Yin Note #9",
+            "location": "Latitude 47.2, longitude 81.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c42",
+            "index": 42,
+            "group": "The Dead Island",
+            "name": "Helena Note #29",
+            "location": "Latitude 16.3, longitude 81.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c43",
+            "index": 43,
+            "group": "The Dead Island",
+            "name": "Rockwell Record #4",
+            "location": "Latitude 14.1, longitude 85.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c44",
+            "index": 44,
+            "group": "The Dead Island",
+            "name": "Rockwell Record #27",
+            "location": "Latitude 20.1, longitude 85.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c45",
+            "index": 45,
+            "group": "The Eastern Forest",
+            "name": "Rockwell Record #7",
+            "location": "Latitude 44.1, longitude 81.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c46",
+            "index": 46,
+            "group": "The Eastern Forest",
+            "name": "Mei Yin Note #23",
+            "location": "Latitude 40.2, longitude 78.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c47",
+            "index": 47,
+            "group": "The Eastern Forest",
+            "name": "Nerva Note #6",
+            "location": "Latitude 49.4, longitude 79",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c48",
+            "index": 48,
+            "group": "The Eastern Forest",
+            "name": "Nerva Note #24",
+            "location": "Latitude 44.1, longitude 77",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c49",
+            "index": 49,
+            "group": "The Eastern Plains",
+            "name": "Nerva Note #23",
+            "location": "Latitude 45.4, longitude 68.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c50",
+            "index": 50,
+            "group": "The Eastern Plains",
+            "name": "Nerva Note #17",
+            "location": "Latitude 43.3, longitude 69.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c51",
+            "index": 51,
+            "group": "The Footpaw",
+            "name": "Helena Note #7",
+            "location": "Latitude 78.8, longitude 27.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c52",
+            "index": 52,
+            "group": "The Footpaw",
+            "name": "Rockwell Record #21",
+            "location": "Latitude 77.1, longitude 31.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c53",
+            "index": 53,
+            "group": "The Frozen Tooth",
+            "name": "Helena Note #15",
+            "location": "Latitude 34.1, longitude 56.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c54",
+            "index": 54,
+            "group": "The Grand Hills",
+            "name": "Mei Yin Note #19",
+            "location": "Latitude 39, longitude 44.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c55",
+            "index": 55,
+            "group": "The Grand Hills",
+            "name": "Mei Yin Note #30",
+            "location": "Latitude 39.9, longitude 40.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c56",
+            "index": 56,
+            "group": "The Grand Hills",
+            "name": "Nerva Note #5",
+            "location": "Latitude 45.4, longitude 31.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c57",
+            "index": 57,
+            "group": "The Grand Hills",
+            "name": "Nerva Note #19",
+            "location": "Latitude 43.4, longitude 31",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c58",
+            "index": 58,
+            "group": "The Grand Hills",
+            "name": "Nerva Note #20",
+            "location": "Latitude 50.6, longitude 38.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c59",
+            "index": 59,
+            "group": "The Grand Hills",
+            "name": "Nerva Note #28",
+            "location": "Latitude 47.9, longitude 47.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c60",
+            "index": 60,
+            "group": "The Hidden Lake",
+            "name": "Rockwell Record #1",
+            "location": "Latitude 25.3, longitude 73.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c61",
+            "index": 61,
+            "group": "The Hidden Lake",
+            "name": "Rockwell Record #5",
+            "location": "Latitude 21.3, longitude 69.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c62",
+            "index": 62,
+            "group": "The Hidden Lake",
+            "name": "Nerva Note #1",
+            "location": "Latitude 22.4, longitude 68.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c63",
+            "index": 63,
+            "group": "The Maw",
+            "name": "Nerva Note #4",
+            "location": "Latitude 41.2, longitude 68",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c64",
+            "index": 64,
+            "group": "The Maw",
+            "name": "Nerva Note #7",
+            "location": "Latitude 47.8, longitude 60.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c65",
+            "index": 65,
+            "group": "The Maw",
+            "name": "Nerva Note #22",
+            "location": "Latitude 43.6, longitude 61",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c66",
+            "index": 66,
+            "group": "The Red Peak",
+            "name": "Rockwell Record #14",
+            "location": "Latitude 58.6, longitude 49",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c67",
+            "index": 67,
+            "group": "The Red Peak",
+            "name": "Nerva Note #27",
+            "location": "Latitude 56.2, longitude 51.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c68",
+            "index": 68,
+            "group": "The Redwood Forests",
+            "name": "Helena Note #10",
+            "location": "Latitude 52.4, longitude 59",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c69",
+            "index": 69,
+            "group": "The Redwood Forests",
+            "name": "Rockwell Record #8",
+            "location": "Latitude 64.5, longitude 34.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c70",
+            "index": 70,
+            "group": "The Redwood Forests",
+            "name": "Nerva Note #8",
+            "location": "Latitude 52.5, longitude 49.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c71",
+            "index": 71,
+            "group": "The Redwood Forests",
+            "name": "Nerva Note #10",
+            "location": "Latitude 51.4, longitude 54.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c72",
+            "index": 72,
+            "group": "The Redwood Forests",
+            "name": "Nerva Note #18",
+            "location": "Latitude 57.9, longitude 32.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c73",
+            "index": 73,
+            "group": "The Western Approach",
+            "name": "Helena Note #13",
+            "location": "Latitude 55.2, longitude 27.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c74",
+            "index": 74,
+            "group": "The Western Approach",
+            "name": "Mei Yin Note #24",
+            "location": "Latitude 50.5, longitude 23.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c75",
+            "index": 75,
+            "group": "The Western Approach",
+            "name": "Mei Yin Note #26",
+            "location": "Latitude 52.4, longitude 17.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c76",
+            "index": 76,
+            "group": "The Western Coast",
+            "name": "Rockwell Record #3",
+            "location": "Latitude 54.8, longitude 13.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c77",
+            "index": 77,
+            "group": "The Western Plains",
+            "name": "Helena Note #16",
+            "location": "Latitude 40.7, longitude 26.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c78",
+            "index": 78,
+            "group": "The Western Plains",
+            "name": "Helena Note #25",
+            "location": "Latitude 36.2, longitude 22.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c79",
+            "index": 79,
+            "group": "The Western Plains",
+            "name": "Mei Yin Note #16",
+            "location": "Latitude 34.4, longitude 29.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c80",
+            "index": 80,
+            "group": "The Western Plains",
+            "name": "Mei Yin Note #25",
+            "location": "Latitude 42.6, longitude 23",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c81",
+            "index": 81,
+            "group": "The Western Plains",
+            "name": "Nerva Note #3",
+            "location": "Latitude 39.5, longitude 24.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c82",
+            "index": 82,
+            "group": "The Writhing Swamps",
+            "name": "Rockwell Record #13",
+            "location": "Latitude 64.1, longitude 61.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c83",
+            "index": 83,
+            "group": "The Writhing Swamps",
+            "name": "Rockwell Record #15",
+            "location": "Latitude 70.2, longitude 32",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c84",
+            "index": 84,
+            "group": "The Writhing Swamps",
+            "name": "Rockwell Record #16",
+            "location": "Latitude 69.5, longitude 24.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c85",
+            "index": 85,
+            "group": "The Writhing Swamps",
+            "name": "Nerva Note #14",
+            "location": "Latitude 72.3, longitude 59.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c86",
+            "index": 86,
+            "group": "The Writhing Swamps",
+            "name": "Nerva Note #16",
+            "location": "Latitude 53.7, longitude 77.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c87",
+            "index": 87,
+            "group": "The Writhing Swamps",
+            "name": "Nerva Note #21",
+            "location": "Latitude 54.8, longitude 70.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c88",
+            "index": 88,
+            "group": "The Writhing Swamps",
+            "name": "Nerva Note #25",
+            "location": "Latitude 55.2, longitude 75.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c89",
+            "index": 89,
+            "group": "The Writhing Swamps",
+            "name": "Nerva Note #29",
+            "location": "Latitude 71.2, longitude 58",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c90",
+            "index": 90,
+            "group": "Underwater Cave",
+            "name": "Helena Note #1",
+            "location": "Latitude 8.5, longitude 90.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c91",
+            "index": 91,
+            "group": "Underwater Cave",
+            "name": "Helena Note #2",
+            "location": "Latitude 91.8, longitude 71.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c92",
+            "index": 92,
+            "group": "Underwater Cave",
+            "name": "Helena Note #3",
+            "location": "Latitude 91, longitude 36.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c93",
+            "index": 93,
+            "group": "Underwater Cave",
+            "name": "Helena Note #4",
+            "location": "Latitude 90.6, longitude 13.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c94",
+            "index": 94,
+            "group": "Upper South Cave",
+            "name": "Helena Note #11",
+            "location": "Latitude 69.8, longitude 61.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c95",
+            "index": 95,
+            "group": "Volcanic Maw",
+            "name": "Nerva Note #30",
+            "location": "Latitude 43, longitude 39.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c96",
+            "index": 96,
+            "group": "Whitesky Peak",
+            "name": "Helena Note #24",
+            "location": "Latitude 28.9, longitude 23.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c97",
+            "index": 97,
+            "group": "Whitesky Peak",
+            "name": "Helena Note #27",
+            "location": "Latitude 26, longitude 25.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c98",
+            "index": 98,
+            "group": "Whitesky Peak",
+            "name": "Helena Note #28",
+            "location": "Latitude 22.3, longitude 23.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c99",
+            "index": 99,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #1",
+            "location": "Latitude 25, longitude 18.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c100",
+            "index": 100,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #2",
+            "location": "Latitude 15.2, longitude 20.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c101",
+            "index": 101,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #4",
+            "location": "Latitude 19.8, longitude 30.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c102",
+            "index": 102,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #5",
+            "location": "Latitude 26.6, longitude 16.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c103",
+            "index": 103,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #6",
+            "location": "Latitude 16.8, longitude 29",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c104",
+            "index": 104,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #7",
+            "location": "Latitude 21.3, longitude 30",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c105",
+            "index": 105,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #8",
+            "location": "Latitude 32.5, longitude 16.1",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c106",
+            "index": 106,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #17",
+            "location": "Latitude 28, longitude 33.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c107",
+            "index": 107,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #27",
+            "location": "Latitude 22.1, longitude 9.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c108",
+            "index": 108,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #28",
+            "location": "Latitude 23.5, longitude 37.8",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c109",
+            "index": 109,
+            "group": "Whitesky Peak",
+            "name": "Mei Yin Note #29",
+            "location": "Latitude 18.2, longitude 38",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c110",
+            "index": 110,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #14",
+            "location": "Latitude 26.3, longitude 62.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c111",
+            "index": 111,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #19",
+            "location": "Latitude 25.1, longitude 44.6",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c112",
+            "index": 112,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #20",
+            "location": "Latitude 19.2, longitude 49.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c113",
+            "index": 113,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #21",
+            "location": "Latitude 12.6, longitude 49.3",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c114",
+            "index": 114,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #22",
+            "location": "Latitude 24.9, longitude 60.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c115",
+            "index": 115,
+            "group": "Winter's Mouth",
+            "name": "Helena Note #26",
+            "location": "Latitude 27.7, longitude 56.4",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c116",
+            "index": 116,
+            "group": "Winter's Mouth",
+            "name": "Mei Yin Note #3",
+            "location": "Latitude 15.8, longitude 52.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c117",
+            "index": 117,
+            "group": "Winter's Mouth",
+            "name": "Mei Yin Note #10",
+            "location": "Latitude 27.3, longitude 43.9",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c118",
+            "index": 118,
+            "group": "Winter's Mouth",
+            "name": "Mei Yin Note #12",
+            "location": "Latitude 12.8, longitude 54.5",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c119",
+            "index": 119,
+            "group": "Winter's Mouth",
+            "name": "Mei Yin Note #14",
+            "location": "Latitude 15.3, longitude 53.2",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c120",
+            "index": 120,
+            "group": "Winter's Mouth",
+            "name": "Mei Yin Note #18",
+            "location": "Latitude 26.6, longitude 51.7",
+            "method": "Walk or fly into the note."
+          },
+          {
+            "id": "c121",
+            "index": 121,
+            "group": "Boss notes",
+            "name": "Broodmother note",
+            "location": "No note to walk into",
+            "method": "Defeat the @enemy{Broodmother} to unlock this note."
+          },
+          {
+            "id": "c122",
+            "index": 122,
+            "group": "Boss notes",
+            "name": "Megapithecus note",
+            "location": "No note to walk into",
+            "method": "Defeat the @enemy{Megapithecus} to unlock this note."
+          },
+          {
+            "id": "c123",
+            "index": 123,
+            "group": "Boss notes",
+            "name": "Dragon note",
+            "location": "No note to walk into",
+            "method": "Defeat the @enemy{Dragon} to unlock this note."
+          },
+          {
+            "id": "c124",
+            "index": 124,
+            "group": "Boss notes",
+            "name": "Overseer note",
+            "location": "No note to walk into",
+            "method": "Defeat the @enemy{Overseer} to unlock this note."
+          },
+          {
+            "id": "c125",
+            "index": 125,
+            "group": "Dossiers",
+            "name": "All of Helena's Dino Dossiers",
+            "location": "All over @loc{The Island}",
+            "method": "Collect every dossier listed under Veteran Paleontologist."
+          },
+          {
+            "id": "c126",
+            "index": 126,
+            "group": "Only with HLN-A",
+            "name": "HLN-A Discovery #1",
+            "location": "Lava Cave: Latitude 68.7, longitude 85.9",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c127",
+            "index": 127,
+            "group": "Only with HLN-A",
+            "name": "HLN-A Discovery #2",
+            "location": "Upper South Cave: Latitude 70.4, longitude 59.3",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c128",
+            "index": 128,
+            "group": "Only with HLN-A",
+            "name": "HLN-A Discovery #3",
+            "location": "Snow Cave: Latitude 27.9, longitude 27.6",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c129",
+            "index": 129,
+            "group": "Only with HLN-A",
+            "name": "Genesis 2 Chronicles #1",
+            "location": "North West Cave: Latitude 19.7, longitude 19.0",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c130",
+            "index": 130,
+            "group": "Only with HLN-A",
+            "name": "Genesis 2 Chronicles #2",
+            "location": "The Caverns of Lost Hope: Latitude 48.3, longitude 80.3",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c131",
+            "index": 131,
+            "group": "Only with HLN-A",
+            "name": "Genesis 2 Chronicles #3",
+            "location": "Lower South Cave: Latitude 83.1, longitude 53.8",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c132",
+            "index": 132,
+            "group": "Only with HLN-A",
+            "name": "Genesis 2 Chronicles #4",
+            "location": "North East Cave: Latitude 15.4, longitude 85.0",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
+          },
+          {
+            "id": "c133",
+            "index": 133,
+            "group": "Only with HLN-A",
+            "name": "Genesis 2 Chronicles #5",
+            "location": "The Caverns of Lost Faith: Latitude 61.2, longitude 21.3",
+            "method": "Equip the HLN-A skin, then walk or fly into the note."
           }
         ]
       }
@@ -1111,100 +3116,749 @@
       "confidence": "unverified",
       "summary": "Tame every domesticable creature on the ARK.",
       "guide": {
-        "kind": "standard",
-        "context": "Each creature must be tamed by you while you are nearby. Claimed babies, bred babies and claimed adults do not count. Every creature on the list can also be found on Lost Island.",
-        "steps": [
+        "kind": "collectible",
+        "context": "You must be close to the creature when its taming finishes. Claiming a baby or an adult does not count. All of these creatures can also be found on @loc{Lost Island}.",
+        "collectibles": [
           {
-            "id": "s1",
-            "text": "Tame Achatina, Allosaurus, Angler, Ankylosaurus."
+            "id": "c1",
+            "index": 1,
+            "group": "Land",
+            "name": "Achatina",
+            "location": "Marshes and jungles. Mostly in the south-west and east of the map",
+            "method": "Knock it out, then feed it @item{Sweet Vegetable Cake} or @item{Lettuce}."
           },
           {
-            "id": "s2",
-            "text": "Tame Araneo, Archaeopteryx, Argentavis, Arthropluera."
+            "id": "c2",
+            "index": 2,
+            "group": "Land",
+            "name": "Allosaurus",
+            "location": "Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s3",
-            "text": "Tame Baryonyx, Basilosaurus, Beelzebufo, Brontosaurus."
+            "id": "c3",
+            "index": 3,
+            "group": "Land",
+            "name": "Ankylosaurus",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Spinach Seed}."
           },
           {
-            "id": "s4",
-            "text": "Tame Carbonemys, Carcharodontosaurus, Carno, Castoroides."
+            "id": "c4",
+            "index": 4,
+            "group": "Land",
+            "name": "Baryonyx",
+            "location": "In and near water. Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Fish Meat}."
           },
           {
-            "id": "s5",
-            "text": "Tame Chalicotherium, Compy, Daeodon, Dilophosaurus."
+            "id": "c5",
+            "index": 5,
+            "group": "Land",
+            "name": "Beelzebufo",
+            "location": "Mostly in the south and east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s6",
-            "text": "Tame Dimetrodon, Dimorphodon, Diplocaulus, Diplodocus."
+            "id": "c6",
+            "index": 6,
+            "group": "Land",
+            "name": "Brontosaurus",
+            "location": "Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Sorghum}."
           },
           {
-            "id": "s7",
-            "text": "Tame Dire Bear, Direwolf, Dodo, Doedicurus."
+            "id": "c7",
+            "index": 7,
+            "group": "Land",
+            "name": "Carbonemys",
+            "location": "Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Tea Leaves}."
           },
           {
-            "id": "s8",
-            "text": "Tame Dung Beetle, Dunkleosteus, Electrophorus, Equus."
+            "id": "c8",
+            "index": 8,
+            "group": "Land",
+            "name": "Carcharodontosaurus",
+            "location": "Mostly in the north-west and west of the map",
+            "method": "Offer it heavy corpses until it lets you ride it. Then kill prey while riding until it is tamed.",
+            "note": "Clear nearby carnivores first. If it bucks you off, offer corpses again."
           },
           {
-            "id": "s9",
-            "text": "Tame Gallimimus, Giant Queen Bee, Giganotosaurus, Gigantopithecus."
+            "id": "c9",
+            "index": 9,
+            "group": "Land",
+            "name": "Carnotaurus",
+            "location": "Flat, open ground. Mostly in the north-west and west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s10",
-            "text": "Tame Hesperornis, Hyaenodon, Ichthyornis, Ichthyosaurus."
+            "id": "c10",
+            "index": 10,
+            "group": "Land",
+            "name": "Castoroides",
+            "location": "Near water. Mostly in the east and south of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Sugar Plant}."
           },
           {
-            "id": "s11",
-            "text": "Tame Iguanodon, Kairuku, Kaprosuchus, Kentrosaurus."
+            "id": "c11",
+            "index": 11,
+            "group": "Land",
+            "name": "Chalicotherium",
+            "location": "Cold regions. Mostly in the north-west and north of the map",
+            "method": "Without knocking it out, hand-feed it @item{Beer Jar}."
           },
           {
-            "id": "s12",
-            "text": "Tame Liopleurodon, Lystrosaurus, Mammoth, Manta."
+            "id": "c12",
+            "index": 12,
+            "group": "Land",
+            "name": "Compsognathus",
+            "location": "Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Meat}."
           },
           {
-            "id": "s13",
-            "text": "Tame Megalania, Megaloceros, Megalodon, Megalosaurus."
+            "id": "c13",
+            "index": 13,
+            "group": "Land",
+            "name": "Daeodon",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s14",
-            "text": "Tame Megatherium, Mesopithecus, Microraptor, Mosasaurus."
+            "id": "c14",
+            "index": 14,
+            "group": "Land",
+            "name": "Dilophosaurus",
+            "location": "Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s15",
-            "text": "Tame Moschops, Onyc, Otter, Oviraptor."
+            "id": "c15",
+            "index": 15,
+            "group": "Land",
+            "name": "Dimetrodon",
+            "location": "Mostly swamps. Mostly in the south and east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s16",
-            "text": "Tame Ovis, Pachy, Pachyrhinosaurus, Paraceratherium."
+            "id": "c16",
+            "index": 16,
+            "group": "Land",
+            "name": "Diplocaulus",
+            "location": "Swamps. Mostly in the south and east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s17",
-            "text": "Tame Parasaur, Pegomastax, Pelagornis, Phiomia."
+            "id": "c17",
+            "index": 17,
+            "group": "Land",
+            "name": "Diplodocus",
+            "location": "Mostly in the south-east and east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Grapes}."
           },
           {
-            "id": "s18",
-            "text": "Tame Plesiosaur, Procoptodon, Pteranodon, Pulmonoscorpius."
+            "id": "c18",
+            "index": 18,
+            "group": "Land",
+            "name": "Dire Bear",
+            "location": "Redwood forests. Mostly in the centre and south of the map",
+            "method": "Knock it out, then feed it @item{Giant Bee Honey}."
           },
           {
-            "id": "s19",
-            "text": "Tame Purlovia, Quetzal, Raptor, Rex."
+            "id": "c19",
+            "index": 19,
+            "group": "Land",
+            "name": "Direwolf",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
           },
           {
-            "id": "s20",
-            "text": "Tame Rhyniognatha, Sabertooth, Sarco, Spinosaurus."
+            "id": "c20",
+            "index": 20,
+            "group": "Land",
+            "name": "Dodo",
+            "location": "Beaches. Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Wheat Seed}."
           },
           {
-            "id": "s21",
-            "text": "Tame Stegosaurus, Tapejara, Terror Bird, Therizinosaurus."
+            "id": "c21",
+            "index": 21,
+            "group": "Land",
+            "name": "Doedicurus",
+            "location": "Mountains and grasslands. Mostly in the north-east and centre of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Barley}."
           },
           {
-            "id": "s22",
-            "text": "Tame Thylacoleo, Titanosaur, Trike, Troodon."
+            "id": "c22",
+            "index": 22,
+            "group": "Land",
+            "name": "Equus",
+            "location": "Mostly in the south-east and west of the map",
+            "method": "Hand-feed it @item{Rockarrot}, then mount it and stay on. Answer each prompt until it is tamed.",
+            "note": "You need survivor level 10 to tame it."
           },
           {
-            "id": "s23",
-            "text": "Tame Tusoteuthis, Woolly Rhino, Yutyrannus."
+            "id": "c23",
+            "index": 23,
+            "group": "Land",
+            "name": "Gallimimus",
+            "location": "Mostly in the west and east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Tomato}."
+          },
+          {
+            "id": "c24",
+            "index": 24,
+            "group": "Land",
+            "name": "Giganotosaurus",
+            "location": "Mostly in the north-west and west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c25",
+            "index": 25,
+            "group": "Land",
+            "name": "Gigantopithecus",
+            "location": "Mostly in the centre and east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Mejoberry}.",
+            "note": "You need survivor level 30 to tame it."
+          },
+          {
+            "id": "c26",
+            "index": 26,
+            "group": "Land",
+            "name": "Hesperornis",
+            "location": "Rivers and lakes. Mostly in the south-east and south-west of the map",
+            "method": "Without knocking it out, kill a fish and drag its body to the Hesperornis."
+          },
+          {
+            "id": "c27",
+            "index": 27,
+            "group": "Land",
+            "name": "Hyaenodon",
+            "location": "Mountains and tundra, in packs. Mostly in the north-east and centre of the map",
+            "method": "Crouch near it and pet it each time the game asks. No food is used.",
+            "note": "Keep it away from its pack leader and wear Ghillie Armor."
+          },
+          {
+            "id": "c28",
+            "index": 28,
+            "group": "Land",
+            "name": "Iguanodon",
+            "location": "Grasslands and forests. Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Tea Leaves}."
+          },
+          {
+            "id": "c29",
+            "index": 29,
+            "group": "Land",
+            "name": "Kairuku",
+            "location": "Mostly in the north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c30",
+            "index": 30,
+            "group": "Land",
+            "name": "Kaprosuchus",
+            "location": "Swamps. Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c31",
+            "index": 31,
+            "group": "Land",
+            "name": "Kentrosaurus",
+            "location": "Mostly in the north-east and centre of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c32",
+            "index": 32,
+            "group": "Land",
+            "name": "Lystrosaurus",
+            "location": "Mostly in the south-west and south-east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Rare Flower}."
+          },
+          {
+            "id": "c33",
+            "index": 33,
+            "group": "Land",
+            "name": "Mammoth",
+            "location": "Mountains. Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Sorghum}."
+          },
+          {
+            "id": "c34",
+            "index": 34,
+            "group": "Land",
+            "name": "Megaloceros",
+            "location": "Forests and mountains. Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Soybean}."
+          },
+          {
+            "id": "c35",
+            "index": 35,
+            "group": "Land",
+            "name": "Megatherium",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Giant Bee Honey}."
+          },
+          {
+            "id": "c36",
+            "index": 36,
+            "group": "Land",
+            "name": "Mesopithecus",
+            "location": "Jungles. Mostly in the south-east and east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Mejoberry}."
+          },
+          {
+            "id": "c37",
+            "index": 37,
+            "group": "Land",
+            "name": "Microraptor",
+            "location": "Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Rare Flower}."
+          },
+          {
+            "id": "c38",
+            "index": 38,
+            "group": "Land",
+            "name": "Moschops",
+            "location": "Forests, mainly the western redwoods",
+            "method": "Without knocking it out, hand-feed it the food it asks for, such as @item{Sap}, @item{Leech Blood} or @item{Organic Polymer}."
+          },
+          {
+            "id": "c39",
+            "index": 39,
+            "group": "Land",
+            "name": "Otter",
+            "location": "Inland waterways. Mostly in the west and south-west of the map",
+            "method": "Without knocking it out, kill a fish and drag its body to the Otter."
+          },
+          {
+            "id": "c40",
+            "index": 40,
+            "group": "Land",
+            "name": "Oviraptor",
+            "location": "Jungles and beaches. Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it eggs.",
+            "note": "Hit it with a Bola first."
+          },
+          {
+            "id": "c41",
+            "index": 41,
+            "group": "Land",
+            "name": "Ovis",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Without knocking it out, hand-feed it @item{Sweet Vegetable Cake} or @item{Lettuce}."
+          },
+          {
+            "id": "c42",
+            "index": 42,
+            "group": "Land",
+            "name": "Pachycephalosaurus",
+            "location": "Mostly in the south-east and north-east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Rice}."
+          },
+          {
+            "id": "c43",
+            "index": 43,
+            "group": "Land",
+            "name": "Pachyrhinosaurus",
+            "location": "Almost everywhere except mountains. Mostly in the south-east and west of the map",
+            "method": "Knock it out, then feed it @item{Bug Repellant}."
+          },
+          {
+            "id": "c44",
+            "index": 44,
+            "group": "Land",
+            "name": "Paraceratherium",
+            "location": "Grasslands. Mostly in the south and east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Lettuce}."
+          },
+          {
+            "id": "c45",
+            "index": 45,
+            "group": "Land",
+            "name": "Parasaur",
+            "location": "Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c46",
+            "index": 46,
+            "group": "Land",
+            "name": "Pegomastax",
+            "location": "Mostly in the south-west and south of the map",
+            "method": "Keep @item{Mejoberry} in your last hotbar slot and let it pickpocket you until it is tamed.",
+            "note": "It takes the whole stack and does a little damage."
+          },
+          {
+            "id": "c47",
+            "index": 47,
+            "group": "Land",
+            "name": "Phiomia",
+            "location": "Mostly in the south-east and east of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c48",
+            "index": 48,
+            "group": "Land",
+            "name": "Procoptodon",
+            "location": "Mostly in the north-east and centre of the map",
+            "method": "Knock it out, then feed it @item{Rare Mushroom}."
+          },
+          {
+            "id": "c49",
+            "index": 49,
+            "group": "Land",
+            "name": "Purlovia",
+            "location": "Mostly in the north-west and west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c50",
+            "index": 50,
+            "group": "Land",
+            "name": "Raptor",
+            "location": "Mostly in the north-east and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c51",
+            "index": 51,
+            "group": "Land",
+            "name": "Rex",
+            "location": "Mostly in the west and north-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c52",
+            "index": 52,
+            "group": "Land",
+            "name": "Sabertooth",
+            "location": "Cold, lightly wooded mountain areas. Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c53",
+            "index": 53,
+            "group": "Land",
+            "name": "Sarco",
+            "location": "Swamp water. Mostly in the south-east and south of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Fish Meat}."
+          },
+          {
+            "id": "c54",
+            "index": 54,
+            "group": "Land",
+            "name": "Spinosaurus",
+            "location": "Around lakes. Mostly in the south-east and west of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Fish Meat}."
+          },
+          {
+            "id": "c55",
+            "index": 55,
+            "group": "Land",
+            "name": "Stegosaurus",
+            "location": "Mostly in the north-east and south-east of the map",
+            "method": "Knock it out, then feed it @item{Crops} or @item{Fresh Wheat}."
+          },
+          {
+            "id": "c56",
+            "index": 56,
+            "group": "Land",
+            "name": "Terror Bird",
+            "location": "Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c57",
+            "index": 57,
+            "group": "Land",
+            "name": "Therizinosaurus",
+            "location": "Mostly in the west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c58",
+            "index": 58,
+            "group": "Land",
+            "name": "Thylacoleo",
+            "location": "Around redwood trees. Mostly in the south-west and centre of the map",
+            "method": "Knock it out, then feed it @item{Cooked Lamb Chop}."
+          },
+          {
+            "id": "c59",
+            "index": 59,
+            "group": "Land",
+            "name": "Titanosaur",
+            "location": "Mostly in the north and south-west of the map",
+            "method": "Craft a @item{Titanosaur Platform Saddle} (level 100). Shoot its head with a Catapult Turret or Cannon until it is unconscious, then put the saddle in its inventory.",
+            "note": "The tame is temporary on official servers."
+          },
+          {
+            "id": "c60",
+            "index": 60,
+            "group": "Land",
+            "name": "Triceratops",
+            "location": "Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c61",
+            "index": 61,
+            "group": "Land",
+            "name": "Troodon",
+            "location": "Mostly in the south-east and south-west of the map",
+            "method": "Let it kill your own tamed creatures until it is tamed.",
+            "note": "Those creatures must not be on passive or ridden. It needs less at night."
+          },
+          {
+            "id": "c62",
+            "index": 62,
+            "group": "Land",
+            "name": "Woolly Rhino",
+            "location": "Tundra and grasslands. Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Crops}."
+          },
+          {
+            "id": "c63",
+            "index": 63,
+            "group": "Land",
+            "name": "Yutyrannus",
+            "location": "Mostly in the north-west and west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton}."
+          },
+          {
+            "id": "c64",
+            "index": 64,
+            "group": "Flying",
+            "name": "Archaeopteryx",
+            "location": "In and around trees. Mostly in the centre and south-west of the map",
+            "method": "Knock it out, then feed it @item{Chitin}."
+          },
+          {
+            "id": "c65",
+            "index": 65,
+            "group": "Flying",
+            "name": "Argentavis",
+            "location": "Mostly in the north-west and north of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c66",
+            "index": 66,
+            "group": "Flying",
+            "name": "Dimorphodon",
+            "location": "Mostly in the east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c67",
+            "index": 67,
+            "group": "Flying",
+            "name": "Giant Queen Bee",
+            "location": "Hives on redwood trees or rocky cliffs. Mostly in the south-west and centre of the map",
+            "method": "Break open a wild hive, then hand-feed the queen @item{Rare Flower}.",
+            "note": "In single player, reloading a save removes all queens. Tame one before you first quit that map, or use a server."
+          },
+          {
+            "id": "c68",
+            "index": 68,
+            "group": "Flying",
+            "name": "Ichthyornis",
+            "location": "Beaches. Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Fish Meat}."
+          },
+          {
+            "id": "c69",
+            "index": 69,
+            "group": "Flying",
+            "name": "Onyc",
+            "location": "Caves. Mostly in the south-east and east of the map",
+            "method": "Apply @item{Bug Repellant}, then hand-feed it @item{Raw Mutton} or @item{Raw Prime Meat}. Feed it again when it is hungry, and back away if it attacks.",
+            "note": "You need survivor level 65 to tame it."
+          },
+          {
+            "id": "c70",
+            "index": 70,
+            "group": "Flying",
+            "name": "Pelagornis",
+            "location": "Out on the open sea. Mostly in the east and south of the map",
+            "method": "Knock it out, then feed it @item{Raw Prime Fish Meat}."
+          },
+          {
+            "id": "c71",
+            "index": 71,
+            "group": "Flying",
+            "name": "Pteranodon",
+            "location": "Mostly in the south-west and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c72",
+            "index": 72,
+            "group": "Flying",
+            "name": "Quetzal",
+            "location": "Mostly in the north-west and north-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c73",
+            "index": 73,
+            "group": "Flying",
+            "name": "Rhyniognatha",
+            "location": "Mostly in the south of the map",
+            "method": "Get pheromone from a male. Weaken a female below 10% health and use the pheromone on one of your own tamed creatures so she impregnates it. Imprint on the baby after birth.",
+            "note": "The host needs a drag weight of at least 300 and dies at the birth."
+          },
+          {
+            "id": "c74",
+            "index": 74,
+            "group": "Flying",
+            "name": "Tapejara",
+            "location": "Mostly in the south-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c75",
+            "index": 75,
+            "group": "Water",
+            "name": "Anglerfish",
+            "location": "The deepest, darkest ocean. Mostly in the north-west and east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c76",
+            "index": 76,
+            "group": "Water",
+            "name": "Basilosaurus",
+            "location": "The sea around the island. Mostly in the north-west and south-east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c77",
+            "index": 77,
+            "group": "Water",
+            "name": "Dunkleosteus",
+            "location": "The seabed. Mostly in the east and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c78",
+            "index": 78,
+            "group": "Water",
+            "name": "Electrophorus",
+            "location": "In the water, often in groups. Mostly in the south-west and east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Bio Toxin}."
+          },
+          {
+            "id": "c79",
+            "index": 79,
+            "group": "Water",
+            "name": "Ichthyosaurus",
+            "location": "Waters around the island. Mostly in the north-west and south-east of the map",
+            "method": "Without knocking it out, hand-feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c80",
+            "index": 80,
+            "group": "Water",
+            "name": "Liopleurodon",
+            "location": "The ocean; rare. Mostly in the east and north of the map",
+            "method": "Without knocking it out, hand-feed it @item{Giant Bee Honey}."
+          },
+          {
+            "id": "c81",
+            "index": 81,
+            "group": "Water",
+            "name": "Manta",
+            "location": "Rivers, shallows and open ocean. Mostly in the south-west and north-west of the map",
+            "method": "Without knocking it out, hand-feed it @item{AnglerGel}."
+          },
+          {
+            "id": "c82",
+            "index": 82,
+            "group": "Water",
+            "name": "Megalodon",
+            "location": "In the water. Mostly in the south-west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c83",
+            "index": 83,
+            "group": "Water",
+            "name": "Mosasaurus",
+            "location": "Deep ocean. Mostly in the south-west and east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c84",
+            "index": 84,
+            "group": "Water",
+            "name": "Plesiosaur",
+            "location": "Deep ocean. Mostly in the east and south-east of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c85",
+            "index": 85,
+            "group": "Water",
+            "name": "Tusoteuthis",
+            "location": "Deep ocean. Mostly in the east and north of the map",
+            "method": "While it holds a creature in its tentacles, hand-feed it @item{Black Pearl}.",
+            "note": "It refuses food when its tentacles are empty."
+          },
+          {
+            "id": "c86",
+            "index": 86,
+            "group": "Caves",
+            "name": "Araneo",
+            "location": "In caves, mostly in the south and south-east of the map",
+            "method": "Apply @item{Bug Repellant}, then hand-feed it @item{Spoiled Meat}. Feed it again when it is hungry, and back away if it attacks.",
+            "note": "You need survivor level 40 to tame it."
+          },
+          {
+            "id": "c87",
+            "index": 87,
+            "group": "Caves",
+            "name": "Arthropluera",
+            "location": "In caves, mostly in the west and south of the map",
+            "method": "Apply @item{Bug Repellant}, then hand-feed it @item{Broth of Enlightenment}. Feed it again when it is hungry, and back away if it attacks."
+          },
+          {
+            "id": "c88",
+            "index": 88,
+            "group": "Caves",
+            "name": "Dung Beetle",
+            "location": "Caves, often near water. Mostly in the south and south-east of the map",
+            "method": "Approach it from behind and feed it @item{Large Animal Feces}."
+          },
+          {
+            "id": "c89",
+            "index": 89,
+            "group": "Caves",
+            "name": "Megalania",
+            "location": "Cave ceilings. Mostly in the north-east and south-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton}."
+          },
+          {
+            "id": "c90",
+            "index": 90,
+            "group": "Caves",
+            "name": "Megalosaurus",
+            "location": "Caves. Mostly in the west and north-west of the map",
+            "method": "Knock it out, then feed it @item{Raw Mutton} or @item{Raw Prime Meat}."
+          },
+          {
+            "id": "c91",
+            "index": 91,
+            "group": "Caves",
+            "name": "Pulmonoscorpius",
+            "location": "In caves, mostly in the north-east and south of the map",
+            "method": "Knock it out, then feed it @item{Spoiled Meat}."
           }
         ]
       }
@@ -1230,19 +3884,26 @@
       "summary": "Defeat the guardians of @loc{The Center}.",
       "guide": {
         "kind": "standard",
-        "context": "The Center is free DLC. Its boss arena holds @enemy{Broodmother Lysrix} and @enemy{Megapithecus} together, and both must be defeated. Entry level is 70 on Gamma, 80 on Beta and 90 on Alpha.",
+        "context": "@loc{The Center} is free DLC. Its arena holds @enemy{Broodmother Lysrix} and @enemy{Megapithecus} together, and both must die. On dedicated servers you have 25 minutes. The portal needs level 70 on Gamma, 80 on Beta and 90 on Alpha.",
         "steps": [
           {
             "id": "s1",
-            "text": "Install The Center and gather the Artifacts and tribute for its boss arena."
+            "text": "Install @loc{The Center} and collect the Artifacts of the Brute, Clever, Devourer, Hunter, Massive and Pack in its caves.",
+            "note": "Coordinates: Hunter 15.8, 50.5. Massive 11.2, 67.4. Clever and Devourer 18.7, 29.7. Brute 69.1, 92.2. Pack is in the jumping puzzle of the Underground World at 60.7, 53.8."
           },
           {
             "id": "s2",
-            "text": "Open the arena portal at an @mechanic{Obelisk} or @mechanic{Supply Crate}."
+            "text": "For Gamma, bring only those six artifacts.",
+            "note": "Beta also needs 10 of each, and Alpha 25 of each: Talon (Argentavis), Blubber (Basilosaurus), Toxin (Megalania), Tooth (Megalodon), Skin (Sarco), Vertebra (Sauropod), Sail (Spino), Hook-Claw (Thylacoleo), Venom (Titanoboa) and Tentacle (Tusoteuthis)."
           },
           {
             "id": "s3",
-            "text": "Defeat both bosses in the arena."
+            "text": "Put the items in an @mechanic{Obelisk} or @mechanic{Supply Crate} on @loc{The Center} and generate the portal."
+          },
+          {
+            "id": "s4",
+            "text": "Defeat both bosses.",
+            "note": "On a dedicated server, everything left in the arena is destroyed when the 25 minutes run out."
           }
         ]
       }
@@ -1274,11 +3935,11 @@
     "ACHIEVEMENT_5",
     "ACHIEVEMENT_6",
     "ACHIEVEMENT_7",
-    "ACHIEVEMENT_31",
     "ACHIEVEMENT_11",
     "ACHIEVEMENT_33",
     "ACHIEVEMENT_19",
     "ACHIEVEMENT_20",
+    "ACHIEVEMENT_31",
     "ACHIEVEMENT_21",
     "ACHIEVEMENT_32"
   ]

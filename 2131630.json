@@ -1,0 +1,841 @@
+{
+  "game": {
+    "appid": 2131630,
+    "slug": "metal-gear-solid-master-collection-version",
+    "title": "METAL GEAR SOLID - Master Collection Version",
+    "version": "1.0",
+    "lastPatchChecked": "2026-09-03",
+    "estTotalHours": 30,
+    "difficultyRating": 7,
+    "minPlaythroughs": 2,
+    "createdAt": "2026-12-21"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "First playthrough: story, bosses and the torture choice",
+      "description": "Start a new game and play through the story, defeating every boss. Make a separate save after beating Sniper Wolf the first time, before the hallway door. Resist or submit during the torture. Open the Screenplay Book and finish a VR mission any time.",
+      "achievementRefs": [
+        "MEDAL_MISSION_START",
+        "MEDAL_BOSS_OCELOT",
+        "MEDAL_BOSS_TANK",
+        "MEDAL_BOSS_NINJA",
+        "MEDAL_BOSS_MANTIS",
+        "MEDAL_BOSS_WOLF",
+        "MEDAL_BOSS_HIND",
+        "MEDAL_BOSS_WOLF2",
+        "MEDAL_BOSS_RAVEN",
+        "MEDAL_BOSS_METALGEAR",
+        "MEDAL_BOSS_LIQUID",
+        "MEDAL_ALL_SCENARIO",
+        "MEDAL_VR_START",
+        "MEDAL_PHOTO_EXORCISE"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Second run from the save: the other item",
+      "description": "Load the save made after Sniper Wolf, make the opposite torture choice and finish the game to earn the other of the Bandana and Stealth Camo.",
+      "achievementRefs": [
+        "MEDAL_GET_BANDANA",
+        "MEDAL_GET_STEALTH"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Speed run for the Fox or Big Boss codename",
+      "description": "Replay once you know the route, meeting the time, kill, alert, ration, continue and save limits.",
+      "achievementRefs": [
+        "MEDAL_CODE_FOX"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Finish every Special Missions mission",
+      "description": "Play the Special Missions game from the launcher until every mission is complete.",
+      "achievementRefs": [
+        "MEDAL_VR_COMPLETE"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "MEDAL_MISSION_START",
+      "displayName": "Commencing Mission",
+      "description": "Begin a new game",
+      "hidden": false,
+      "globalPercent": 90.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Starts the run.",
+      "prerequisites": [],
+      "summary": "Start a new game.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-mission-start-1",
+            "text": "Choose @mechanic{New Game} from the main menu."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_OCELOT",
+      "displayName": "vs. Revolver Ocelot",
+      "description": "Defeat Revolver Ocelot.",
+      "hidden": true,
+      "globalPercent": 49.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "10-20 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "First boss.",
+      "prerequisites": [
+        "MEDAL_MISSION_START"
+      ],
+      "summary": "Defeat Revolver Ocelot.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-ocelot-1",
+            "text": "Chase @enemy{Revolver Ocelot} around the room and shoot him. Run the opposite way from him to cut him off."
+          },
+          {
+            "id": "medal-boss-ocelot-2",
+            "text": "After a hit, stop firing until he stops flashing. He cannot be hurt before that."
+          },
+          {
+            "id": "medal-boss-ocelot-3",
+            "text": "@warn{Never cross the middle of the room.} It sets off the explosives, kills Baker and fails the fight."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_TANK",
+      "displayName": "vs. M1 Tank",
+      "description": "Defeat the M1 Tank.",
+      "hidden": true,
+      "globalPercent": 43.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "10-20 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss after Ocelot.",
+      "prerequisites": [
+        "MEDAL_BOSS_OCELOT"
+      ],
+      "summary": "Defeat the M1 Tank.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-tank-1",
+            "text": "Move in close and lob @item{Grenades} at the gunner. A throw that drops into his seat does heavy damage."
+          },
+          {
+            "id": "medal-boss-tank-2",
+            "text": "When the gunner is thrown out, a new soldier takes the seat. Throw more Grenades."
+          },
+          {
+            "id": "medal-boss-tank-3",
+            "text": "Stay close so the cannon cannot fire. Keep moving to avoid gunfire and being run over."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_NINJA",
+      "displayName": "vs. Ninja",
+      "description": "Defeat the Cyborg Ninja.",
+      "hidden": true,
+      "globalPercent": 40.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "15-30 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss after the Tank.",
+      "prerequisites": [
+        "MEDAL_BOSS_TANK"
+      ],
+      "summary": "Defeat the Cyborg Ninja.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-ninja-1",
+            "text": "Use two melee combos on the @enemy{Cyborg Ninja} while he has his sword out. He puts the sword away."
+          },
+          {
+            "id": "medal-boss-ninja-2",
+            "text": "Step aside when he does lunging kicks, and hit him with a combo after each kick ends. When he jumps, avoid the shockwave and hit him after he lands."
+          },
+          {
+            "id": "medal-boss-ninja-3",
+            "text": "When he turns near-invisible, put on the @item{Thermal Goggles}, run to him and use a combo."
+          },
+          {
+            "id": "medal-boss-ninja-4",
+            "text": "When he teleports and throws a punch, stay back and hit him after the punch misses."
+          },
+          {
+            "id": "medal-boss-ninja-5",
+            "text": "In the last phase an electric sphere surrounds him and pulses. Stay back and finish him with the @item{FA-MAS}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_MANTIS",
+      "displayName": "vs. Psycho Mantis",
+      "description": "Defeat Psycho Mantis.",
+      "hidden": true,
+      "globalPercent": 37.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "15-30 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "unverified",
+      "sortReason": "Story boss after the Ninja.",
+      "prerequisites": [
+        "MEDAL_BOSS_NINJA"
+      ],
+      "summary": "Defeat Psycho Mantis.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-mantis-1",
+            "text": "Before you attack, switch the controller to the second port with the game's built-in controller port switch. LB + RB on a gamepad should open the in-game menu where it is. If you skip this, @enemy{Psycho Mantis} dodges every hit."
+          },
+          {
+            "id": "medal-boss-mantis-2",
+            "text": "Avoid his attacks by moving. When he turns invisible, use the @item{Thermal Goggles} to follow him."
+          },
+          {
+            "id": "medal-boss-mantis-3",
+            "text": "When he starts throwing objects around the room, lie prone to avoid them."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_WOLF",
+      "displayName": "vs. Sniper Wolf",
+      "description": "Defeat Sniper Wolf.",
+      "hidden": true,
+      "globalPercent": 35.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "20-40 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss; save after it for the torture choice.",
+      "prerequisites": [
+        "MEDAL_BOSS_MANTIS"
+      ],
+      "summary": "Defeat Sniper Wolf in the first fight.",
+      "guide": {
+        "kind": "standard",
+        "context": "After this fight, make a separate save before the hallway door. You need it for the Bandana and Stealth Camo.",
+        "steps": [
+          {
+            "id": "medal-boss-wolf-1",
+            "text": "As the fight begins, move to either side wall and take cover near the entrance. Lean out to find @enemy{Sniper Wolf}."
+          },
+          {
+            "id": "medal-boss-wolf-2",
+            "text": "When she hides behind a pillar, equip the @item{PSG-1} and take one @item{Diazepam} from the item window. Take another when your aim shakes."
+          },
+          {
+            "id": "medal-boss-wolf-3",
+            "text": "Shoot when she leans out or stops to aim. Skip shots while she runs. Both sides of the area hold @item{PSG-1} ammo."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_HIND",
+      "displayName": "vs. Hind D",
+      "description": "Defeat the Hind D helicopter.",
+      "hidden": true,
+      "globalPercent": 32.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "15-30 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss after the torture.",
+      "prerequisites": [
+        "MEDAL_BOSS_WOLF"
+      ],
+      "summary": "Defeat the Hind D helicopter.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-hind-1",
+            "text": "Step out, hit the @enemy{Hind D} with a @item{Stinger} missile, then take cover between the two buildings. The Stinger locks on through walls, so keep the reticle on it and fire when it comes into view."
+          },
+          {
+            "id": "medal-boss-hind-2",
+            "text": "In the second phase it flies lower. Keep the lock and fire when it rises into view."
+          },
+          {
+            "id": "medal-boss-hind-3",
+            "text": "Stay between the two buildings when it fires missiles. Grab the @item{Ration} and Stinger ammo nearby while it is low."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_WOLF2",
+      "displayName": "vs. Sniper Wolf (Rematch)",
+      "description": "Win the second fight against Sniper Wolf.",
+      "hidden": true,
+      "globalPercent": 31.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "20-40 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss after the Hind D.",
+      "prerequisites": [
+        "MEDAL_BOSS_HIND"
+      ],
+      "summary": "Beat Sniper Wolf in her second fight, in the snowfield.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-wolf2-1",
+            "text": "Keep @enemy{Sniper Wolf} in your sights as she moves between positions. Shoot when she steps out to aim. Use @item{Diazepam} to steady your aim."
+          },
+          {
+            "id": "medal-boss-wolf2-2",
+            "text": "Easier: go to the far right side and stand behind the snowy hill. Equip the @item{Nikita}, fire, and steer the missile in first person toward her. Snow walls make the missile explode, so send it up the gentle hill on the left, near her and in front of the parked truck."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_RAVEN",
+      "displayName": "vs. Vulcan Raven",
+      "description": "Defeat Vulcan Raven.",
+      "hidden": true,
+      "globalPercent": 30.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "15-30 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss after Sniper Wolf rematch.",
+      "prerequisites": [
+        "MEDAL_BOSS_WOLF2"
+      ],
+      "summary": "Defeat Vulcan Raven.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-raven-1",
+            "text": "Stay out of @enemy{Vulcan Raven}'s sight. He runs around the area and shoots when he sees you."
+          },
+          {
+            "id": "medal-boss-raven-2",
+            "text": "In the first phase he is slow and stops to shoot down hallways. Hit him from behind with a @item{Nikita} or @item{Stinger} missile, from a distance."
+          },
+          {
+            "id": "medal-boss-raven-3",
+            "text": "In the second phase he is faster. Place @item{Claymore Mines} or @item{C4} where he runs, and set off the C4 as he crosses it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_METALGEAR",
+      "displayName": "vs. Metal Gear REX",
+      "description": "Defeat Metal Gear REX.",
+      "hidden": true,
+      "globalPercent": 29.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "20-40 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Story boss near the end.",
+      "prerequisites": [
+        "MEDAL_BOSS_RAVEN"
+      ],
+      "summary": "Defeat Metal Gear REX.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-metalgear-1",
+            "text": "Phase 1: throw a @item{Chaff Grenade}, shoot the ray dome on its side with the @item{Stinger}, run, and throw another Chaff Grenade. Chaff makes its three missiles miss. Repeat until its health bar is empty. You can pick up Chaff Grenades on the right, near where the fight starts."
+          },
+          {
+            "id": "medal-boss-metalgear-2",
+            "text": "Phase 2: throw a @item{Stun Grenade} at the start and run at @enemy{Metal Gear REX}. Stay behind it between the legs, and shoot the underside of the cockpit with the Stinger. It need not be locked on."
+          },
+          {
+            "id": "medal-boss-metalgear-3",
+            "text": "@warn{Stay out of the front.} Its stomp is a one-hit kill."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_BOSS_LIQUID",
+      "displayName": "vs. Liquid Snake",
+      "description": "Defeat Liquid Snake.",
+      "hidden": true,
+      "globalPercent": 28.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "10-30 min",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Final story boss.",
+      "prerequisites": [
+        "MEDAL_BOSS_METALGEAR"
+      ],
+      "summary": "Defeat Liquid Snake in the fist fight on top of Metal Gear REX.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-boss-liquid-1",
+            "text": "Run at @enemy{Liquid Snake} and use a punch, punch, kick combo. You can fit in 2 or 3 before he attacks. Only melee works and there is a timer."
+          },
+          {
+            "id": "medal-boss-liquid-2",
+            "text": "When he raises his hands, step in, back away, and hit him after he misses. Hit once and back away when he circles with his hands up."
+          },
+          {
+            "id": "medal-boss-liquid-3",
+            "text": "Dodge his charge. If you reach him first, hold the grab button and tap the D-pad sideways to flip him and cancel his attack."
+          },
+          {
+            "id": "medal-boss-liquid-4",
+            "text": "If you slip off the edge, press Up on the D-pad to climb back."
+          },
+          {
+            "id": "medal-boss-liquid-5",
+            "text": "Make the final blow a kick that knocks him off Metal Gear REX. If it does not, he regains a little health."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_VR_START",
+      "displayName": "Git Gud",
+      "description": "Complete a VR training mission",
+      "hidden": false,
+      "globalPercent": 21.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Quick and can be done any time.",
+      "prerequisites": [],
+      "summary": "Complete one VR mission.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-vr-start-1",
+            "text": "In the launcher's game selection, choose the @mechanic{VR Missions} game."
+          },
+          {
+            "id": "medal-vr-start-2",
+            "text": "Finish any one mission."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_ALL_SCENARIO",
+      "displayName": "Cover-to-Cover Solid",
+      "description": "Read all the pages in the Screenplay Book",
+      "hidden": false,
+      "globalPercent": 9.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "20-40 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Menu reading; done any time.",
+      "prerequisites": [],
+      "summary": "Read every page of the Screenplay Book.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "medal-all-scenario-1",
+            "text": "In the launcher's main menu, open the @mechanic{Screenplay Book} and page through to the last page."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_GET_BANDANA",
+      "displayName": "Decked Out",
+      "description": "Obtain the bandana",
+      "hidden": false,
+      "globalPercent": 21.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "Whole run",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "sortReason": "Awarded at the end of a run that resisted the torture.",
+      "prerequisites": [
+        "MEDAL_BOSS_LIQUID"
+      ],
+      "summary": "Get the Bandana by finishing the game after resisting Ocelot's torture.",
+      "guide": {
+        "kind": "standard",
+        "context": "You get either the Bandana or the Stealth Camo in one playthrough, not both. To get the other one, load your save from before the door, make the opposite torture choice and finish the game.",
+        "steps": [
+          {
+            "id": "medal-get-bandana-1",
+            "text": "Beat @enemy{Sniper Wolf} for the first time, then save in a new slot before you walk through the final hallway door."
+          },
+          {
+            "id": "medal-get-bandana-2",
+            "text": "During the torture, press the button over and over to regain health. Resist 3 times to save Meryl."
+          },
+          {
+            "id": "medal-get-bandana-3",
+            "text": "Finish the game. Meryl gives you the @item{Bandana}. Save after the credits to keep it for your next playthrough."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_GET_STEALTH",
+      "displayName": "Dress For the Job",
+      "description": "Obtain the stealth camo",
+      "hidden": false,
+      "globalPercent": 7.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "Whole run",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "sortReason": "Awarded at the end of a run that submitted to the torture.",
+      "prerequisites": [
+        "MEDAL_BOSS_LIQUID"
+      ],
+      "summary": "Get the Stealth Camo by finishing the game after giving up during Ocelot's torture.",
+      "guide": {
+        "kind": "standard",
+        "context": "You get either the Stealth Camo or the Bandana in one playthrough, not both. To get the other one, load your save from before the door, make the opposite torture choice and finish the game.",
+        "steps": [
+          {
+            "id": "medal-get-stealth-1",
+            "text": "Beat @enemy{Sniper Wolf} for the first time, then save in a new slot before you walk through the final hallway door."
+          },
+          {
+            "id": "medal-get-stealth-2",
+            "text": "During the torture, give up and do not press to resist. Meryl dies."
+          },
+          {
+            "id": "medal-get-stealth-3",
+            "text": "Finish the game. Otacon gives you the @item{Stealth Camo}. Save after the credits to keep it for your next playthrough."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_CODE_FOX",
+      "displayName": "Elite",
+      "description": "Obtain the Fox or Big Boss codename",
+      "hidden": false,
+      "globalPercent": 2.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "3-10 hours",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "sortReason": "Needs a dedicated, planned run.",
+      "prerequisites": [
+        "MEDAL_BOSS_LIQUID"
+      ],
+      "summary": "Finish the game with the Fox or Big Boss codename.",
+      "guide": {
+        "kind": "standard",
+        "context": "Fox and Big Boss have the same limits. Only the difficulty differs, and you need one of them. New Game+ keeps the difficulty of the old save, so the first run must be on Hard or Extreme if you want to use it. The Bandana and Stealth Camo only work on the difficulty of the save where you earned them.",
+        "steps": [
+          {
+            "id": "medal-code-fox-1",
+            "text": "Pick a version. Either play on @mechanic{Hard} (US, European or Integral; Big Boss needs Extreme instead), or install the free Japanese language pack and play the Japanese version, not Integral. The Japanese version has only Easy and still counts."
+          },
+          {
+            "id": "medal-code-fox-2",
+            "text": "Meet every limit in one playthrough: under 3 hours, no continues, at most 4 alerts, fewer than 25 kills, at most 1 @item{Ration}, and fewer than 80 saves. Boss kills do not count."
+          },
+          {
+            "id": "medal-code-fox-3",
+            "text": "Plan for 3 scripted alerts, including the cell escape after the torture. On the Dock, take the Ration behind the forklift while you wait for the lift."
+          },
+          {
+            "id": "medal-code-fox-4",
+            "text": "Save before each boss. If you die, go back to the main menu and load a save. Do not choose Continue."
+          },
+          {
+            "id": "medal-code-fox-5",
+            "text": "Finish the game. The codename appears on the score screen."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_VR_COMPLETE",
+      "displayName": "Practice Makes Perfect",
+      "description": "Complete all VR training missions",
+      "hidden": false,
+      "globalPercent": 2.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 8,
+      "estTime": "10-20 hours",
+      "estMinutes": 900,
+      "stage": 4,
+      "confidence": "unverified",
+      "sortReason": "Long optional grind in a separate game.",
+      "prerequisites": [
+        "MEDAL_VR_START"
+      ],
+      "summary": "Complete every VR mission in the Special Missions game.",
+      "guide": {
+        "kind": "standard",
+        "context": "The 10 training missions in the base game's main menu are not enough. Missions finished in the US VR Missions game may not count.",
+        "steps": [
+          {
+            "id": "medal-vr-complete-1",
+            "text": "In the launcher's game selection, start the @mechanic{Special Missions} game. If only the US VR Missions game is installed, download the European Special Missions from the menu."
+          },
+          {
+            "id": "medal-vr-complete-2",
+            "text": "Complete every mission. There are about 300."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MEDAL_PHOTO_EXORCISE",
+      "displayName": "Ghostly Encounter",
+      "description": "Exorcise a ghost's picture.",
+      "hidden": true,
+      "globalPercent": 3.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "30-60 min",
+      "estMinutes": 45,
+      "stage": 1,
+      "confidence": "verified",
+      "sortReason": "Camera and photo after the torture escape.",
+      "prerequisites": [
+        "MEDAL_BOSS_WOLF"
+      ],
+      "summary": "Exorcise a ghost from a photo taken with the Camera.",
+      "guide": {
+        "kind": "standard",
+        "context": "The restroom where you met Meryl can stay locked after the torture escape, so use the Camera room instead.",
+        "steps": [
+          {
+            "id": "medal-photo-exorcise-1",
+            "text": "After the torture and your cell escape, ride the elevator to B2 and go to the bottom floor, to the room of your earlier @enemy{Revolver Ocelot} fight."
+          },
+          {
+            "id": "medal-photo-exorcise-2",
+            "text": "Pass through the hole you blasted earlier. Turn right, plant @item{C4} on the wall and blow it up to reveal a hidden room."
+          },
+          {
+            "id": "medal-photo-exorcise-3",
+            "text": "Throw a @item{Chaff Grenade} before you enter, and again before it wears off. Gun cameras guard the room."
+          },
+          {
+            "id": "medal-photo-exorcise-4",
+            "text": "Go to the top right and open the Lv. 4 door with your Level 4 card. The @item{Camera} is inside. The other door is Lv. 6."
+          },
+          {
+            "id": "medal-photo-exorcise-5",
+            "text": "In the Camera room, stand at the door where you came in, face south, equip the Camera and take a photo. If no ghost shows later, retake it from another angle."
+          },
+          {
+            "id": "medal-photo-exorcise-6",
+            "text": "Save, then back out to the main menu. Open @mechanic{Special}, then @mechanic{Album}, load your save, pick the photo and choose @mechanic{Exorcise}."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "MEDAL_ALL_SCENARIO",
+    "MEDAL_MISSION_START",
+    "MEDAL_VR_START",
+    "MEDAL_BOSS_OCELOT",
+    "MEDAL_BOSS_TANK",
+    "MEDAL_BOSS_NINJA",
+    "MEDAL_BOSS_MANTIS",
+    "MEDAL_BOSS_WOLF",
+    "MEDAL_PHOTO_EXORCISE",
+    "MEDAL_BOSS_HIND",
+    "MEDAL_BOSS_WOLF2",
+    "MEDAL_BOSS_RAVEN",
+    "MEDAL_BOSS_METALGEAR",
+    "MEDAL_BOSS_LIQUID",
+    "MEDAL_GET_BANDANA",
+    "MEDAL_GET_STEALTH",
+    "MEDAL_CODE_FOX",
+    "MEDAL_VR_COMPLETE"
+  ]
+}

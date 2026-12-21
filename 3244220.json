@@ -1,0 +1,442 @@
+{
+  "game": {
+    "appid": 3244220,
+    "slug": "a-game-about-digging-a-hole",
+    "title": "A Game About Digging A Hole™",
+    "version": "1.0",
+    "lastPatchChecked": "2026-12-05",
+    "estTotalHours": 5,
+    "difficultyRating": 3,
+    "minPlaythroughs": 2,
+    "createdAt": "2026-12-21"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "First playthrough",
+      "description": "Dig out both keys, open the garage crate, then reach the treasure at the bottom. Counters for later achievements already fill up.",
+      "achievementRefs": [
+        "GARAGECRATE_ACH",
+        "TREASURE_ACH"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Speedrun in achievement mode",
+      "description": "Start a new game and reach the treasure again in under 30 minutes.",
+      "achievementRefs": [
+        "30MIN_ACH"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Clean up",
+      "description": "Collect stones, shovel without buying the drill, waste ores, find rainbow ore, throw dynamite, earn money and finish with the long fall.",
+      "achievementRefs": [
+        "STONEMASON_ACH",
+        "SHOVELED_ACH",
+        "DESTROYER_ACH",
+        "RAINBOW_ACH",
+        "DYNAMITE_ACH",
+        "MONEYMAKER_ACH",
+        "FALL_ACH"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "TREASURE_ACH",
+      "displayName": " TREASURE",
+      "description": "Find the treasure",
+      "hidden": false,
+      "globalPercent": 57.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "2-3 h",
+      "estMinutes": 150,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Find the buried treasure at the bottom of the garden.",
+      "guide": {
+        "kind": "standard",
+        "context": "Eight other achievements unlock only once you have finished the game and started a new one. Progress you make toward them earlier is kept.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Dig down to about 100 m, where a well leads into the mole cave. Sell your ores before you go in."
+          },
+          {
+            "id": "s2",
+            "text": "In the cave, wait until the @enemy{mole} faces away, then sprint to the next passage. @warn{Touching a mole kills you}, and you cannot shovel, drill, use lights, throw dynamite or fly there."
+          },
+          {
+            "id": "s3",
+            "text": "In the first room take the passage on the left. In the second room, with two moles, take the passage in the middle."
+          },
+          {
+            "id": "s4",
+            "text": "Open the chest in the last room."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "FALL_ACH",
+      "displayName": "Long Fall",
+      "description": "Fall for at least 4 seconds.",
+      "hidden": true,
+      "globalPercent": 13.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Fall for at least 4 seconds.",
+      "guide": {
+        "kind": "standard",
+        "context": "The fall needs almost the full depth of the garden, and it kills you.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Dig a wide shaft from the middle of the garden down to the well at the bottom."
+          },
+          {
+            "id": "s2",
+            "text": "Sell your ores, then use the @item{jetpack} to rise 2 to 3 m above the hole. Let go and drop without using it again."
+          },
+          {
+            "id": "s3",
+            "text": "Steer a little toward the cave tunnel, where the floor is slightly deeper. If you catch on a ledge, dig it away and jump again."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "30MIN_ACH",
+      "displayName": "The Fastest",
+      "description": "Reach the treasure in less than 30 minutes during an achievement mode game.",
+      "hidden": true,
+      "globalPercent": 8.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "30-60 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Reach the treasure in less than 30 minutes during an achievement mode game.",
+      "guide": {
+        "kind": "standard",
+        "context": "@mechanic{Achievement mode} starts with a new game after you have finished once. Optional money shortcut: find the pale brick with a darker brick on each side, halfway from a chair's back leg to the foot of the patio umbrella, and click it a few times. If nothing happens, aim near its upper right. This money does not count toward Moneymaker.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new game. Dig a narrow hole straight down and skip side chests and mine shafts."
+          },
+          {
+            "id": "s2",
+            "text": "Upgrade the shovel first, then the battery, jetpack and inventory as you need them."
+          },
+          {
+            "id": "s3",
+            "text": "Buy a few sticks of @item{dynamite} to clear large rocks, which appear about halfway down."
+          },
+          {
+            "id": "s4",
+            "text": "Reach the mole cave at about 100 m without dying, then open the last chest before 30 minutes pass."
+          },
+          {
+            "id": "s5",
+            "text": "After the ending, choose @mechanic{Continue} on the main menu."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "DYNAMITE_ACH",
+      "displayName": "BOOOOM!",
+      "description": "Throw 100 sticks of dynamite.",
+      "hidden": true,
+      "globalPercent": 18.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Throw 100 sticks of dynamite.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy @item{dynamite} and throw sticks until you have thrown 100."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "SHOVELED_ACH",
+      "displayName": "I AM SHOVEL !",
+      "description": "Dig with the shovel 4000 times.",
+      "hidden": true,
+      "globalPercent": 29.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Dig with the shovel 4000 times.",
+      "guide": {
+        "kind": "standard",
+        "context": "Digging with the @item{drill} does not count. If you already bought it, start a new game; your shovel count is kept.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Upgrade your battery, but do not upgrade the shovel into the @item{drill}."
+          },
+          {
+            "id": "s2",
+            "text": "Keep digging with the shovel until the achievement unlocks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "DESTROYER_ACH",
+      "displayName": "Wasted",
+      "description": "Waste 50 ores by digging them up with a full inventory.",
+      "hidden": true,
+      "globalPercent": 25.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Waste 50 ores by digging them up with a full inventory.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Fill your inventory."
+          },
+          {
+            "id": "s2",
+            "text": "Keep digging up ores or stones until the @mechanic{ORE DESTROYED} message has appeared 50 times."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "MONEYMAKER_ACH",
+      "displayName": "Moneymaker",
+      "description": "Earn $20,000 by selling what you dig up.",
+      "hidden": true,
+      "globalPercent": 29.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Earn $20,000 by selling what you dig up.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Dig deep for platinum and diamonds, then sell them in the garage until you have earned $20,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "STONEMASON_ACH",
+      "displayName": "Stonemason",
+      "description": "Collect 100 stones.",
+      "hidden": true,
+      "globalPercent": 33.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Collect 100 stones.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Dig a wide, shallow area down to about 5 m and pick up stones. Sell them when your inventory is full, and keep going until you have collected 100 in total."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "RAINBOW_ACH",
+      "displayName": "Rainbow",
+      "description": "Collect 5 rainbow ores.",
+      "hidden": true,
+      "globalPercent": 18.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "TREASURE_ACH"
+      ],
+      "summary": "Collect 5 rainbow ores.",
+      "guide": {
+        "kind": "standard",
+        "context": "@item{Rainbow ore} appears only after you have finished the game once. The count carries over between games.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new game and search the walls of the underground caves for glowing rainbow-coloured ore, beginning with the first caves. It can also turn up at other depths."
+          },
+          {
+            "id": "s2",
+            "text": "If you see none by the first caves, keep digging or start another new game."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "GARAGECRATE_ACH",
+      "displayName": "Old Crate",
+      "description": "Open the locked chest in the garage.",
+      "hidden": true,
+      "globalPercent": 27.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Open the locked chest in the garage.",
+      "guide": {
+        "kind": "standard",
+        "context": "The chest has two padlocks, and both keys are buried in the garden.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Dig out the whole floor at about 20 m deep, including next to the walls. Follow the @mechanic{metal detector} whenever your character pulls it out. It also finds money chests and chest rooms, so keep searching until you get the first @item{key}."
+          },
+          {
+            "id": "s2",
+            "text": "Do the same at about 40 m deep for the second @item{key}. Either key can be a few metres higher or lower."
+          },
+          {
+            "id": "s3",
+            "text": "Go back up to the garage and open the chest."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "GARAGECRATE_ACH",
+    "TREASURE_ACH",
+    "30MIN_ACH",
+    "STONEMASON_ACH",
+    "SHOVELED_ACH",
+    "DESTROYER_ACH",
+    "RAINBOW_ACH",
+    "DYNAMITE_ACH",
+    "MONEYMAKER_ACH",
+    "FALL_ACH"
+  ]
+}

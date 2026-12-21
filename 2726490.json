@@ -1,0 +1,1469 @@
+{
+  "game": {
+    "appid": 2726490,
+    "slug": "hamster-hunter",
+    "title": "Hamster Hunter",
+    "version": "1.0",
+    "lastPatchChecked": "2026-10-11",
+    "estTotalHours": 15,
+    "difficultyRating": 3,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-12-21"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Story start",
+      "description": "Finish the opening, take the gun, grind your first hamster and use the computer upstairs.",
+      "achievementRefs": [
+        "ACH_Trauma",
+        "ACH_Grind",
+        "ACH_Hacker",
+        "ACH_Kill10",
+        "ACH_Kill20",
+        "ACH_Kill50",
+        "ACH_Yeet",
+        "ACH_HellNah",
+        "ACH_Gambler",
+        "ACH_Night1"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Explore the forest",
+      "description": "Collect blueprints, shoot the cameras and attach hamsters to the stop signs to open the arena.",
+      "achievementRefs": [
+        "ACH_Explorer",
+        "ACH_Cameras",
+        "ACH_StopSigns",
+        "ACH_Gladiator",
+        "ACH_FPVMan",
+        "ACH_Kill250",
+        "ACH_Breeder"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Build and survive",
+      "description": "Set up machines and defences, keep nights on until 25 are survived, and let the kill count grow.",
+      "achievementRefs": [
+        "ACH_Burger",
+        "ACH_Industrialist",
+        "ACH_FullyAutomated",
+        "ACH_Money10K",
+        "ACH_Kill1000",
+        "ACH_Scientist",
+        "ACH_Untouchable",
+        "ACH_Night10"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Breed and clean up",
+      "description": "Breed for twins and traits, finish the arena, and take your revenge on Hamster Man.",
+      "achievementRefs": [
+        "ACH_Baker",
+        "ACH_Night25",
+        "ACH_Kill5000",
+        "ACH_Money100K",
+        "ACH_ArenaBoss",
+        "ACH_Twins",
+        "ACH_Geneticist",
+        "ACH_BeatGame"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_BeatGame",
+      "displayName": "SEEK REVENGE",
+      "description": "Take revenge on Hamster Man.",
+      "hidden": true,
+      "globalPercent": 63.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 4,
+      "confidence": "unverified",
+      "summary": "Take your revenge on @npc{Hamster Man}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Free play continues afterwards.",
+        "steps": [
+          {
+            "id": "beatgame-1",
+            "text": "Kill hamsters with torture devices to collect @mechanic{information}."
+          },
+          {
+            "id": "beatgame-2",
+            "text": "Watch for a glowing marker in the corner of the map across from the family house."
+          },
+          {
+            "id": "beatgame-3",
+            "text": "Go to the marker and interact with it to face Hamster Man."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill10",
+      "displayName": "Good Hunter",
+      "description": "Kill 10 Hamsters",
+      "hidden": false,
+      "globalPercent": 88.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Kill @item{10 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "kill10-1",
+            "text": "Keep killing hamsters on the same save until the total reaches 10."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill20",
+      "displayName": "Great Hunter",
+      "description": "Kill 20 Hamsters",
+      "hidden": false,
+      "globalPercent": 85.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Kill10"
+      ],
+      "summary": "Kill @item{20 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "kill20-1",
+            "text": "Keep killing hamsters on the same save until the total reaches 20."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill50",
+      "displayName": "Now you're a monster...",
+      "description": "Kill 50 Hamsters",
+      "hidden": false,
+      "globalPercent": 82.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Kill20"
+      ],
+      "summary": "Kill @item{50 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "kill50-1",
+            "text": "Keep killing hamsters on the same save until the total reaches 50."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill250",
+      "displayName": ".......",
+      "description": "Kill 250 Hamsters",
+      "hidden": false,
+      "globalPercent": 58.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Kill50"
+      ],
+      "summary": "Kill @item{250 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "kill250-1",
+            "text": "Keep killing hamsters on the same save until the total reaches 250."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill1000",
+      "displayName": "You need a therapist...",
+      "description": "Kill 1000 Hamsters",
+      "hidden": false,
+      "globalPercent": 38.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 h",
+      "estMinutes": 90,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Kill250"
+      ],
+      "summary": "Kill @item{1,000 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "kill1000-1",
+            "text": "Buy @item{Auto Kill Turrets} ($150) from the @mechanic{black market} once your nights survived unlock them."
+          },
+          {
+            "id": "kill1000-2",
+            "text": "Keep killing on the same save until the total reaches 1,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Trauma",
+      "displayName": "You're going to have trauma",
+      "description": "Play the game",
+      "hidden": false,
+      "globalPercent": 99.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Start playing @item{Hamster Hunter}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "trauma-1",
+            "text": "Start a game and follow the opening. This unlocks early on by itself."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Grind",
+      "displayName": "So It Begins",
+      "description": "Grind your first Hamster",
+      "hidden": false,
+      "globalPercent": 95.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Trauma"
+      ],
+      "summary": "Grind your first @enemy{hamster}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "grind-1",
+            "text": "Follow the opening until you have the @item{tranquilizer gun}."
+          },
+          {
+            "id": "grind-2",
+            "text": "Shoot a hamster, pick it up and put it in the @item{meat grinder} inside the family house."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Explorer",
+      "displayName": "Explorer",
+      "description": "Find 10 blueprints",
+      "hidden": false,
+      "globalPercent": 72.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "unverified",
+      "summary": "Find @item{10 blueprints}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Any 10 count. Directions assume you stand at the family house facing @loc{Hamster Man's hideout}.",
+        "collectibles": [
+          {
+            "id": "blueprint-stretcher",
+            "index": 1,
+            "group": "Around the family house",
+            "name": "Stretcher",
+            "location": "Right beside the house, a few steps to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-hammer-time",
+            "index": 2,
+            "group": "Around the family house",
+            "name": "Hammer Time",
+            "location": "Just behind the house.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-fire-pit",
+            "index": 3,
+            "group": "Around the family house",
+            "name": "Fire Pit",
+            "location": "To the right of the house, about a fifth of the hideout distance.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-brazen-hamster",
+            "index": 4,
+            "group": "Around the family house",
+            "name": "Brazen Hamster",
+            "location": "Far to the right of the house, about half the hideout distance.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-bamboo-torture",
+            "index": 5,
+            "group": "Around the family house",
+            "name": "Bamboo Torture",
+            "location": "To the left of the house, a third of the hideout distance, and slightly ahead.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-saw-blade",
+            "index": 6,
+            "group": "First third of the way",
+            "name": "Saw Blade",
+            "location": "A fifth of the way to the hideout, slightly left.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-wooden-horse",
+            "index": 7,
+            "group": "First third of the way",
+            "name": "Wooden Horse",
+            "location": "A fifth of the way, well to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-catapult",
+            "index": 8,
+            "group": "First third of the way",
+            "name": "Catapult",
+            "location": "A third of the way, to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-microwave",
+            "index": 9,
+            "group": "First third of the way",
+            "name": "Microwave",
+            "location": "A third of the way, almost straight ahead.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-t-ball",
+            "index": 10,
+            "group": "Far off to the right",
+            "name": "T-Ball",
+            "location": "Only a little way ahead, far to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-smacker",
+            "index": 11,
+            "group": "Far off to the right",
+            "name": "Smacker",
+            "location": "A third of the way, far to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-iron-maiden",
+            "index": 12,
+            "group": "Far off to the right",
+            "name": "Iron Maiden",
+            "location": "A third of the way, very far to the right, almost as far sideways as the hideout is away.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-hydraulic-press",
+            "index": 13,
+            "group": "Far off to the right",
+            "name": "Hydraulic Press",
+            "location": "Halfway to the hideout, far to the right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-penetrator",
+            "index": 14,
+            "group": "Near the hideout",
+            "name": "Penetrator",
+            "location": "Four fifths of the way, straight ahead.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          },
+          {
+            "id": "blueprint-baking-soda-vinegar",
+            "index": 15,
+            "group": "Near the hideout",
+            "name": "Baking Soda & Vinegar",
+            "location": "Nearly at the hideout, off to its right.",
+            "method": "Look for the large blue sheet on a tree and collect it.",
+            "missable": false
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Hacker",
+      "displayName": "Hacker Man",
+      "description": "Access the dark web",
+      "hidden": false,
+      "globalPercent": 96.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "2 min",
+      "estMinutes": 2,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Access the dark web.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "hacker-1",
+            "text": "Go upstairs in the family house and use the @item{computer} next to the bed. It opens the @mechanic{black market}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Kill5000",
+      "displayName": "You're no longer allowed to own pets",
+      "description": "Kill 5000 Hamsters",
+      "hidden": false,
+      "globalPercent": 24.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "3 h",
+      "estMinutes": 180,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Kill1000"
+      ],
+      "summary": "Kill @item{5,000 hamsters}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Arena kills also count. Turrets may ignore hamsters spawned by a @item{Hamster Lure}, so do not rely on a lure to feed them.",
+        "steps": [
+          {
+            "id": "kill5000-1",
+            "text": "Buy @item{Auto Kill Turrets} once your nights survived unlock them, and let them kill hamsters for you."
+          },
+          {
+            "id": "kill5000-2",
+            "text": "Keep playing on the same save until the total reaches 5,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Cameras",
+      "displayName": "Stalker Man",
+      "description": "Destroy all 5 cameras",
+      "hidden": false,
+      "globalPercent": 16.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "unverified",
+      "summary": "Destroy all @item{5 cameras}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "You need the gun from the opening. Directions assume you stand at the family house facing @loc{Hamster Man's hideout}. The @item{FPV Drone} helps you spot cameras from above.",
+        "collectibles": [
+          {
+            "id": "camera-1",
+            "index": 1,
+            "name": "Camera by the house",
+            "location": "Just ahead of the house, slightly to the right.",
+            "method": "Look near the treetops for a dark rectangle in a hollow, then shoot it.",
+            "missable": false
+          },
+          {
+            "id": "camera-2",
+            "index": 2,
+            "name": "Camera right of the house",
+            "location": "To the right of the house, about a quarter of the hideout distance.",
+            "method": "Look near the treetops for a dark rectangle in a hollow, then shoot it.",
+            "missable": false
+          },
+          {
+            "id": "camera-3",
+            "index": 3,
+            "name": "Camera halfway out",
+            "location": "Just under halfway to the hideout, far to the right.",
+            "method": "Look near the treetops for a dark rectangle in a hollow, then shoot it.",
+            "missable": false
+          },
+          {
+            "id": "camera-4",
+            "index": 4,
+            "name": "Camera two thirds out",
+            "location": "Two thirds of the way to the hideout, well to the right.",
+            "method": "Look near the treetops for a dark rectangle in a hollow, then shoot it.",
+            "missable": false
+          },
+          {
+            "id": "camera-5",
+            "index": 5,
+            "name": "Camera at the hideout",
+            "location": "Just outside the hideout, on your right as you come out.",
+            "method": "Look up near the trees beside the entrance, then shoot the camera.",
+            "missable": false
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ArenaBoss",
+      "displayName": "Gladiatorial KING",
+      "description": "Beat 10 Levels in the arena",
+      "hidden": false,
+      "globalPercent": 20.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Gladiator"
+      ],
+      "summary": "Beat @item{10 levels} in the arena.",
+      "guide": {
+        "kind": "standard",
+        "context": "Progress resets if your hamster dies, so bring a new one and start again.",
+        "steps": [
+          {
+            "id": "arenaboss-1",
+            "text": "Open the arena by putting a hamster on each stop sign, then enter the hatch beside the couch at the foot of the stairs."
+          },
+          {
+            "id": "arenaboss-4",
+            "text": "Use the @item{Hamster Analyzer} to pick a hamster with high health and damage. @mechanic{Rabies} adds 1 aggression."
+          },
+          {
+            "id": "arenaboss-2",
+            "text": "After each round, put upgrades mainly into damage and double-attack chance."
+          },
+          {
+            "id": "arenaboss-3",
+            "text": "Win 10 levels. Rounds 8 and 10 are the hardest."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FPVMan",
+      "displayName": "Fly King",
+      "description": "Buy the FPV Drone",
+      "hidden": false,
+      "globalPercent": 48.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Buy the @item{FPV Drone}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "fpvman-1",
+            "text": "Open the @mechanic{black market} on the upstairs computer."
+          },
+          {
+            "id": "fpvman-2",
+            "text": "Buy the @item{FPV Drone} ($300) from the side column on the right."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HellNah",
+      "displayName": "Aw.. Hell Nah",
+      "description": "Take a hamster to bed.",
+      "hidden": true,
+      "globalPercent": 63.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Take a @enemy{hamster} to bed.",
+      "guide": {
+        "kind": "standard",
+        "context": "The hamster has an equal chance to die or to produce another hamster.",
+        "steps": [
+          {
+            "id": "hellnah-1",
+            "text": "Pick up a hamster and carry it upstairs in the family house."
+          },
+          {
+            "id": "hellnah-2",
+            "text": "Interact with the @item{bed} while holding it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_StopSigns",
+      "displayName": "STOP THAT!",
+      "description": "Attach a Hamster to all 3 stop signs",
+      "hidden": false,
+      "globalPercent": 49.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "unverified",
+      "summary": "Put a @enemy{hamster} on each of the @item{3 stop signs}.",
+      "guide": {
+        "kind": "standard",
+        "context": "This also opens the arena hatch inside the house.",
+        "steps": [
+          {
+            "id": "stopsigns-1",
+            "text": "Stand at the family house facing @loc{Hamster Man's hideout}."
+          },
+          {
+            "id": "stopsigns-2",
+            "text": "Sign 1: carry a hamster four fifths of the way to the hideout, bear right, and attach it to the stop sign."
+          },
+          {
+            "id": "stopsigns-3",
+            "text": "Sign 2: carry a hamster just past halfway, then go very far right, almost as far as the hideout is away. Attach it."
+          },
+          {
+            "id": "stopsigns-4",
+            "text": "Sign 3: walk behind the house and far to the right, then attach a hamster there."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Night1",
+      "displayName": "They Come At Night",
+      "description": "Survive your first night",
+      "hidden": false,
+      "globalPercent": 33.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Survive your first @mechanic{night}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Hamsters attack your machines and buildings at night.",
+        "steps": [
+          {
+            "id": "night1-1",
+            "text": "Keep playing until night comes, then stay until daytime returns."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Night10",
+      "displayName": "Night Owl",
+      "description": "Survive 10 Nights",
+      "hidden": false,
+      "globalPercent": 16.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "2 h",
+      "estMinutes": 150,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Night1"
+      ],
+      "summary": "Survive @item{10 nights}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "night10-1",
+            "text": "Keep playing on the same save until you have survived 10 nights."
+          },
+          {
+            "id": "night10-2",
+            "text": "Place @item{turrets} before dark so they defend your setup through the night."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Night25",
+      "displayName": "Sleep Is For The Weak",
+      "description": "Survive 25 Nights",
+      "hidden": false,
+      "globalPercent": 7.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "4 h",
+      "estMinutes": 240,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Night10"
+      ],
+      "summary": "Survive @item{25 nights}.",
+      "guide": {
+        "kind": "standard",
+        "context": "After 20 nights you can pay $100,000 to turn nights off. Leave them on, or switch them back on during daytime, until this unlocks.",
+        "steps": [
+          {
+            "id": "night25-1",
+            "text": "Keep nights turned on and survive until the total reaches 25."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Untouchable",
+      "displayName": "Not My Machines!",
+      "description": "Survive a night without losing a single machine",
+      "hidden": false,
+      "globalPercent": 22.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Get through one night with every machine still intact.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "untouchable-1",
+            "text": "Before dark, ring your machines with @item{turrets}, or buy a @item{Scare Hamster} ($100), which protects a large radius around itself."
+          },
+          {
+            "id": "untouchable-2",
+            "text": "Stay through the night and stop hamsters from breaking any machine."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Money10K",
+      "displayName": "Hamster Tycoon",
+      "description": "Hold $10,000 at once",
+      "hidden": false,
+      "globalPercent": 12.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Hold @item{$10,000} at once.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "money10k-1",
+            "text": "Earn from the meat grinder, torture devices, or burgers and pies sold on shelves."
+          },
+          {
+            "id": "money10k-2",
+            "text": "Save until your balance reaches $10,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Money100K",
+      "displayName": "Blood Money",
+      "description": "Hold $100,000 at once",
+      "hidden": false,
+      "globalPercent": 6.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "3 h",
+      "estMinutes": 180,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Money10K"
+      ],
+      "summary": "Hold @item{$100,000} at once.",
+      "guide": {
+        "kind": "standard",
+        "context": "Get this before paying $100,000 to turn nights off.",
+        "steps": [
+          {
+            "id": "money100k-1",
+            "text": "Build several burger or pie lines so money keeps coming in."
+          },
+          {
+            "id": "money100k-2",
+            "text": "Stop spending until your balance reaches $100,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Breeder",
+      "displayName": "The Circle of Life",
+      "description": "Collect your first baby hamster",
+      "hidden": false,
+      "globalPercent": 19.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Collect your first baby @enemy{hamster}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "breeder-1",
+            "text": "Buy a @item{Breeding Pen} ($100) and place it."
+          },
+          {
+            "id": "breeder-2",
+            "text": "Put 2 hamsters in the pen."
+          },
+          {
+            "id": "breeder-3",
+            "text": "Collect the first baby."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Twins",
+      "displayName": "Double Trouble",
+      "description": "Get twins from a single birth",
+      "hidden": false,
+      "globalPercent": 2.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Breeder"
+      ],
+      "summary": "Get twins from a single birth.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "twins-1",
+            "text": "Breed pairs in @item{Breeding Pens} until one birth gives 2 babies."
+          },
+          {
+            "id": "twins-2",
+            "text": "Use parents with high @mechanic{FRT} (fertility), which makes twins more likely."
+          },
+          {
+            "id": "twins-3",
+            "text": "If you find a hamster with the @mechanic{Twins} trait, breed it. It always produces 2 babies."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Scientist",
+      "displayName": "For Science",
+      "description": "Analyze a hamster's DNA",
+      "hidden": false,
+      "globalPercent": 9.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Analyze a @enemy{hamster}'s DNA.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "scientist-1",
+            "text": "Buy the @item{Hamster Analyzer} ($1,000) from the automation section of the @mechanic{black market}."
+          },
+          {
+            "id": "scientist-2",
+            "text": "Place it and put a hamster inside."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Geneticist",
+      "displayName": "Playing God",
+      "description": "Discover every hamster trait",
+      "hidden": false,
+      "globalPercent": 1.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "6 h",
+      "estMinutes": 360,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_Scientist"
+      ],
+      "summary": "Discover every hamster trait.",
+      "guide": {
+        "kind": "standard",
+        "context": "Rabies makes new traits far more likely in babies. Lobotomies cure Depression, so analyze a depressed hamster before using one on it.",
+        "steps": [
+          {
+            "id": "geneticist-1",
+            "text": "Buy the @item{Hamster Analyzer}. A new trait shows as @mechanic{Unknown} until you analyze a hamster that has it. The analyzer consumes the hamster."
+          },
+          {
+            "id": "geneticist-2",
+            "text": "Buy @item{Gene Manipulation} ($1,000) from the side column. It lets you open the @item{Genetics log} on the nightstand and track your traits."
+          },
+          {
+            "id": "geneticist-3",
+            "text": "Find Rabies, Runty, Juicy, Cannibal, Nocturnal, Dense Bones, Twins and Depression by catching and breeding many hamsters. Breed an unknown one first if you want to keep its trait."
+          },
+          {
+            "id": "geneticist-4",
+            "text": "Find the @item{Lobotomy} blueprint hidden on the map, buy the machine, and put a hamster in it to cause Down Syndrome. Analyze that hamster. The trait can also appear naturally or from breeding siblings."
+          },
+          {
+            "id": "geneticist-5",
+            "text": "For Immune, breed a rabid hamster and keep a rabid baby. Breed that baby, and repeat through 25 rabid generations. It can arrive sooner."
+          },
+          {
+            "id": "geneticist-6",
+            "text": "Analyze the first Immune hamster."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Gladiator",
+      "displayName": "Are You Not Entertained?",
+      "description": "Win your first arena battle",
+      "hidden": false,
+      "globalPercent": 16.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_StopSigns"
+      ],
+      "summary": "Win your first arena battle.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do not go down just before night. You can get stuck in the arena when night starts.",
+        "steps": [
+          {
+            "id": "gladiator-1",
+            "text": "Attach hamsters to all 3 stop signs to open the arena."
+          },
+          {
+            "id": "gladiator-2",
+            "text": "Find the floor corner beside the couch at the foot of the stairs, look down there and press @mechanic{F}."
+          },
+          {
+            "id": "gladiator-3",
+            "text": "Take a hamster down, check it with the @item{Hamster Analyzer}, enter it and win the fight."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Gambler",
+      "displayName": "(800) 697-3738",
+      "description": "Win a bet on a hamster race",
+      "hidden": false,
+      "globalPercent": 20.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Win a bet on a hamster race.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "gambler-1",
+            "text": "Go to the @item{gambling machine} on the upper floor and pick a racer to back."
+          },
+          {
+            "id": "gambler-2",
+            "text": "Bet again until your hamster wins. A win doubles the money."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Burger",
+      "displayName": "Hamburger? Hamsterburger.",
+      "description": "Cook your first Hamster Burger",
+      "hidden": false,
+      "globalPercent": 12.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "40 min",
+      "estMinutes": 40,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Cook your first @item{Hamster Burger}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Automation parts unlock through kills. A locked shop item shows the number needed.",
+        "steps": [
+          {
+            "id": "burger-1",
+            "text": "Buy an @item{Industrial Skinner}, @item{Grinder}, @item{Cooker}, @item{Combiner}, @item{Automation Tubes} and 2 @item{Plunger Turrets}."
+          },
+          {
+            "id": "burger-2",
+            "text": "Run one plunger turret into the skinner to make skin."
+          },
+          {
+            "id": "burger-3",
+            "text": "Run the other into the grinder, then the cooker, to make cooked meat."
+          },
+          {
+            "id": "burger-4",
+            "text": "Connect the skinner and cooker to the combiner, and the combiner to a @item{Shelf}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Baker",
+      "displayName": "The Worst Pies In London",
+      "description": "Produce 50 Hamster Pies",
+      "hidden": false,
+      "globalPercent": 7.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Produce @item{50 Hamster Pies}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "baker-1",
+            "text": "Buy a @item{Breeding Pen} or @item{Plunger Turret} for each of 2 supply lines, plus an @item{Industrial Juicer}, @item{Grinder}, @item{Cooker}, @item{Combiner}, @item{Shelf} and @item{Automation Tubes}."
+          },
+          {
+            "id": "baker-2",
+            "text": "With tubes, run one supply into the juicer to make juice."
+          },
+          {
+            "id": "baker-3",
+            "text": "Run the other supply into the grinder, then the cooker, to make cooked meat."
+          },
+          {
+            "id": "baker-4",
+            "text": "Connect the juicer and cooker to the combiner, and the combiner to the shelf."
+          },
+          {
+            "id": "baker-5",
+            "text": "Leave the line running until 50 pies are made."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Industrialist",
+      "displayName": "Industrial Revolution",
+      "description": "Have 20 machines placed at once",
+      "hidden": false,
+      "globalPercent": 22.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Have @item{20 machines} placed at once.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "industrialist-1",
+            "text": "Buy and place machines until 20 are standing at the same time."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FullyAutomated",
+      "displayName": "The Factory Must Grow",
+      "description": "Have 10 Auto Interactors running at once",
+      "hidden": false,
+      "globalPercent": 9.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Keep @item{10 Auto Interactors} working at the same time.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "fullyautomated-1",
+            "text": "From the @mechanic{black market}, buy 10 machines, 10 @item{Auto Interactors} ($50 each), @item{Plunger Turrets} and @item{Automation Tubes}."
+          },
+          {
+            "id": "fullyautomated-2",
+            "text": "Attach one Auto Interactor to each machine."
+          },
+          {
+            "id": "fullyautomated-3",
+            "text": "Connect the plunger turrets to the machines with tubes so all 10 work together."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_Yeet",
+      "displayName": "YEET",
+      "description": "Kill a hamster by throwing it",
+      "hidden": false,
+      "globalPercent": 18.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "3 min",
+      "estMinutes": 3,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Kill a @enemy{hamster} by throwing it.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "yeet-1",
+            "text": "Pick up a hamster."
+          },
+          {
+            "id": "yeet-2",
+            "text": "Hold @mechanic{left mouse button} to charge the throw, then release it at a surface. Repeat until the hamster dies."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_Trauma",
+    "ACH_Grind",
+    "ACH_Hacker",
+    "ACH_Kill10",
+    "ACH_Kill20",
+    "ACH_Kill50",
+    "ACH_HellNah",
+    "ACH_Yeet",
+    "ACH_Gambler",
+    "ACH_Night1",
+    "ACH_FPVMan",
+    "ACH_Explorer",
+    "ACH_Cameras",
+    "ACH_Breeder",
+    "ACH_StopSigns",
+    "ACH_Gladiator",
+    "ACH_Kill250",
+    "ACH_BeatGame",
+    "ACH_Industrialist",
+    "ACH_FullyAutomated",
+    "ACH_Untouchable",
+    "ACH_Burger",
+    "ACH_Scientist",
+    "ACH_Kill1000",
+    "ACH_Money10K",
+    "ACH_Night10",
+    "ACH_Twins",
+    "ACH_ArenaBoss",
+    "ACH_Baker",
+    "ACH_Kill5000",
+    "ACH_Money100K",
+    "ACH_Night25",
+    "ACH_Geneticist"
+  ]
+}

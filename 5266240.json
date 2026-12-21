@@ -1,0 +1,988 @@
+{
+  "game": {
+    "appid": 5266240,
+    "slug": "potato-please",
+    "title": "Potato Please",
+    "version": "1.0",
+    "lastPatchChecked": "2026-12-17",
+    "estTotalHours": 6,
+    "difficultyRating": 3,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-12-21"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Warm-up shift",
+      "description": "Peel your first potato and finish the warm-up. Before answering any letter from Pavel, decide whether you want the loyal-son ending: it needs loyal replies for the whole game.",
+      "achievementRefs": [
+        "ACH_FIRST_CUT",
+        "ACH_WARMED_UP"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Early shift",
+      "description": "Peel by hand, feed the puppy, send potatoes to the village, take a full smoke break and walk past the perimeter. Make manual saves as you go.",
+      "achievementRefs": [
+        "ACH_PEEL_1000",
+        "ACH_MANUAL_500",
+        "ACH_HEART_OF_GOLD",
+        "ACH_GOOD_BOY",
+        "ACH_ONE_LAST_PUFF",
+        "ACH_NO_ESCAPE"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Automate the line",
+      "description": "Buy the machines, ride the cableway, push your rank and counts up, and watch for the onion crate.",
+      "achievementRefs": [
+        "ACH_PEEL_10000",
+        "ACH_FIRST_AUTOMATION",
+        "ACH_MANUAL_1000",
+        "ACH_EMPLOYEE_MONTH",
+        "ACH_FULLY_AUTOMATED",
+        "ACH_CABLEWAY_RIDE",
+        "ACH_NO_BLINK"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Quota and endings",
+      "description": "Finish the pile, find the key and save at the levers. Pull all three levers from that save.",
+      "achievementRefs": [
+        "ACH_QUOTA_COMPLETE",
+        "ACH_ENDING_MOTHERLAND",
+        "ACH_ENDING_TRAITOR",
+        "ACH_ENDING_LAST_HARVEST",
+        "ACH_ALL_ENDINGS",
+        "ACH_OWN_EXECUTIONER"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Co-op",
+      "description": "Start a co-op shift with a friend for the three two-player achievements.",
+      "achievementRefs": [
+        "ACH_FIRST_COOP",
+        "ACH_SALUTE",
+        "ACH_FRIENDLY_FIRE"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_FIRST_CUT",
+      "displayName": "First Cut",
+      "description": "Peel your first potato.",
+      "hidden": false,
+      "globalPercent": 98.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 min",
+      "estMinutes": 1,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Peel your first potato.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Pick up a potato, put it on the workbench and peel it with the knife."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_WARMED_UP",
+      "displayName": "Warmed Up",
+      "description": "Finish the warm-up shift.",
+      "hidden": false,
+      "globalPercent": 94.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FIRST_CUT"
+      ],
+      "summary": "Finish the warm-up shift.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Peel the warm-up potatoes and drop them in the water until the real quota starts."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_PEEL_1000",
+      "displayName": "A Thousand Peels",
+      "description": "Peel 1,000 potatoes, by hand or by machine.",
+      "hidden": false,
+      "globalPercent": 79.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Get your total to 1,000 peeled potatoes, counting machine work too.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep working. Hand-peeled and machine-peeled potatoes both count."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_PEEL_10000",
+      "displayName": "Ten Thousand",
+      "description": "Peel 10,000 potatoes.",
+      "hidden": false,
+      "globalPercent": 74.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_PEEL_1000"
+      ],
+      "summary": "Peel 10,000 potatoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Hand and machine peeling count together.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy @mechanic{peeling machines} and keep them fed until you reach the total."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FIRST_AUTOMATION",
+      "displayName": "Industrial Revolution",
+      "description": "Let the machines do the peeling.",
+      "hidden": false,
+      "globalPercent": 77.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Have a machine peel a potato.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Get a @mechanic{peeling machine} from the shop."
+          },
+          {
+            "id": "s2",
+            "text": "Put potatoes into the machine and wait for it to peel the first one."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MANUAL_500",
+      "displayName": "Old School",
+      "description": "Peel 500 potatoes by hand. No machines needed.",
+      "hidden": false,
+      "globalPercent": 40.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "1 h",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Peel 500 potatoes by hand.",
+      "guide": {
+        "kind": "standard",
+        "context": "Potatoes peeled by machines do not count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Peel potatoes yourself until the total is reached. Holding @mechanic{Space} to peel and the @mechanic{Muscle Memory} skill both work."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MANUAL_1000",
+      "displayName": "These Hands Were Made for Peeling",
+      "description": "Peel 1,000 potatoes by hand.",
+      "hidden": false,
+      "globalPercent": 15.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "2 h",
+      "estMinutes": 90,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_MANUAL_500"
+      ],
+      "summary": "Peel 1,000 potatoes by hand.",
+      "guide": {
+        "kind": "standard",
+        "context": "Potatoes peeled by machines do not count.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep peeling yourself after you reach 500. Holding @mechanic{Space} to peel and the @mechanic{Muscle Memory} skill both work."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HEART_OF_GOLD",
+      "displayName": "A Heart of Gold",
+      "description": "Even the smallest act of kindness matters.",
+      "hidden": false,
+      "globalPercent": 63.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Send potatoes to the people of Varenka.",
+      "guide": {
+        "kind": "standard",
+        "context": "You only need to send one crate. The villagers ask early in the shift. @warn{Make a manual save when the crate appears}, and reload it if you miss your chance.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Find the villagers' crate behind the potato pile, near the crane."
+          },
+          {
+            "id": "s2",
+            "text": "Put loose potatoes into the crate.",
+            "note": "Do not use a filled sack."
+          },
+          {
+            "id": "s3",
+            "text": "Hold @mechanic{E} on the note on the crate to send it.",
+            "note": "Fill the crate first. Holding E on an empty crate sends it empty."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_CABLEWAY_RIDE",
+      "displayName": "Unauthorized Passenger",
+      "description": "This is not an approved transport method.",
+      "hidden": true,
+      "globalPercent": 9.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FIRST_AUTOMATION"
+      ],
+      "summary": "Ride the cableway at least 3 meters while hanging on to a potato sack.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Do not jump onto the sack or stand on it.}",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy the @mechanic{Sack Cableway} upgrade."
+          },
+          {
+            "id": "s2",
+            "text": "Pack potatoes into a sack and leave it at the cableway station's loading spot."
+          },
+          {
+            "id": "s3",
+            "text": "Once the hook picks up the sack, get close before it rises and aim at the underside.",
+            "note": "You can also wait by the logs further along the line and line up with the sack as it comes."
+          },
+          {
+            "id": "s4",
+            "text": "Hold @mechanic{E} and ride for at least 3 meters.",
+            "note": "Hold the button; a tap is not enough. On Steam Deck, hold X."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ENDING_MOTHERLAND",
+      "displayName": "For the Motherland",
+      "description": "Your loyalty has been noted.",
+      "hidden": true,
+      "globalPercent": 42.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_QUOTA_COMPLETE"
+      ],
+      "summary": "Send the train to the Northern Front.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "After the quota, find the potato with the @item{key}, pick it up by hand and open the @loc{iron door}."
+          },
+          {
+            "id": "s2",
+            "text": "Save manually inside the cab, with all the levers still unused.",
+            "kind": "tip"
+          },
+          {
+            "id": "s3",
+            "text": "Pull the @mechanic{Northern Front} lever."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ENDING_TRAITOR",
+      "displayName": "Traitor",
+      "description": "Your service has been terminated.",
+      "hidden": true,
+      "globalPercent": 46.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_QUOTA_COMPLETE"
+      ],
+      "summary": "Send the train to the Western Industry.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Load your save at the train levers."
+          },
+          {
+            "id": "s2",
+            "text": "Pull the @mechanic{Western Industry} lever."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ENDING_LAST_HARVEST",
+      "displayName": "The Last Harvest",
+      "description": "Every harvest must end.",
+      "hidden": true,
+      "globalPercent": 38.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_QUOTA_COMPLETE"
+      ],
+      "summary": "Send the train to Varenka.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Load your save at the train levers."
+          },
+          {
+            "id": "s2",
+            "text": "Pull the @mechanic{Varenka} lever."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_OWN_EXECUTIONER",
+      "displayName": "Your Own Executioner",
+      "description": "You taught him well.",
+      "hidden": true,
+      "globalPercent": 18.1,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_QUOTA_COMPLETE"
+      ],
+      "lockoutStage": 4,
+      "summary": "Choose the Varenka line at the end while your son Pavel still sides with the state.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Start this from the first letter. Your replies over the whole shift decide Pavel's side, and it cannot be fixed at the levers.} A Resistance reply pushes Pavel toward the Resistance and a Ministry reply pulls him back. Make a manual save before each letter, and keep money ready: the textbooks cost 100 coins.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Answer Pavel's first letters: choose @mechanic{Send} for the allowance, the option to @mechanic{stay out of it} about the bully, @mechanic{Send} for the fine and @mechanic{Read the text} for the speech."
+          },
+          {
+            "id": "s2",
+            "text": "Answer the next ones: @mechanic{Send} for the medicine, @mechanic{Tell what you saw} about the leaflet and @mechanic{Hand it in} about the knife."
+          },
+          {
+            "id": "s3",
+            "text": "Answer the last ones: @mechanic{Send} for the textbooks, then @mechanic{The law comes before family}. When the principal (the Director's Questions letter) asks, pick @mechanic{Tell him what you know}."
+          },
+          {
+            "id": "s4",
+            "text": "Hide any Resistance messages hidden in potatoes. Hand in one at the very most, and never report Varenka's villagers.",
+            "kind": "warning"
+          },
+          {
+            "id": "s5",
+            "text": "Keep the Resistance's poison away from the carrots.",
+            "note": "Using it on the cucumbers, or throwing it out, is safe.",
+            "kind": "warning"
+          },
+          {
+            "id": "s6",
+            "text": "Check that Pavel's last letter mentions a school near the capital and the last Resistance note does not say your son is with them."
+          },
+          {
+            "id": "s7",
+            "text": "Finish the quota, make a manual save in the train cab, then pull the @mechanic{Varenka} lever."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ALL_ENDINGS",
+      "displayName": "Every Path Has a Price",
+      "description": "There is no perfect ending.",
+      "hidden": true,
+      "globalPercent": 25.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "15 min",
+      "estMinutes": 5,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_ENDING_MOTHERLAND",
+        "ACH_ENDING_TRAITOR",
+        "ACH_ENDING_LAST_HARVEST"
+      ],
+      "summary": "See all three train endings.",
+      "guide": {
+        "kind": "standard",
+        "context": "A finished save can replay the ending.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Load your save at the levers after each ending and pull a lever you have not used yet."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_GOOD_BOY",
+      "displayName": "Good Boy",
+      "description": "A little kindness goes a long way.",
+      "hidden": false,
+      "globalPercent": 83.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Feed the puppy.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "A message tells you something is whimpering outside. The puppy waits to the left of the door."
+          },
+          {
+            "id": "s2",
+            "text": "Buy @item{dog food} at the @loc{Upgrade Terminal}, under the @mechanic{Character} tab."
+          },
+          {
+            "id": "s3",
+            "text": "Press @mechanic{E} on the food bowl to feed the puppy.",
+            "note": "If the bowl does nothing, aim at the puppy and press E."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_QUOTA_COMPLETE",
+      "displayName": "The Quota",
+      "description": "Peel every last potato.",
+      "hidden": false,
+      "globalPercent": 70.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_PEEL_10000"
+      ],
+      "summary": "Peel the whole potato pile.",
+      "guide": {
+        "kind": "standard",
+        "context": "The quota is 60,000 potatoes. @warn{During the snowstorm, wait for the thaw objective to appear before you thaw any potatoes.} Thawing early can leave it stuck until you start a new game.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep the line running and peel until the last potato is done."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FULLY_AUTOMATED",
+      "displayName": "Fully Automated",
+      "description": "Let the machines handle the heavy lifting.",
+      "hidden": false,
+      "globalPercent": 70.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FIRST_AUTOMATION"
+      ],
+      "summary": "Set up a potato line that runs without you.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy each automation upgrade as the story offers it. The line needs the @mechanic{Claw Crane} and @mechanic{cableway} too."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NO_ESCAPE",
+      "displayName": "No Escape",
+      "description": "Your shift isn't over yet.",
+      "hidden": false,
+      "globalPercent": 19.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Walk past the outer perimeter during your shift.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do this before you finish the potato quota. If you already finished it, you can try on the finished save: pick @mechanic{Continue Playing}. When few potatoes are left, use the @item{State telephone} to have more delivered.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Head away from the warehouse, past the potatoes and up across the snow."
+          },
+          {
+            "id": "s2",
+            "text": "Ignore the loudspeaker warnings and keep walking until the achievement unlocks."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_ONE_LAST_PUFF",
+      "displayName": "One Last Puff",
+      "description": "Take a moment to clear your lungs.",
+      "hidden": false,
+      "globalPercent": 87.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "2 min",
+      "estMinutes": 2,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Smoke a whole cigarette during a smoke break.",
+      "guide": {
+        "kind": "standard",
+        "context": "Finish one the first time you get the chance. A later skill removes the need to smoke, and smoke breaks stop after the ending.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "When your character wants a smoke, take the break and let the cigarette finish."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_EMPLOYEE_MONTH",
+      "displayName": "Employee of the Month",
+      "description": "Your dedication has been recognized.",
+      "hidden": false,
+      "globalPercent": 70.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "across playthrough",
+      "estMinutes": 0,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_WARMED_UP"
+      ],
+      "summary": "Reach rank 21.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep working and buying upgrades. You reach the top rank during a normal playthrough."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NO_BLINK",
+      "displayName": "Not a Single Tear",
+      "description": "Peel an onion without blinking.",
+      "hidden": false,
+      "globalPercent": 2.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_PEEL_10000"
+      ],
+      "summary": "Peel an onion without blinking.",
+      "guide": {
+        "kind": "standard",
+        "context": "A crate of onions appears on your table after about 15,000 peeled potatoes.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Grab an onion from the crate."
+          },
+          {
+            "id": "s2",
+            "text": "Peel the whole onion by hand before your character blinks.",
+            "note": "Do not use Space to auto-peel: the blink comes before it finishes."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FIRST_COOP",
+      "displayName": "Comrades",
+      "description": "Join your first co-op session.",
+      "hidden": false,
+      "globalPercent": 1.5,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [],
+      "summary": "Join a co-op session.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Choose @mechanic{Co-op} on the main menu, invite a friend and begin a shift."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_SALUTE",
+      "displayName": "o7",
+      "description": "Glory to the Ministry.",
+      "hidden": false,
+      "globalPercent": 0.3,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "2 min",
+      "estMinutes": 2,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FIRST_COOP"
+      ],
+      "summary": "Use the Salute emote during a co-op shift.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Hold @mechanic{B} and pick @mechanic{Salute}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_FRIENDLY_FIRE",
+      "displayName": "Workplace Accident",
+      "description": "An unfortunate loss of manpower.",
+      "hidden": true,
+      "globalPercent": 0.3,
+      "flags": {
+        "missable": false,
+        "online": true,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_FIRST_COOP"
+      ],
+      "summary": "Cause the death of your co-op teammate with a grenade blast.",
+      "guide": {
+        "kind": "standard",
+        "context": "Only the player who uncovers the @item{grenade} gets the achievement. Swap roles so your partner can earn it too. If it does not unlock for the joining player, swap who hosts.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Ask your partner to stand close to the potato pile."
+          },
+          {
+            "id": "s2",
+            "text": "Disturb a @item{grenade} in the pile and get clear. It explodes a couple of seconds later.",
+            "note": "If it does not unlock, try again with both players and the grenade at ground level."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_FIRST_CUT",
+    "ACH_WARMED_UP",
+    "ACH_ONE_LAST_PUFF",
+    "ACH_HEART_OF_GOLD",
+    "ACH_GOOD_BOY",
+    "ACH_NO_ESCAPE",
+    "ACH_MANUAL_500",
+    "ACH_FIRST_AUTOMATION",
+    "ACH_PEEL_1000",
+    "ACH_MANUAL_1000",
+    "ACH_FULLY_AUTOMATED",
+    "ACH_CABLEWAY_RIDE",
+    "ACH_PEEL_10000",
+    "ACH_EMPLOYEE_MONTH",
+    "ACH_NO_BLINK",
+    "ACH_QUOTA_COMPLETE",
+    "ACH_OWN_EXECUTIONER",
+    "ACH_ENDING_MOTHERLAND",
+    "ACH_ENDING_TRAITOR",
+    "ACH_ENDING_LAST_HARVEST",
+    "ACH_ALL_ENDINGS",
+    "ACH_FIRST_COOP",
+    "ACH_SALUTE",
+    "ACH_FRIENDLY_FIRE"
+  ]
+}

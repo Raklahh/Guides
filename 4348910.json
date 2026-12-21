@@ -1,0 +1,896 @@
+{
+  "game": {
+    "appid": 4348910,
+    "slug": "probably-stolen-cyberpunk-shopkeeper-sim",
+    "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "version": "1.0",
+    "lastPatchChecked": "2026-12-17",
+    "estTotalHours": 40,
+    "difficultyRating": 6,
+    "minPlaythroughs": 2,
+    "createdAt": "2026-12-21"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Tutorial, starts and quick unlocks",
+      "description": "Start one run with the Rat Wrangler start and finish the tutorial. Use the labeler on any item. Start the Rock Bottom run later, since that start must be chosen at the beginning.",
+      "achievementRefs": [
+        "ACH_RATS",
+        "ACH_TUTORIAL",
+        "ACH_LOWER_LEVELS_SPECIAL"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Build the shop",
+      "description": "Buy the business permit and appraisal certificate, shoot Augs, report criminals, and grow wealth and machines.",
+      "achievementRefs": [
+        "ACH_AUTHORIZED",
+        "ACH_MASTER_APPRAISER",
+        "ACH_INDUSTRIOUS",
+        "ACH_SETTLED",
+        "ACH_MODEL_CITIZEN",
+        "ACH_AUG_HUNTER"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Reputation, production and the deed",
+      "description": "Max one faction, scratch tickets, make Lab Pure product, grow a Huge Nutrifruit, then buy the store and use its upgrades.",
+      "achievementRefs": [
+        "ACH_PERFECT_MEDIATOR",
+        "ACH_LUCKY",
+        "ACH_LAB_PURE",
+        "ACH_HUGE_NUTRIFRUIT",
+        "ACH_BUYOUT",
+        "ACH_SHINY",
+        "ACH_OVERLOAD"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Restricted wins and late wealth",
+      "description": "Buy the deed before day 50 and win without selling stolen or contraband items. Reach 100,000 wealth.",
+      "achievementRefs": [
+        "ACH_PRODIGIOUS",
+        "ACH_HONEST_MERCHANT",
+        "ACH_RICH"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Rock Bottom runs",
+      "description": "Start from Rock Bottom, first on any difficulty, ideally on Thin Margins or Red Ink to cover both achievements at once.",
+      "achievementRefs": [
+        "ACH_RAG_TO_RICHES",
+        "ACH_NOTHING_TO_RICHES"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "ACH_TUTORIAL",
+      "displayName": "First Steps",
+      "description": "Complete the tutorial.",
+      "hidden": false,
+      "globalPercent": 65.3,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "lockoutStage": 1,
+      "summary": "Finish the tutorial that the Mentor gives you.",
+      "guide": {
+        "kind": "standard",
+        "context": "Starting a run with Skip Intro skips the tutorial; start a new game without it to get this.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new game without choosing Skip Intro, then finish the tutorial the @npc{Mentor} gives you."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_BUYOUT",
+      "displayName": "Keys to the Kingdom",
+      "description": "Own the deed to the store.",
+      "hidden": false,
+      "globalPercent": 41.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "10 hr",
+      "estMinutes": 600,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Own the store deed, either by buying it outright or by paying off the loan shark's installments.",
+      "guide": {
+        "kind": "standard",
+        "context": "The property price shows on the status screen and the calendar. It rises a little each day up to a cap, so buying sooner costs less. Paying off installments takes much longer than saving for a cash buyout.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Save up credits for the current property price."
+          },
+          {
+            "id": "s2",
+            "text": "When you pay rent, pay the full property price to buy the store, or pay every installment if the loan shark bought it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HONEST_MERCHANT",
+      "displayName": "Clean Hands",
+      "description": "Win the game without selling a stolen or contraband item.",
+      "hidden": false,
+      "globalPercent": 6.6,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "10 hr",
+      "estMinutes": 600,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "lockoutStage": 4,
+      "summary": "Win the game, which means owning the store deed, without ever selling a stolen or contraband item.",
+      "guide": {
+        "kind": "standard",
+        "context": "Buying stolen or contraband items for your own use is fine. So is trading Dream Dust at the Underground Exchange. Any sale of a stolen or contraband item ends this for the run, and only a new run gets it back. Contraband never becomes legal, but stolen goods whose heat reaches 0 stop counting as stolen.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new run and sell only legal goods, such as caffeine pills and Nomore Injectors."
+          },
+          {
+            "id": "s2",
+            "text": "Check every item before you sell it over the counter, in a vending machine, in a trade or in a hand-over request."
+          },
+          {
+            "id": "s3",
+            "text": "Buy the store deed to win."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_AUTHORIZED",
+      "displayName": "Authorized",
+      "description": "Own the business permit.",
+      "hidden": false,
+      "globalPercent": 58.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "2 hr",
+      "estMinutes": 120,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Buy the business permit.",
+      "guide": {
+        "kind": "standard",
+        "context": "The permit costs 500 on Price Gouge, 1,500 on Mark Up, 2,000 on Thin Margins and 3,000 on Red Ink.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep enough credits ready for the official who sells the permit. He first comes on day 38 and returns every Wednesday until you buy it."
+          },
+          {
+            "id": "s2",
+            "text": "Buy the permit from him."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RATS",
+      "displayName": "We Have Rats!",
+      "description": "Start the game with the hidden scenario.",
+      "hidden": false,
+      "globalPercent": 13.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Begin a new run using the hidden Rat Wrangler scenario.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Rat Wrangler start is marked Advanced Start. You do not need to breed rats or win.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Select New Game in the main menu, choose Rat Wrangler on the Specialization screen and begin the run."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RAG_TO_RICHES",
+      "displayName": "From Nothing",
+      "description": "Win the game starting from Rock Bottom.",
+      "hidden": false,
+      "globalPercent": 8.0,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "12 hr",
+      "estMinutes": 720,
+      "stage": 5,
+      "confidence": "verified",
+      "lockoutStage": 5,
+      "summary": "Win the game, which means owning the store deed, after starting the run with the Rock Bottom start.",
+      "guide": {
+        "kind": "standard",
+        "context": "Rock Bottom is an Extreme Challenge Mode start with no items. It must be chosen when the run begins. Any difficulty works, and the next achievement can be earned in the same run.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new game with the Rock Bottom start."
+          },
+          {
+            "id": "s2",
+            "text": "Save enough credits for the property price, then buy the store deed."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_NOTHING_TO_RICHES",
+      "displayName": "From Nothing, the Hard Way",
+      "description": "Win the game starting from Rock Bottom on hard mode.",
+      "hidden": false,
+      "globalPercent": 6.8,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "20 hr",
+      "estMinutes": 1200,
+      "stage": 5,
+      "confidence": "verified",
+      "lockoutStage": 5,
+      "summary": "Win the game, which means owning the store deed, after starting the run with the Rock Bottom start on Thin Margins or Red Ink.",
+      "guide": {
+        "kind": "standard",
+        "context": "The first two weeks are the hardest part. Thin Margins has no retail markup, so a sale only profits with a modifier such as wholesale buying, buying in a surplus, selling in a shortage, negotiating or perfume. Rent rises 10% each week and there is no rent extension in week one.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Pick the Rock Bottom start and set the difficulty to Thin Margins or Red Ink. For a stronger opening, take Short Sleeper, Aug Menace and Model Citizen, or choose +150 credits with Monday food stamps."
+          },
+          {
+            "id": "s2",
+            "text": "Earn early money by scavenging at night, shooting Augs and reporting wanted criminals. Do not pay for power until a machine needs it."
+          },
+          {
+            "id": "s3",
+            "text": "Buy and upgrade the appraisal certificate as soon as it appears, and add money-making machines such as a fridge, furnaces and a water purifier."
+          },
+          {
+            "id": "s4",
+            "text": "Save for the deed, which costs 24,000 on Thin Margins, and buy it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_PERFECT_MEDIATOR",
+      "displayName": "Diplomatic",
+      "description": "Reach maximum reputation with any faction.",
+      "hidden": false,
+      "globalPercent": 37.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "8 hr",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Reach 200 reputation, the maximum, with any one faction.",
+      "guide": {
+        "kind": "standard",
+        "context": "Every sale and purchase raises reputation with that buyer's faction. Selling for less or buying for more gives a bigger rise. Shooting Augs raises every faction, and reporting a criminal raises Security. The Diplomatic perk adds 33% to trade reputation, Well Connected gives +15 with every faction, and Price Gouge difficulty raises gains 1.5 times. Open the feedback box on the shop door to see your standings.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Pick one faction and trade with its customers often."
+          },
+          {
+            "id": "s2",
+            "text": "Sell cheap and buy dear when you can afford it, and shoot Augs for extra reputation."
+          },
+          {
+            "id": "s3",
+            "text": "If you reach 200 with an Alarm Transmitter Module, the achievement may only unlock on your next reputation change, such as shooting an Aug."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_LUCKY",
+      "displayName": "Jackpot",
+      "description": "Win the jackpot on a scratcher ticket.",
+      "hidden": false,
+      "globalPercent": 26.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "3 hr",
+      "estMinutes": 180,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Win 350 credits on one scratcher ticket by uncovering three Nutrifruit symbols.",
+      "guide": {
+        "kind": "standard",
+        "context": "Three matching symbols of any other kind pay only 75 credits and do not count. Luck boosts help: the Gambler's Coin (+5, given after scratching 10 tickets), Liquid Luck from @npc{Georgio} (+75 for 3 days) and the Lucky perk (+15).",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Get tickets from barter offers, scavengers, the Thursday lottery representative or Dumping Grounds, and buy Liquid Luck from @npc{Georgio} when he sells it."
+          },
+          {
+            "id": "s2",
+            "text": "Double-click a ticket, hold the left mouse button inside a panel and rub all three panels clean."
+          },
+          {
+            "id": "s3",
+            "text": "Keep scratching until all three symbols are Nutrifruit."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_SETTLED",
+      "displayName": "Comfortably Afloat",
+      "description": "Start a day with more than 10,000 credits in estimated total wealth.",
+      "hidden": false,
+      "globalPercent": 62.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 hr",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Begin a day with an Estimated Total Wealth above 10,000 credits.",
+      "guide": {
+        "kind": "standard",
+        "context": "Wealth adds up cash and the value of your goods and machines. The Status tab in the nightly summary shows the current total.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep trading until the Status tab reads over 10,000, then begin the next day."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_RICH",
+      "displayName": "Swimming in Credits",
+      "description": "Start a day with more than 100,000 credits in estimated total wealth.",
+      "hidden": false,
+      "globalPercent": 22.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "12 hr",
+      "estMinutes": 720,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_SETTLED"
+      ],
+      "summary": "Begin a day with an Estimated Total Wealth above 100,000 credits.",
+      "guide": {
+        "kind": "standard",
+        "context": "Wealth adds up cash and the value of your goods and machines. The Status tab in the nightly summary shows the current total.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep growing the shop until the Status tab reads over 100,000, then begin the next day."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_LAB_PURE",
+      "displayName": "Say My Name",
+      "description": "Produce a Lab Pure grade narcotic item.",
+      "hidden": false,
+      "globalPercent": 16.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "6 hr",
+      "estMinutes": 360,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Produce a narcotic at Lab Pure grade, 99% purity or higher, with the Chem Finisher.",
+      "guide": {
+        "kind": "standard",
+        "context": "Lab Pure needs four finisher modules, plus a fully dry batch that is at least 99% pure. The Chemist start comes with a Chem Finisher, and the Retired Chemist referral (a 1,000 network upgrade) adds a blender, heating plate, evaporator and scanner. Dream Dust is the easiest product. Pick acid and base bottles with the fewest impurities, and make big batches so small leftovers matter less. Keep the Composition Spectrometer on the container while you work.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Take the Retired Chemist referral for 1,000, which supplies a blender, a heating plate, an evaporator, a scanner and a Chem Finisher. The Chemist start gives a Chem Finisher only."
+          },
+          {
+            "id": "s2",
+            "text": "Buy Dream Caps from the Shady Farmer. From the Retired Chemist or Dr. Jackson buy Chem Modules (250 each), then fit four in the Chem Finisher."
+          },
+          {
+            "id": "s3",
+            "text": "Buy a Common Chemical Supplies pack for alcohol, acid and base, and Kotton Fabric and water filters from the Retired Chemist."
+          },
+          {
+            "id": "s4",
+            "text": "Blend Dream Caps. Stir the mush into alcohol a portion at a time, so the alcohol stays at 5 times the mush present. Warm it to 40–49°C until all the mush is gone."
+          },
+          {
+            "id": "s5",
+            "text": "Add acid or base matching the protein amount and wait until the protein reads 0. If over 0.5 mL of it remains, cancel it with 1 mL of the opposite one."
+          },
+          {
+            "id": "s6",
+            "text": "Pour the batch through Kotton Fabric, then a water filter."
+          },
+          {
+            "id": "s7",
+            "text": "Evaporate it until no more than 0.1 mL of water, alcohol and Lipobond remains, then finish it in the Chem Finisher."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_HUGE_NUTRIFRUIT",
+      "displayName": "Green Thumb",
+      "description": "Produce a Huge Nutrifruit from the Hydroponic.",
+      "hidden": false,
+      "globalPercent": 10.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "4 hr",
+      "estMinutes": 240,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Grow a Huge Nutrifruit in a Hydroponic and harvest it.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Hydroponic Farmer start comes with Nutrifruit seeds and Hydroponic Systems. A Hydroponic needs water and power, and each plant uses roughly 100 mL every night. Add no minerals beyond the 3 nutrient tablets.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Run water through a water purifier with +100% quality to get pure water."
+          },
+          {
+            "id": "s2",
+            "text": "Fill a 2,000 mL bottle with the pure water and add 3 nutrient tablets."
+          },
+          {
+            "id": "s3",
+            "text": "Plant Nutrifruit in the Hydroponic with that bottle and keep it powered each night."
+          },
+          {
+            "id": "s4",
+            "text": "Harvest the plant when it is ready and check that the fruit is Huge."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_PRODIGIOUS",
+      "displayName": "Prodigious",
+      "description": "Own the store deed before day 50.",
+      "hidden": false,
+      "globalPercent": 12.1,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "8 hr",
+      "estMinutes": 480,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "lockoutStage": 4,
+      "summary": "Buy the store deed on or before day 49.",
+      "guide": {
+        "kind": "standard",
+        "context": "Close the deal by day 49. This is lost for the run once day 50 passes, and a new run gets it back. Easy difficulty gives 12,000 deed price and +20% retail markup, and a Water Trader start has bought the deed on day 28.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Start a new run on an easy difficulty and plan cash for the buyout from day 1."
+          },
+          {
+            "id": "s2",
+            "text": "Sell goods that turn over fast, and delay repairs and equipment that pay back slowly."
+          },
+          {
+            "id": "s3",
+            "text": "Pay cash for the deed before day 50."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_SHINY",
+      "displayName": "Shiny",
+      "description": "Start a day with 1,000 store attractiveness.",
+      "hidden": false,
+      "globalPercent": 10.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "8 hr",
+      "estMinutes": 480,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BUYOUT",
+        "ACH_OVERLOAD"
+      ],
+      "summary": "Begin a day with the store attractiveness bar at 1,000.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Nightly Report shows attractiveness on a scale of 0 to 1,000. Maxed Wild upgrades give a permanent 700. The projector adds the rest and scales with its quality and performance.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Max out the store upgrades Wild offers."
+          },
+          {
+            "id": "s2",
+            "text": "Get a Neural Core Module (Uncapped) as described under Cranked to Eleven."
+          },
+          {
+            "id": "s3",
+            "text": "Add a projector and put the module in it. Each node you fill on the module adds about 30 more attractiveness."
+          },
+          {
+            "id": "s4",
+            "text": "Check the Nightly Report, then start the next day with the bar at 1,000."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_OVERLOAD",
+      "displayName": "Cranked to Eleven",
+      "description": "Reach +250 Quality on any machine.",
+      "hidden": false,
+      "globalPercent": 16.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "3 hr",
+      "estMinutes": 180,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_BUYOUT"
+      ],
+      "summary": "Reach +250 Quality on one machine.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Neural Core Module (Uncapped) adds +100% quality, and eight 20% nodes on it add 160% more. It is high-risk contraband, so avoid selling it if you also want Clean Hands.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy the store deed, then ask @npc{Wild} about hypertech smugglers."
+          },
+          {
+            "id": "s2",
+            "text": "Buy the Neural Core Module (Uncapped) if the smuggler offers it; his wares change, so check again on later visits. The service costs 500 credits and the module 4,500."
+          },
+          {
+            "id": "s3",
+            "text": "Install it in one machine and fill 8 nodes with quality modules until the machine shows +250 or more."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MODEL_CITIZEN",
+      "displayName": "Snitches Get Riches",
+      "description": "Report 10 criminals.",
+      "hidden": false,
+      "globalPercent": 19.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "5 hr",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Report 10 criminals to Security.",
+      "guide": {
+        "kind": "standard",
+        "context": "The count carries across runs. A wrong report costs Security and faction reputation, plus a 50-credit fine if you hold at least 100 credits. Safe targets are @npc{Lou}, @npc{Leroy}, @npc{Arthur Lafleur}, the day 13 stranger, @npc{Eleanor}'s uncle and the blackmailer.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "With a wanted criminal at the counter, keep pressing the teal Call Security button under the counter for one full second. Some need a second hold."
+          },
+          {
+            "id": "s2",
+            "text": "Repeat in later runs until the count reaches 10."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_AUG_HUNTER",
+      "displayName": "Aug Hunter",
+      "description": "Shoot 10 augmented.",
+      "hidden": false,
+      "globalPercent": 33.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "4 hr",
+      "estMinutes": 240,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Shoot 10 augmented customers.",
+      "guide": {
+        "kind": "standard",
+        "context": "The count carries across runs. Security hands you a weapon and the Augmented Identification Guide. On normal difficulty or easier, a warning at day start tells you an Aug is coming. If too many Augs get away, the run ends.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Check each customer against the signs in the guide. Even one sign can mark an Aug."
+          },
+          {
+            "id": "s2",
+            "text": "Shoot the Aug. Repeat, over several runs if needed, until the count reaches 10."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_LOWER_LEVELS_SPECIAL",
+      "displayName": "Lower Levels Special",
+      "description": "Change the label of any item using the labeler.",
+      "hidden": false,
+      "globalPercent": 87.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Change the label of any item with the labeler.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Use the red labeler from the tutorial on any item, such as water, and pick a different label. You do not need to sell it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_MASTER_APPRAISER",
+      "displayName": "An Eye for Value",
+      "description": "Get 10 perfect appraisals.",
+      "hidden": false,
+      "globalPercent": 58.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "5 hr",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Get 10 perfect appraisals.",
+      "guide": {
+        "kind": "standard",
+        "context": "The count carries across runs. The certificate costs 85, 170 or 255 credits depending on difficulty. If you wait, the representative returns a week later.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Buy the appraisal certificate from the appraiser council representative."
+          },
+          {
+            "id": "s2",
+            "text": "Put the certificate on display so appraisal customers come."
+          },
+          {
+            "id": "s3",
+            "text": "Appraise each item to match the reference book values, until you have 10 perfect appraisals."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "ACH_INDUSTRIOUS",
+      "displayName": "Industrious",
+      "description": "Own 10 machines simultaneously at the start of a day.",
+      "hidden": false,
+      "globalPercent": 53.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "6 hr",
+      "estMinutes": 360,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "ACH_TUTORIAL"
+      ],
+      "summary": "Have 10 machines in your possession as a new day begins.",
+      "guide": {
+        "kind": "standard",
+        "context": "A fridge, water purifier, evaporator and 3D printer all count. Keep your old machines until it unlocks.",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Keep buying machines until you have 10, then begin the next day."
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "ACH_TUTORIAL",
+    "ACH_LOWER_LEVELS_SPECIAL",
+    "ACH_RATS",
+    "ACH_AUTHORIZED",
+    "ACH_AUG_HUNTER",
+    "ACH_INDUSTRIOUS",
+    "ACH_MASTER_APPRAISER",
+    "ACH_MODEL_CITIZEN",
+    "ACH_SETTLED",
+    "ACH_LUCKY",
+    "ACH_HUGE_NUTRIFRUIT",
+    "ACH_LAB_PURE",
+    "ACH_PERFECT_MEDIATOR",
+    "ACH_BUYOUT",
+    "ACH_OVERLOAD",
+    "ACH_SHINY",
+    "ACH_PRODIGIOUS",
+    "ACH_HONEST_MERCHANT",
+    "ACH_RICH",
+    "ACH_RAG_TO_RICHES",
+    "ACH_NOTHING_TO_RICHES"
+  ]
+}

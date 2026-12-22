@@ -1,0 +1,2411 @@
+{
+  "game": {
+    "appid": 1809540,
+    "slug": "nine-sols",
+    "title": "Nine Sols",
+    "version": "1.0",
+    "lastPatchChecked": "2026-11-27",
+    "estTotalHours": 30,
+    "difficultyRating": 8,
+    "minPlaythroughs": 1,
+    "createdAt": "2026-12-22"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Start on Standard Mode",
+      "description": "Choose Standard Mode and never switch. At the first map chip robot, back up your save before choosing.",
+      "achievementRefs": [
+        "Ach_Main_A1_Finished",
+        "Ach_Misc_Fish_Killed",
+        "Ach_Main_A2_Finished"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Grotto, Greenhouse and Warehouse",
+      "description": "Keep every artifact and poison you find and hand them in at the Pavilion.",
+      "achievementRefs": [
+        "Ach_Main_A3_Finished",
+        "Ach_Op_A3MusicBell_Finished",
+        "Ach_Main_A4_Finished"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Prison and Jiequan",
+      "description": "Start the village quest and set up the Gene Eradicator before the Jiequan fight.",
+      "achievementRefs": [
+        "Ach_Main_Jail_Finished",
+        "Ach_Op_Save_Village",
+        "Ach_Misc_Coin_Sold",
+        "Ach_Op_Poison_Jie",
+        "Ach_Main_A5_Finished"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Late quests and collections",
+      "description": "Break the pot in time, use the robot on Tianshou, and pay for every map chip.",
+      "achievementRefs": [
+        "Ach_Main_A7_Finished",
+        "Ach_Op_XuanXuan_Finished",
+        "Ach_Misc_Pot_Breaked",
+        "Ach_Op_Lear_Finished",
+        "Ach_Main_A10_Finished",
+        "Ach_Op_MagicalBean_Finished",
+        "Ach_Misc_RoboFight",
+        "Ach_Col_All_Miniboss",
+        "Ach_Col_All_Jade",
+        "Ach_Op_A9MusicBell_Finished",
+        "Ach_Op_AllFish_Saved",
+        "Ach_Col_All_Health",
+        "Ach_Op_Shennong_Finished",
+        "Ach_Main_A9_Finished"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Finish everything before the point of no return",
+      "description": "Complete collections and quest hand-ins before Eigong's Vital Sanctum.",
+      "achievementRefs": [
+        "Ach_Op_Cat_Founded",
+        "Ach_Col_All_Arrow",
+        "Ach_Col_Skill_Finished",
+        "Ach_Op_9000_Finished",
+        "Ach_Op_ChiYou_Finished",
+        "Ach_Col_All_Item"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Both endings",
+      "description": "Back up the save before the last talk with Kuafu, or rewind after the first ending.",
+      "achievementRefs": [
+        "Ach_Main_A11_Finished",
+        "Ach_Main_Bad_End",
+        "Ach_Main_NormalMode_Finished",
+        "Ach_Main_Good_End"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "Ach_Main_A1_Finished",
+      "displayName": "My Revenge Starts Here",
+      "description": "Defeat Baichang.",
+      "hidden": true,
+      "globalPercent": 83.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Defeat @enemy{Baichang}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Follow the story to the end of @loc{Apeman Facility (Elevator)} and defeat @enemy{Baichang}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A2_Finished",
+      "displayName": "I'm Coming for You, Old Friend",
+      "description": "Defeat Yingzhao.",
+      "hidden": true,
+      "globalPercent": 58.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A1_Finished"
+      ],
+      "summary": "Defeat @enemy{Yingzhao}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "In @loc{Power Reservoir (Central)}, talk to the @npc{Shanhai 9000} and turn on the backup generator below to open @loc{Radiant Pagoda}."
+          },
+          {
+            "id": "step-2",
+            "text": "Go into the Pagoda and defeat @enemy{Yingzhao}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A3_Finished",
+      "displayName": "Reap What You Sow",
+      "description": "Defeat Goumang.",
+      "hidden": true,
+      "globalPercent": 47.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A2_Finished"
+      ],
+      "summary": "Defeat @enemy{Goumang}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@enemy{Goumang} can only be hurt when she flies down to revive a fallen bodyguard.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Reach the end of @loc{Agrarian Hall}."
+          },
+          {
+            "id": "step-2",
+            "text": "Defeat one bodyguard, attack @enemy{Goumang} while she revives it, and repeat until the fight ends."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A4_Finished",
+      "displayName": "You Should Respect Your Elders",
+      "description": "Defeat Yanlao.",
+      "hidden": true,
+      "globalPercent": 42.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A3_Finished"
+      ],
+      "summary": "Defeat @enemy{Yanlao}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@enemy{Yanlao} fights through a giant claw machine.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "At the end of the warehouse section, fight the machine. When the walls become climbable and it takes aim at you, run up a wall and dash at the robot so it gets hit."
+          },
+          {
+            "id": "step-2",
+            "text": "Once it is beaten, hack the robot."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_Jail_Finished",
+      "displayName": "Jail Break",
+      "description": "Escape from the prison by defeating Kanghui.",
+      "hidden": true,
+      "globalPercent": 40.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A4_Finished"
+      ],
+      "summary": "Escape from the prison by defeating @enemy{Kanghui}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Losing the fight with @enemy{Jiequan} in @loc{Factory (Great Hall)} is part of the story and puts you in prison.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Stay hidden from the jailers. Your skills return at a @mechanic{Root Node} further in."
+          },
+          {
+            "id": "step-2",
+            "text": "Fight @enemy{Kanghui}. When consoles appear at the sides of the arena, hack them."
+          },
+          {
+            "id": "step-3",
+            "text": "At the end, finish the boss off to escape."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A5_Finished",
+      "displayName": "No Pain, No Gain",
+      "description": "Defeat Jiequan.",
+      "hidden": true,
+      "globalPercent": 37.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_Jail_Finished"
+      ],
+      "summary": "Defeat @enemy{Jiequan}.",
+      "guide": {
+        "kind": "standard",
+        "context": "To earn @item{Fight Dirty} too, set it up before this fight.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "In @loc{Shengwu Hall}, open the big machine on the left and defeat both phases of @enemy{Jiequan}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A7_Finished",
+      "displayName": "Wake Up From My Sin",
+      "description": "Defeat Lady Ethereal.",
+      "hidden": true,
+      "globalPercent": 36.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A5_Finished"
+      ],
+      "summary": "Defeat @enemy{Lady Ethereal}.",
+      "guide": {
+        "kind": "standard",
+        "context": "Her later phases add clones. Only the real one takes damage.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "After taking @enemy{Jiequan}'s Sol Seal, go to the @loc{Cortex Center} and finish the platforming inside her Soulscape."
+          },
+          {
+            "id": "step-2",
+            "text": "Enter the machine again and defeat all three phases of @enemy{Lady Ethereal}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A10_Finished",
+      "displayName": "Come, Sweet Death",
+      "description": "Defeat Ji.",
+      "hidden": true,
+      "globalPercent": 33.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A7_Finished"
+      ],
+      "summary": "Defeat @enemy{Ji}.",
+      "guide": {
+        "kind": "standard",
+        "context": "During the fight, use a Tai-Chi Kick on the orb with the gourd icon to get free healing.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Ride the left-hand elevator in @loc{Grotto of Scriptures (West)} upward. Her arena is through the right door."
+          },
+          {
+            "id": "step-2",
+            "text": "Defeat both phases of @enemy{Ji}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A9_Finished",
+      "displayName": "We Have Each Other",
+      "description": "Defeat Fuxi and Nuwa.",
+      "hidden": true,
+      "globalPercent": 33.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "summary": "Defeat @enemy{Fuxi and Nuwa}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Go to @loc{Nobility Hall} in the @loc{Empyrean District} and defeat both phases of the fight."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_A11_Finished",
+      "displayName": "Learned From the Best",
+      "description": "Defeat Eigong.",
+      "hidden": true,
+      "globalPercent": 27.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "2 hours",
+      "estMinutes": 120,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Defeat @enemy{Eigong}.",
+      "guide": {
+        "kind": "standard",
+        "context": "The fight has two phases on the normal ending and three on the true ending.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Climb to the @loc{New Kunlun Control Hub} and defeat @enemy{Eigong}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_Good_End",
+      "displayName": "Shooting Star",
+      "description": "Finish the game with the true ending.",
+      "hidden": true,
+      "globalPercent": 19.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A11_Finished",
+        "Ach_Op_Shennong_Finished",
+        "Ach_Op_Lear_Finished",
+        "Ach_Op_XuanXuan_Finished"
+      ],
+      "summary": "Finish the game with the true ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "All requirements must be done before you reach @warn{Eigong's Vital Sanctum}, the point of no return. After an ending, loading the save lets you rewind to before it.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "First earn @item{Gimme Gimme}, @item{Across Time and Space}, and @item{Passing on the Torch}."
+          },
+          {
+            "id": "step-2",
+            "text": "Give the @item{Rhizomatic Bomb} from Lear's tomb to @npc{Kuafu}."
+          },
+          {
+            "id": "step-3",
+            "text": "After escaping Eigong's Soulscape, talk to @npc{Kuafu} in the Pavilion and choose to help the Apemen."
+          },
+          {
+            "id": "step-4",
+            "text": "Defeat @enemy{Eigong}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_Bad_End",
+      "displayName": "Home Sweet Home",
+      "description": "Finish the game with the normal ending.",
+      "hidden": true,
+      "globalPercent": 20.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A11_Finished"
+      ],
+      "summary": "Finish the game with the normal ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "Both endings work on one save. Copy the @mechanic{NineSols} save folder before talking to @npc{Kuafu}, or use the rewind after an ending.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "After escaping Eigong's Soulscape, talk to @npc{Kuafu} in the Pavilion. If you are offered a choice, pick the Solarians."
+          },
+          {
+            "id": "step-2",
+            "text": "Defeat @enemy{Eigong}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Main_NormalMode_Finished",
+      "displayName": "Fight Through Hardship",
+      "description": "Finish Nine Sols on Standard Mode.",
+      "hidden": false,
+      "globalPercent": 22.7,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 9,
+      "estTime": "story progression",
+      "estMinutes": 0,
+      "stage": 6,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A11_Finished"
+      ],
+      "lockoutStage": 6,
+      "summary": "Finish the game on @mechanic{Standard Mode}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Never change to Story Mode.} The change is permanent for that save.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Choose @mechanic{Standard Mode} for a new game and finish either ending without changing it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_Poison_Jie",
+      "displayName": "Fight Dirty",
+      "description": "Use the Gene Eradicator in the fight against Jiequan.",
+      "hidden": true,
+      "globalPercent": 28.4,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 minutes",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_Jail_Finished"
+      ],
+      "lockoutStage": 3,
+      "summary": "Use the @item{Gene Eradicator} in the fight against @enemy{Jiequan}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Starting the fight without using it locks you out for this playthrough.} Do not recycle the item at the @mechanic{3D Printer}.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "In @loc{Factory (Production Area)}, use @mechanic{Unbounded Counter} on the two guard robots and hack them to open a locked room."
+          },
+          {
+            "id": "step-2",
+            "text": "Hack the console inside, then hit the item to collect the @item{Gene Eradicator}."
+          },
+          {
+            "id": "step-3",
+            "text": "In @loc{Shengwu Hall}, put it into the small machine as you enter the room on the left."
+          },
+          {
+            "id": "step-4",
+            "text": "Then open the big machine to start the fight."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_Save_Village",
+      "displayName": "The Cavalry's Here",
+      "description": "Free the captured villagers of Peach Blossom Village.",
+      "hidden": true,
+      "globalPercent": 35.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 minutes",
+      "estMinutes": 30,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_Jail_Finished"
+      ],
+      "summary": "Free the captured villagers of @loc{Peach Blossom Village}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@npc{Shennong} must be living in the Pavilion. Give him one @item{Poison} at the bottom of @loc{Yinglong Canal}, below the @mechanic{Root Node}. If you skip him there, he later turns up at the Pavilion entrance after Goumang and the Cortex Center scare.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "After escaping prison, talk to @npc{Shennong}, agree to help, and get the @item{Abandoned Mines Access Token}."
+          },
+          {
+            "id": "step-2",
+            "text": "Use the token in the @loc{Abandoned Mines}, then cross the @loc{Underground Cave} and the village."
+          },
+          {
+            "id": "step-3",
+            "text": "Defeat @enemy{Red Tiger Elite: Lieguan}."
+          },
+          {
+            "id": "step-4",
+            "text": "Hack the door at the @loc{Galactic Dock} to free the villagers."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_Shennong_Finished",
+      "displayName": "Passing on the Torch",
+      "description": "Complete Shennong's questline.",
+      "hidden": true,
+      "globalPercent": 23.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "45 minutes",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Op_Save_Village",
+        "Ach_Op_MagicalBean_Finished",
+        "Ach_Col_All_Health"
+      ],
+      "summary": "Complete @npc{Shennong}'s questline.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Unlock @item{The Cavalry's Here} and give @npc{Shennong} 9 @item{Poisons}. Talk to the Shaman at the @loc{Galactic Dock}."
+          },
+          {
+            "id": "step-2",
+            "text": "Kill the big yellow Dragonsnake in the @loc{Underground Cave} boar area from the opening, then collect its @item{Venom Sac}."
+          },
+          {
+            "id": "step-3",
+            "text": "Give the sac to @npc{Shennong}, then take the brew he makes to the sick child at the Galactic Dock."
+          },
+          {
+            "id": "step-4",
+            "text": "Earn @item{Magical Bean}, give @npc{Shennong} all 15 @item{Poisons}, and see each of his scenes. The Poisons are listed under @item{I'm Yi, I Have a Drinking Problem}."
+          },
+          {
+            "id": "step-5",
+            "text": "When he leaves the Pavilion, talk to @npc{Shuanshuan}, go to the @loc{Galactic Dock}, and defeat the enemy waves."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_ChiYou_Finished",
+      "displayName": "Rest for the Wicked",
+      "description": "Complete Chiyou's questline by defeating Xingtian a second time.",
+      "hidden": true,
+      "globalPercent": 18.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Complete @npc{Chiyou}'s questline by defeating @enemy{Xingtian} a second time.",
+      "guide": {
+        "kind": "standard",
+        "context": "Both item hand-ins must be done before you reach @warn{Eigong's Vital Sanctum}, the point of no return. After an ending you can rewind to before it.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "After escaping prison, buy @npc{Chiyou}'s original stock until he asks for the @item{Soul-Severing Blade}."
+          },
+          {
+            "id": "step-2",
+            "text": "Get the blade from @enemy{Celestial Spectre: Shangui} in @loc{Apeman Facility (Depths)} and hand it to @npc{Chiyou}."
+          },
+          {
+            "id": "step-3",
+            "text": "Buy the rest of his stock."
+          },
+          {
+            "id": "step-4",
+            "text": "Make both of his trades: the @item{Portrait of Yi}, then @item{The Legend of the Porky Heroes}. @item{Well Prepared} shows how to get them. He then asks for the @item{Firestorm Ring}."
+          },
+          {
+            "id": "step-5",
+            "text": "Get the ring from @enemy{Celestial Enforcer: Tieyan} in the @loc{Inner Warehouse} and hand it over."
+          },
+          {
+            "id": "step-6",
+            "text": "Once past the point of no return, find @npc{Chiyou} in the upper left of the @loc{Tiandao Research Center}. Agree to help him and defeat @enemy{Xingtian}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_9000_Finished",
+      "displayName": "Found You",
+      "description": "Help Shanhai 9000 find Chien.",
+      "hidden": true,
+      "globalPercent": 19.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "45 minutes",
+      "estMinutes": 45,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Help @npc{Shanhai 9000} find @npc{Chien}.",
+      "guide": {
+        "kind": "standard",
+        "context": "All 9 chips must be handed in before you reach @warn{Eigong's Vital Sanctum}, the point of no return. After an ending you can rewind to before it.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Repair the @npc{Shanhai 9000} in the Pavilion for 100 Jin so other robots offer their chips."
+          },
+          {
+            "id": "step-2",
+            "text": "Pay 400 Jin when a robot asks. Removing a chip by force loses @item{Repurposed}."
+          },
+          {
+            "id": "step-3",
+            "text": "Collect the chips in @loc{Power Reservoir (Central)}, the @loc{Greenhouse}, and @loc{Factory (Underground)}, where it lies past the crystals after the @mechanic{Root Node}."
+          },
+          {
+            "id": "step-4",
+            "text": "Also get them in the @loc{Outer Warehouse}, @loc{Factory (Production Area)} (beat the hostile robot with @mechanic{Unbounded Counter}), and the @loc{Cortex Center} after Lady Ethereal."
+          },
+          {
+            "id": "step-5",
+            "text": "Get the last three in @loc{Grotto of Scriptures (West)} after Ji, @loc{Empyrean District (Living Area)}, and the @loc{Tiandao Research Center}."
+          },
+          {
+            "id": "step-6",
+            "text": "Give all chips to the Pavilion @npc{Shanhai 9000}."
+          },
+          {
+            "id": "step-7",
+            "text": "Cross the point of no return. A mutant now waits low on the west side of the @loc{Tiandao Research Center}; kill it for the @item{Friend Photo}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_Cat_Founded",
+      "displayName": "Evolution",
+      "description": "Watch the hidden data log in the Tianhuo Research Institute.",
+      "hidden": true,
+      "globalPercent": 27.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "15 minutes",
+      "estMinutes": 15,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Watch the hidden data log in the @loc{Tianhuo Research Institute}.",
+      "guide": {
+        "kind": "standard",
+        "context": "The Institute opens after Fuxi and Nuwa. Take the @item{Tianhuo Serum} from the chest past their arena and hand it in at the Pavilion. Then destroy the mutant growths in the @loc{Tiandao Research Center} so the hanging cage drops, and go down the hole. Do this before you reach @warn{Eigong's Vital Sanctum}, the point of no return. If you miss it, finish an ending and rewind.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "At the bottom of the first staircase, go left, hack the console, and watch the two logs."
+          },
+          {
+            "id": "step-2",
+            "text": "Go all the way left, climb the spiked wall, then go right and grapple up."
+          },
+          {
+            "id": "step-3",
+            "text": "Send the @mechanic{Mystic Nymph} up to hack the console above."
+          },
+          {
+            "id": "step-4",
+            "text": "Return to the first console and play the new log."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_MagicalBean_Finished",
+      "displayName": "Magical Bean",
+      "description": "Grow Shuanshuan's tree to its full size.",
+      "hidden": true,
+      "globalPercent": 29.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 minutes",
+      "estMinutes": 30,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "summary": "Grow @npc{Shuanshuan}'s tree to its full size.",
+      "guide": {
+        "kind": "standard",
+        "context": "Give only one fertilizer at a time, after the tree has reached its next stage.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Give @npc{Shennong} a @item{Poison} so he recovers; the tree will not grow without this."
+          },
+          {
+            "id": "step-2",
+            "text": "In the @loc{Greenhouse}, hack the water off, smash the vases above the @mechanic{Root Node}, and take the @item{Unknown Seed}. Give it to @npc{Shuanshuan}."
+          },
+          {
+            "id": "step-3",
+            "text": "The upper right room of @loc{Factory (Great Hall)} has a puzzle. Solve its left side for a @item{GM Fertilizer} and give that to him."
+          },
+          {
+            "id": "step-4",
+            "text": "Take the second @item{GM Fertilizer} from the chest near the top of @loc{Sky Tower} and give it to him."
+          },
+          {
+            "id": "step-5",
+            "text": "Rest at the Pavilion @mechanic{Root Node}, then talk to @npc{Shuanshuan}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_AllFish_Saved",
+      "displayName": "Repurposed",
+      "description": "Use the Fortune Teller machine built by Shuanshuan.",
+      "hidden": true,
+      "globalPercent": 17.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 hour",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "lockoutStage": 4,
+      "summary": "Use the @item{Fortune Teller} machine built by @npc{Shuanshuan}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Never remove a chip by force} from a peaceful @npc{Shanhai}; the game saves right away. Beating the hostile robot in @loc{Factory (Production Area)} is safe.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Repair the @npc{Shanhai 9000} in the Pavilion for 100 Jin so other robots offer their chips. Then pay 400 Jin for the chip of each @npc{Shanhai} in the @loc{Power Reservoir}, @loc{Greenhouse}, @loc{Outer Warehouse}, @loc{Cortex Center}, @loc{Empyrean District}, and @loc{Grotto of Scriptures}."
+          },
+          {
+            "id": "step-2",
+            "text": "@item{Gimme Gimme} shows where to find the @item{Virtual Reality Device}, the @item{Tiandao Academy Periodical}, and the @item{Multi-tool Kit}. Give all three to @npc{Shuanshuan}."
+          },
+          {
+            "id": "step-3",
+            "text": "Watch his day-night switch scene and, after beating Lady Ethereal, his VR addiction scene."
+          },
+          {
+            "id": "step-4",
+            "text": "Keep resting at the Pavilion and talking to him until he builds the machine, then use it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_Lear_Finished",
+      "displayName": "Across Time and Space",
+      "description": "Visit Lear in the Limitless Realm from his secret tomb.",
+      "hidden": true,
+      "globalPercent": 30.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "45 minutes",
+      "estMinutes": 45,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A7_Finished"
+      ],
+      "summary": "Visit @npc{Lear} in the Limitless Realm from his secret tomb.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Find the two parry test rooms in @loc{Grotto of Scriptures (East)}. Room 1: reflect left and right in turn starting left, then left, right, left three times, right three times."
+          },
+          {
+            "id": "step-2",
+            "text": "Room 2: jump right and parry, parry the middle shot going left, parry the next sword, drop and @mechanic{Unbounded Counter}, Kick parry at top right, then parry the middle shot."
+          },
+          {
+            "id": "step-3",
+            "text": "Room 3 is in @loc{Grotto of Scriptures (West)}: counter left, then right; parry left; counter right; parry right; counter left; parry left; double counter."
+          },
+          {
+            "id": "step-4",
+            "text": "Take the lower path left of the elevator in the West grotto and defeat @enemy{Spirit Keeper: Cixing}."
+          },
+          {
+            "id": "step-5",
+            "text": "Enter the tomb, use the @mechanic{Root Node} there, and talk to @npc{Lear}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_A9MusicBell_Finished",
+      "displayName": "Blessed Messages",
+      "description": "Discover the message board for blessings upon the Departure of New Kunlun's Voyage.",
+      "hidden": false,
+      "globalPercent": 24.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 minutes",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "summary": "Read the voyage message board behind the bell puzzle in @loc{Empyrean District (Living Area)}.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Ride the elevator to its lowest floor, where there is another room of bells."
+          },
+          {
+            "id": "step-2",
+            "text": "Hit the bells in the order @mechanic{2, 5, 4, 1, 2}."
+          },
+          {
+            "id": "step-3",
+            "text": "Go through the door and use the console."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_A3MusicBell_Finished",
+      "displayName": "Do Re Mi So La",
+      "description": "Unravel the mystery of the Daybreak Tower's music sheet.",
+      "hidden": false,
+      "globalPercent": 34.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 minutes",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A3_Finished"
+      ],
+      "summary": "Solve the music sheet bell puzzle in the Daybreak Tower.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "In @loc{Lake Yaochi Ruins}, talk to the figure in the bell room to get the @item{Ancient Sheet Music}. Give it to @npc{Shuanshuan}."
+          },
+          {
+            "id": "step-2",
+            "text": "After defeating @enemy{Goumang}, talk to @npc{Shuanshuan} again to get the decoded ballad."
+          },
+          {
+            "id": "step-3",
+            "text": "Back in the bell room, hit the bells counted from the left: @mechanic{2, 5, 1, 4, 3}. Use @mechanic{Charged Strike} on the big bell."
+          },
+          {
+            "id": "step-4",
+            "text": "Go through the door that opens and open the chest."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_Skill_Finished",
+      "displayName": "The Warrior Within",
+      "description": "Master all skills in the skill tree.",
+      "hidden": false,
+      "globalPercent": 21.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "90 minutes",
+      "estMinutes": 90,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Unlock every skill in the skill tree.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Some skills come from the story and special @mechanic{Root Nodes}; the rest cost skill points. Collect all @item{Tao Fruits} to avoid a long grind, then spend every point.",
+        "collectibles": [
+          {
+            "id": "tao-1-galactic-dock-tao-fruit",
+            "index": 1,
+            "name": "Galactic Dock Tao Fruit",
+            "location": "@loc{Galactic Dock}, first visit",
+            "method": "Use the grapple point by the @mechanic{Root Node}.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "tao-2-apeman-facility-tao-fruit",
+            "index": 2,
+            "name": "Apeman Facility Tao Fruit",
+            "location": "@loc{Apeman Facility (Depths)}",
+            "method": "Hack the lift, start it, jump off to the left and drop under it.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "tao-3-power-reservoir-tao-fruit",
+            "index": 3,
+            "name": "Power Reservoir Tao Fruit",
+            "location": "@loc{Power Reservoir (West)}, floor below the scene",
+            "method": "Hack the door with the @mechanic{Mystic Nymph}, then hack the next door.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "tao-4-water-zone-tao-fruit",
+            "index": 4,
+            "name": "Water Zone Tao Fruit",
+            "location": "@loc{Water and Oxygen Synthesis}, bottom level to the left",
+            "method": "Finish the grappling-hook platforming section.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "tao-5-fire-zone-tao-fruit",
+            "index": 5,
+            "name": "Fire Zone Tao Fruit",
+            "location": "@loc{Factory (Great Hall)}, past the conveyor belts",
+            "method": "Reach the end of the platforming section with the fire.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "tao-6-mines-tao-fruit",
+            "index": 6,
+            "name": "Mines Tao Fruit",
+            "location": "@loc{Abandoned Mines}, past the Flail Guard",
+            "method": "Hack the rope on the right and climb it.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "tao-7-puzzle-room-tao-fruit",
+            "index": 7,
+            "name": "Puzzle Room Tao Fruit",
+            "location": "@loc{Factory (Great Hall)}, puzzle room at the top right",
+            "method": "Solve the right side of the lever and platform puzzle.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "tao-8-inner-warehouse-tao-fruit",
+            "index": 8,
+            "name": "Inner Warehouse Tao Fruit",
+            "location": "@loc{Inner Warehouse}, past the last guard robot you parry and hack",
+            "method": "Pass the pistons, hack the console and ride the platforms it starts.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "tao-9-yanlao-reward",
+            "index": 9,
+            "name": "Yanlao Reward",
+            "location": "After the @enemy{Yanlao} fight",
+            "method": "Collect it after the boss. It gives 2 skill points.",
+            "missable": false,
+            "group": "Greater Tao Fruits"
+          },
+          {
+            "id": "tao-10-machine-room-tao-fruit",
+            "index": 10,
+            "name": "Machine Room Tao Fruit",
+            "location": "@loc{Factory (Machine Room)}, past the two shielded soldiers",
+            "method": "Hack the door with the @mechanic{Mystic Nymph} and drop down.",
+            "missable": false,
+            "group": "Greater Tao Fruits"
+          },
+          {
+            "id": "tao-11-jiequan-reward",
+            "index": 11,
+            "name": "Jiequan Reward",
+            "location": "@loc{Shengwu Hall}, after the @enemy{Jiequan} fight",
+            "method": "Pick it up after the boss.",
+            "missable": false,
+            "group": "Greater Tao Fruits"
+          },
+          {
+            "id": "tao-12-lady-ethereal-reward",
+            "index": 12,
+            "name": "Lady Ethereal Reward",
+            "location": "After the @enemy{Lady Ethereal} fight",
+            "method": "Go left after the scene.",
+            "missable": false,
+            "group": "Greater Tao Fruits"
+          },
+          {
+            "id": "tao-13-lear-s-tomb-fruit-1",
+            "index": 13,
+            "name": "Lear's Tomb Fruit 1",
+            "location": "Lear's tomb, @loc{Grotto of Scriptures (West)}",
+            "method": "Open the tomb with the three parry tests and by beating @enemy{Cixing}. Watch the recording device, then smash the wall.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "tao-14-lear-s-tomb-fruit-2",
+            "index": 14,
+            "name": "Lear's Tomb Fruit 2",
+            "location": "Lear's tomb, behind the same broken wall",
+            "method": "Pick up the second fruit.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "tao-15-lear-s-tomb-fruit-3",
+            "index": 15,
+            "name": "Lear's Tomb Fruit 3",
+            "location": "Lear's tomb, behind the same broken wall",
+            "method": "Pick up the third fruit.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "tao-16-sky-tower-tao-fruit",
+            "index": 16,
+            "name": "Sky Tower Tao Fruit",
+            "location": "@loc{Sky Tower}, high up the climb",
+            "method": "Look beside the @item{Stowaway's Corpse} data entry.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "tao-17-living-area-tao-fruit",
+            "index": 17,
+            "name": "Living Area Tao Fruit",
+            "location": "@loc{Empyrean District (Living Area)}, rooftops",
+            "method": "Enter the room with @item{Dusk Guardian Recording Device 5}.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "tao-18-twin-tao-fruit",
+            "index": 18,
+            "name": "Twin Tao Fruit",
+            "location": "@loc{Empyrean District (Sanctum)}, Fuxi and Nuwa arena",
+            "method": "Take the @item{Tianhuo Serum} from the chest after the fight and hand it in at the Pavilion. Return and destroy the mutant plant beside the arena with a Talisman.",
+            "missable": false,
+            "group": "Late areas"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_All_Item",
+      "displayName": "Treasure Hunter",
+      "description": "Find all resources and information marked by Shanhai 9000.",
+      "hidden": false,
+      "globalPercent": 16.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "4 hours",
+      "estMinutes": 240,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Find every item and data entry marked on the Shanhai 9000 map.",
+      "guide": {
+        "kind": "standard",
+        "context": "Collect everything else before you reach @warn{Eigong's Vital Sanctum}, the point of no return. The last data entry comes afterwards. After an ending you can rewind. @loc{Shengwu Hall} holds 3 treasures even though the map shows none, and @loc{Ancient Stone Pillar} lists a note that does not exist.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Repair @npc{Shanhai 9000} for 100 Jin and give it every map chip (listed under @item{Found You}). The map then shows each area's remaining finds."
+          },
+          {
+            "id": "step-2",
+            "text": "Teleport to each area that is not complete and search it from the @mechanic{Root Node} outward, including breakable walls."
+          },
+          {
+            "id": "step-3",
+            "text": "Defeat every mini-boss and pick up their drops."
+          },
+          {
+            "id": "step-4",
+            "text": "On the way to @enemy{Eigong}, read @item{Root Core Monitoring Device} in the @loc{New Kunlun Control Hub}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_All_Jade",
+      "displayName": "Well Prepared",
+      "description": "Collect every Jade.",
+      "hidden": false,
+      "globalPercent": 20.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "2 hours",
+      "estMinutes": 120,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "summary": "Collect all 28 @item{Jades}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "@item{Mob Quell Jade} comes as two separate Jades, Yin and Yang. World pickups close at @warn{Eigong's Vital Sanctum}; only the rewind after an ending reopens them.",
+        "collectibles": [
+          {
+            "id": "jade-1-ricochet-jade",
+            "index": 1,
+            "name": "Ricochet Jade",
+            "location": "@loc{Four Seasons Pavilion}, 3D Printer",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "3D Printer"
+          },
+          {
+            "id": "jade-2-medical-jade",
+            "index": 2,
+            "name": "Medical Jade",
+            "location": "@loc{Four Seasons Pavilion}, 3D Printer",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "3D Printer"
+          },
+          {
+            "id": "jade-3-mob-quell-jade-yang",
+            "index": 3,
+            "name": "Mob Quell Jade - Yang",
+            "location": "@loc{Four Seasons Pavilion}, 3D Printer",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "3D Printer"
+          },
+          {
+            "id": "jade-4-recovery-jade",
+            "index": 4,
+            "name": "Recovery Jade",
+            "location": "@npc{Chiyou}'s first stock",
+            "method": "Buy it. You first meet him in @loc{Power Reservoir (Central)}.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-5-health-thief-jade",
+            "index": 5,
+            "name": "Health Thief Jade",
+            "location": "@npc{Chiyou}'s first stock",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-6-last-stand-jade",
+            "index": 6,
+            "name": "Last Stand Jade",
+            "location": "@npc{Chiyou}'s first stock",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-7-quick-dose-jade",
+            "index": 7,
+            "name": "Quick Dose Jade",
+            "location": "@npc{Chiyou}'s first stock",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-8-reciprocation-jade",
+            "index": 8,
+            "name": "Reciprocation Jade",
+            "location": "@npc{Chiyou}'s new stock after prison",
+            "method": "Buy it.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-9-harness-force-jade",
+            "index": 9,
+            "name": "Harness Force Jade",
+            "location": "@loc{Four Seasons Pavilion}, after prison",
+            "method": "Give @npc{Chiyou} the @item{Portrait of Yi}. @npc{Shuanshuan} paints it after you give him the Four Treasures of the Study and the Kunlun Immortal Portrait. @item{Gimme Gimme} shows where to find both.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-10-iron-skin-jade",
+            "index": 10,
+            "name": "Iron Skin Jade",
+            "location": "@loc{Four Seasons Pavilion}, after the @enemy{Jiequan} fight",
+            "method": "After the portrait trade, take @item{The Legend of the Porky Heroes} from Shuanshuan's shelf and give it to @npc{Chiyou}.",
+            "missable": false,
+            "group": "Chiyou"
+          },
+          {
+            "id": "jade-11-stasis-jade",
+            "index": 11,
+            "name": "Stasis Jade",
+            "location": "End of @loc{Apeman Facility (Elevator)}",
+            "method": "Defeat @enemy{Baichang}.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "jade-12-bearing-jade",
+            "index": 12,
+            "name": "Bearing Jade",
+            "location": "@loc{Apeman Facility (Depths)}",
+            "method": "Climb down the rope left of the @mechanic{Root Node}, continue left, then parry and hack the robot to open a chest.",
+            "missable": false,
+            "group": "Ancient ruins"
+          },
+          {
+            "id": "jade-13-soul-reaper-jade",
+            "index": 13,
+            "name": "Soul Reaper Jade",
+            "location": "@loc{Lake Yaochi Ruins}, pagoda past the boat ride",
+            "method": "The @mechanic{Mystic Nymph} works the switches: @mechanic{1, 2, 3, 2}. Then power the lift by hacking it and take the chest.",
+            "missable": false,
+            "group": "Ancient ruins"
+          },
+          {
+            "id": "jade-14-immovable-jade",
+            "index": 14,
+            "name": "Immovable Jade",
+            "location": "@loc{Lake Yaochi Ruins}, building right of the far Root Node",
+            "method": "Hit each robot with @mechanic{Charged Strike}, hack it, and open the chest.",
+            "missable": false,
+            "group": "Ancient ruins"
+          },
+          {
+            "id": "jade-15-pauper-jade",
+            "index": 15,
+            "name": "Pauper Jade",
+            "location": "@loc{Power Reservoir (East)}, past the mini-boss",
+            "method": "Hack the door on the right, wait for the platform to rise, drop below it, and defeat the chest enemy at the end.",
+            "missable": false,
+            "group": "Power Reservoir"
+          },
+          {
+            "id": "jade-16-steely-jade",
+            "index": 16,
+            "name": "Steely Jade",
+            "location": "@loc{Power Reservoir (Central)}, just before the Shanhai 9000 room",
+            "method": "Past the Ranger and the Crawler, climb down the rope and go left to the chest.",
+            "missable": false,
+            "group": "Power Reservoir"
+          },
+          {
+            "id": "jade-17-avarice-jade",
+            "index": 17,
+            "name": "Avarice Jade",
+            "location": "@loc{Greenhouse}, big bell",
+            "method": "Hit the bell with @mechanic{Charged Strike} and defeat the mini-boss.",
+            "missable": false,
+            "group": "Greenhouse and canal"
+          },
+          {
+            "id": "jade-18-cultivation-jade",
+            "index": 18,
+            "name": "Cultivation Jade",
+            "location": "@loc{Yinglong Canal}, upper wooden platforms",
+            "method": "Beat the Brute by the moving platform, open the Advanced Component chest and the door, then go left over the wooden platforms past the rope.",
+            "missable": false,
+            "group": "Greenhouse and canal"
+          },
+          {
+            "id": "jade-19-swift-descent-jade",
+            "index": 19,
+            "name": "Swift Descent Jade",
+            "location": "@loc{Factory (Underground)}",
+            "method": "Drop through the middle of the platform in the fire area below the shield machine; the chest is on the right.",
+            "missable": false,
+            "group": "Factory and mines"
+          },
+          {
+            "id": "jade-20-swift-blade-jade",
+            "index": 20,
+            "name": "Swift Blade Jade",
+            "location": "@loc{Abandoned Mines}, near the end",
+            "method": "In the dark section with the light switches, follow the right-hand path down to a rope, take the left way, and defeat the chest enemy.",
+            "missable": false,
+            "group": "Factory and mines"
+          },
+          {
+            "id": "jade-21-focus-jade",
+            "index": 21,
+            "name": "Focus Jade",
+            "location": "@loc{Factory (Production Area)}",
+            "method": "Defeat @enemy{Celestial Sentinel: Wuqiang}.",
+            "missable": false,
+            "group": "Factory and mines"
+          },
+          {
+            "id": "jade-22-revival-jade",
+            "index": 22,
+            "name": "Revival Jade",
+            "location": "@loc{Outer Warehouse}",
+            "method": "Hack the console that extends the bridge, cross it, and tell @npc{Chiyou}.",
+            "missable": false,
+            "group": "Warehouses and prison"
+          },
+          {
+            "id": "jade-23-breather-jade",
+            "index": 23,
+            "name": "Breather Jade",
+            "location": "@loc{Outer Warehouse}, big doors past the pistons",
+            "method": "Survive the enemy wave under the lowering ceiling and open the chest.",
+            "missable": false,
+            "group": "Warehouses and prison"
+          },
+          {
+            "id": "jade-24-qi-swipe-jade",
+            "index": 24,
+            "name": "Qi Swipe Jade",
+            "location": "@loc{Boundless Repository}, vault",
+            "method": "Hack all five statues (the fifth after Yanlao), then open the vault.",
+            "missable": false,
+            "group": "Warehouses and prison"
+          },
+          {
+            "id": "jade-25-mob-quell-jade-yin",
+            "index": 25,
+            "name": "Mob Quell Jade - Yin",
+            "location": "@loc{Prison}, after your skills return",
+            "method": "Climb down the rope by two Swordsmen, dash up the platforms, and use the @mechanic{Mystic Nymph} to open the door below.",
+            "missable": false,
+            "group": "Warehouses and prison"
+          },
+          {
+            "id": "jade-26-hedgehog-jade",
+            "index": 26,
+            "name": "Hedgehog Jade",
+            "location": "@loc{Four Seasons Pavilion}, courtyard",
+            "method": "After giving the first @item{GM Fertilizer} and resting, climb the tree to the chest.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "jade-27-qi-blade-jade",
+            "index": 27,
+            "name": "Qi Blade Jade",
+            "location": "@loc{Grotto of Scriptures (Entry)}, needs @mechanic{Cloud Leap}",
+            "method": "Teleport to the area, head right until you reach two ropes, climb the upper one, go left over the gap, double jump to the higher platform, and go through the door.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "jade-28-divine-hand-jade",
+            "index": 28,
+            "name": "Divine Hand Jade",
+            "location": "@loc{Grotto of Scriptures (West)}, spiked ball section",
+            "method": "Hack the hatch to drop the ball, then follow it down. Head left, fall from the ledge, and air dash back rightward into the chest alcove.",
+            "missable": false,
+            "group": "Late areas"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_All_Arrow",
+      "displayName": "My Most Trusted Friend",
+      "description": "Max out the ammo capacity of the Azure Bow and obtain Cloud Piercer X, Thunder Buster X, and Shadow Hunter X.",
+      "hidden": false,
+      "globalPercent": 18.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "90 minutes",
+      "estMinutes": 90,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A9_Finished"
+      ],
+      "summary": "Buy every @item{Azure Sand Magazine} and upgrade all three arrows to level X.",
+      "guide": {
+        "kind": "collectible",
+        "context": "@npc{Kuafu} gives you the @item{Azure Bow} and @item{Cloud Piercer} after Yingzhao. Buy his 3 @item{Azure Sand Magazines} and upgrade each arrow twice with @item{Dark Steel} and Jin. Collect the steel before @warn{Eigong's Vital Sanctum}, or rewind after an ending.",
+        "collectibles": [
+          {
+            "id": "arrow-1-thunder-buster-arrow",
+            "index": 1,
+            "name": "Thunder Buster Arrow",
+            "location": "@loc{Boundless Repository}, after @enemy{Xingtian}",
+            "method": "Take the @item{Thunderburst Bomb} from the chest and give it to @npc{Kuafu}.",
+            "missable": false,
+            "group": "Arrow types"
+          },
+          {
+            "id": "arrow-2-shadow-hunter-arrow",
+            "index": 2,
+            "name": "Shadow Hunter Arrow",
+            "location": "@loc{Shengwu Hall}, after @enemy{Jiequan}",
+            "method": "Take the @item{Homing Darts} from the chest and give them to @npc{Kuafu}.",
+            "missable": false,
+            "group": "Arrow types"
+          },
+          {
+            "id": "arrow-3-dark-steel-1",
+            "index": 3,
+            "name": "Dark Steel 1",
+            "location": "@loc{Grotto of Scriptures (Entry)}, after @enemy{Goumang}",
+            "method": "Climb down the rope among the exploding enemies, go right through the doorway, and open the chest.",
+            "missable": false,
+            "group": "Dark Steel"
+          },
+          {
+            "id": "arrow-4-dark-steel-2",
+            "index": 4,
+            "name": "Dark Steel 2",
+            "location": "@loc{Tiandao Research Center} shortcut to the Central Transport Hub",
+            "method": "Activate the machine, hide in the container to ride over, open the door, ride the platform right, and open the chest at the end.",
+            "missable": false,
+            "group": "Dark Steel"
+          },
+          {
+            "id": "arrow-5-dark-steel-3",
+            "index": 5,
+            "name": "Dark Steel 3",
+            "location": "@loc{Boundless Repository}, vault",
+            "method": "Hack all five statues (the fifth after Yanlao), then open the chest.",
+            "missable": false,
+            "group": "Dark Steel"
+          },
+          {
+            "id": "arrow-6-dark-steel-4",
+            "index": 6,
+            "name": "Dark Steel 4",
+            "location": "Village past the @loc{Underground Cave}, after prison",
+            "method": "During @item{The Cavalry's Here}, use the @item{Abandoned Mines Access Token}, then defeat @enemy{Red Tiger Elite: Lieguan}.",
+            "missable": false,
+            "group": "Dark Steel"
+          },
+          {
+            "id": "arrow-7-dark-steel-5",
+            "index": 7,
+            "name": "Dark Steel 5",
+            "location": "@loc{Empyrean District (Passages)}",
+            "method": "Set up @item{Robo Fight!} first. Defeat @enemy{Tianshou} with the robot, get out, and pick it up.",
+            "missable": false,
+            "group": "Dark Steel"
+          },
+          {
+            "id": "arrow-8-dark-steel-6",
+            "index": 8,
+            "name": "Dark Steel 6",
+            "location": "@loc{Tiandao Research Center}, late in the game",
+            "method": "Jump above the Phoenix Swordsman and Kick parry its attack to jump again into the alcove above. Destroy the plant and pick it up below.",
+            "missable": false,
+            "group": "Dark Steel"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_All_Health",
+      "displayName": "I'm Yi, I Have a Drinking Problem",
+      "description": "Drink all the wine brewed by Shennong.",
+      "hidden": false,
+      "globalPercent": 24.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "90 minutes",
+      "estMinutes": 90,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Op_Save_Village",
+        "Ach_Main_A10_Finished"
+      ],
+      "summary": "Give @npc{Shennong} all 15 @item{Poisons}.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Bring each @item{Poison} to @npc{Shennong} in the Pavilion. Every second one earns a health upgrade. You do not need to drink the last wine. Collect and hand in every one before @warn{Eigong's Vital Sanctum}, or rewind after an ending.",
+        "collectibles": [
+          {
+            "id": "poison-1-ball-of-flavor",
+            "index": 1,
+            "name": "Ball of Flavor",
+            "location": "@npc{Chiyou}'s shop",
+            "method": "Buy it for 600 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-2-dragon-s-whip",
+            "index": 2,
+            "name": "Dragon's Whip",
+            "location": "@npc{Chiyou}'s shop",
+            "method": "Buy it for 600 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-3-necroceps",
+            "index": 3,
+            "name": "Necroceps",
+            "location": "@npc{Chiyou}'s shop",
+            "method": "Buy it for 1200 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-4-guiseng",
+            "index": 4,
+            "name": "Guiseng",
+            "location": "@npc{Chiyou}'s shop",
+            "method": "Buy it for 1200 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-5-thunder-centipede",
+            "index": 5,
+            "name": "Thunder Centipede",
+            "location": "@npc{Chiyou}'s shop after prison",
+            "method": "Buy it for 1800 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-6-wall-climbing-gecko",
+            "index": 6,
+            "name": "Wall-climbing Gecko",
+            "location": "@npc{Chiyou}'s shop after prison",
+            "method": "Buy it for 1800 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-7-gutwrench-fruit",
+            "index": 7,
+            "name": "Gutwrench Fruit",
+            "location": "@npc{Chiyou}'s shop after prison",
+            "method": "Buy it for 3600 Jin.",
+            "missable": false,
+            "group": "Sold by Chiyou"
+          },
+          {
+            "id": "poison-8-medicinal-citrine",
+            "index": 8,
+            "name": "Medicinal Citrine",
+            "location": "@loc{Apeman Facility (Depths)}, top of the lift puzzle",
+            "method": "Solve the moving platform puzzle and open the chest.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-9-golden-yinglong-egg",
+            "index": 9,
+            "name": "Golden Yinglong Egg",
+            "location": "@loc{Yinglong Canal}, left side egg cluster",
+            "method": "Hit the green egg sac in the middle.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-10-molted-tianma-hide",
+            "index": 10,
+            "name": "Molted Tianma Hide",
+            "location": "@loc{Inner Warehouse}, bottom left",
+            "method": "Solve the container puzzle room and smash the vase.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-11-porcine-gem",
+            "index": 11,
+            "name": "Porcine Gem",
+            "location": "@loc{Galactic Dock}",
+            "method": "The Shaman gives it after you free the villagers.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-12-residual-hair",
+            "index": 12,
+            "name": "Residual Hair",
+            "location": "@loc{Factory (Production Area)}, top right of the rightmost building",
+            "method": "Pass the Brawler and smash the vase.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-13-plantago-frog",
+            "index": 13,
+            "name": "Plantago Frog",
+            "location": "@loc{Grotto of Scriptures (East)}, by the second parry test",
+            "method": "Jump up to the left before entering the test room and smash the jar.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-14-oriander",
+            "index": 14,
+            "name": "Oriander",
+            "location": "@loc{Sky Tower}, side ledge",
+            "method": "Dash through the red rope to the upper climbing wall, then dash right across the ropes to the vase.",
+            "missable": false,
+            "group": "Found in the world"
+          },
+          {
+            "id": "poison-15-turtle-scorpion",
+            "index": 15,
+            "name": "Turtle Scorpion",
+            "location": "@loc{Empyrean District (Living Area)}, rooftop",
+            "method": "Behind the Sniper, defeat the chest enemy.",
+            "missable": false,
+            "group": "Found in the world"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Col_All_Miniboss",
+      "displayName": "One Man Army",
+      "description": "Defeat every optional miniboss.",
+      "hidden": false,
+      "globalPercent": 25.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "2 hours",
+      "estMinutes": 120,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished",
+        "Ach_Misc_RoboFight",
+        "Ach_Op_Lear_Finished"
+      ],
+      "summary": "Defeat all 13 mini-bosses.",
+      "guide": {
+        "kind": "collectible",
+        "context": "@warn{Set up Robo Fight! before killing Tianshou.} Fight them all before @warn{Eigong's Vital Sanctum}, or rewind after an ending.",
+        "collectibles": [
+          {
+            "id": "mb-1-baichang",
+            "index": 1,
+            "name": "Baichang",
+            "location": "End of @loc{Apeman Facility (Elevator)}",
+            "method": "Story path.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-2-yanren",
+            "index": 2,
+            "name": "Yanren",
+            "location": "@loc{Central Transport Hub}",
+            "method": "Steer the @mechanic{Mystic Nymph} through the low route to power a platform, and ride on.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-3-jiaoduan",
+            "index": 3,
+            "name": "Jiaoduan",
+            "location": "@loc{Power Reservoir (East)}",
+            "method": "Hack the bridge past the lasers.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-4-shuigui",
+            "index": 4,
+            "name": "Shuigui",
+            "location": "@loc{Greenhouse}, big bell",
+            "method": "Hit the bell with @mechanic{Charged Strike}.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-5-kuiyan",
+            "index": 5,
+            "name": "Kuiyan",
+            "location": "@loc{Factory (Underground)}",
+            "method": "From the area you land in below the fire section, head left, drop down, and go right.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-6-shangui",
+            "index": 6,
+            "name": "Shangui",
+            "location": "@loc{Apeman Facility (Depths)}",
+            "method": "From the @mechanic{Root Node}, go up the shortcut rope, Air Dash left between the crystals, and hack the door.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-7-yinyue",
+            "index": 7,
+            "name": "Yinyue",
+            "location": "@loc{Abandoned Mines}",
+            "method": "Past the Sniper and the dog, fight it right of the healing station.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-8-tieyan",
+            "index": 8,
+            "name": "Tieyan",
+            "location": "@loc{Inner Warehouse}, above the ride platforms",
+            "method": "Dash out of the left side of the room first and destroy the barrier pylon.",
+            "missable": false,
+            "group": "Before prison"
+          },
+          {
+            "id": "mb-9-lieguan",
+            "index": 9,
+            "name": "Lieguan",
+            "location": "Village past the @loc{Underground Cave}",
+            "method": "Follow Shennong's rescue quest.",
+            "missable": false,
+            "group": "After prison"
+          },
+          {
+            "id": "mb-10-wuqiang",
+            "index": 10,
+            "name": "Wuqiang",
+            "location": "@loc{Factory (Production Area)}, past the hostile Shanhai",
+            "method": "Clear the Elite Rangers first, then drop onto the boss.",
+            "missable": false,
+            "group": "After prison"
+          },
+          {
+            "id": "mb-11-huanxian",
+            "index": 11,
+            "name": "Huanxian",
+            "location": "@loc{Cortex Center}, inside Lady Ethereal's Soulscape",
+            "method": "Fight it at the end of the platforming.",
+            "missable": false,
+            "group": "After prison"
+          },
+          {
+            "id": "mb-12-cixing",
+            "index": 12,
+            "name": "Cixing",
+            "location": "@loc{Grotto of Scriptures (West)}, outside Lear's tomb",
+            "method": "Clear the three parry tests, then take the lower path left of the elevator.",
+            "missable": false,
+            "group": "After prison"
+          },
+          {
+            "id": "mb-13-tianshou",
+            "index": 13,
+            "name": "Tianshou",
+            "location": "@loc{Empyrean District (Passages)}",
+            "method": "Use the @mechanic{Mystic Nymph} to shut off the water above it. See @item{Robo Fight!} first.",
+            "missable": false,
+            "group": "After prison"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Misc_Pot_Breaked",
+      "displayName": "What Have You Done?!",
+      "description": "Break the clay pot made by Shuanshuan",
+      "hidden": false,
+      "globalPercent": 18.7,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 minutes",
+      "estMinutes": 15,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A7_Finished"
+      ],
+      "lockoutStage": 4,
+      "summary": "Smash @npc{Shuanshuan}'s clay pot.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{If Shuanshuan gives the finished pot to Kuafu, this playthrough loses the achievement.} @npc{Kuafu} must be in the Pavilion.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Take the @item{Red Guifang Clay} from the chest at the right edge of @loc{Grotto of Scriptures (East)} and give it to @npc{Shuanshuan}."
+          },
+          {
+            "id": "step-2",
+            "text": "Rest at the Pavilion @mechanic{Root Node} and talk to him; @npc{Kuafu} builds him a pottery wheel."
+          },
+          {
+            "id": "step-3",
+            "text": "Rest again, then attack the large pot beside @npc{Shuanshuan} at once."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Misc_RoboFight",
+      "displayName": "Robo Fight!",
+      "description": "Defeat Tianshou while driving a robot.",
+      "hidden": false,
+      "globalPercent": 15.2,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 minutes",
+      "estMinutes": 10,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A10_Finished"
+      ],
+      "lockoutStage": 4,
+      "summary": "Defeat @enemy{Tianshou} while driving a robot.",
+      "guide": {
+        "kind": "standard",
+        "context": "@warn{Killing Tianshou without the robot loses the achievement for this playthrough.}",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "From the @loc{Empyrean District (Passages)} @mechanic{Root Node}, go right across the water platforming and hack the hatch and door with the @mechanic{Mystic Nymph} to open the robot's room."
+          },
+          {
+            "id": "step-2",
+            "text": "At the waterfall room, use the @mechanic{Mystic Nymph} above you to shut off the water and wake @enemy{Tianshou}."
+          },
+          {
+            "id": "step-3",
+            "text": "Dodge past the boss, hack the robot, and finish the boss with it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Misc_Coin_Sold",
+      "displayName": "Stonks!",
+      "description": "Recycle Shuanshuan's coin.",
+      "hidden": false,
+      "globalPercent": 27.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 minutes",
+      "estMinutes": 5,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_Jail_Finished"
+      ],
+      "summary": "Recycle @item{Shuanshuan's Coin}.",
+      "guide": {
+        "kind": "standard",
+        "context": "@npc{Kuafu} must be in the Pavilion.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Hand @npc{Shuanshuan} both the @item{Tiandao Academy Periodical} and the @item{Multi-tool Kit}. @item{Gimme Gimme} shows where to find them."
+          },
+          {
+            "id": "step-2",
+            "text": "Keep resting and talking to him until the follow-up scenes for both gifts have played."
+          },
+          {
+            "id": "step-3",
+            "text": "After escaping prison, watch him add the coin design to the @mechanic{3D Printer}."
+          },
+          {
+            "id": "step-4",
+            "text": "Create the coin for 100 Jin, then recycle it."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Misc_Fish_Killed",
+      "displayName": "You Bastard...",
+      "description": "Obtain map data from Shanhai 9000 by force.",
+      "hidden": false,
+      "globalPercent": 27.9,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 minutes",
+      "estMinutes": 20,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A1_Finished"
+      ],
+      "lockoutStage": 4,
+      "summary": "Take map data from a @npc{Shanhai} robot by force.",
+      "guide": {
+        "kind": "standard",
+        "context": "Force closes @item{Repurposed} on that save, and buying every chip closes this one. Back up the save to get both in one playthrough.",
+        "steps": [
+          {
+            "id": "step-1",
+            "text": "Repair the @npc{Shanhai 9000} in the Pavilion for 100 Jin so other robots offer their chips."
+          },
+          {
+            "id": "step-2",
+            "text": "In @loc{Power Reservoir (Central)}, do not pick an option at the @npc{Shanhai} yet. Rest at a @mechanic{Root Node}, quit, and copy the @mechanic{NineSols} save folder from @mechanic{AppData\\LocalLow\\RedCandleGames}."
+          },
+          {
+            "id": "step-3",
+            "text": "Ask for the chip and choose to remove it by force."
+          },
+          {
+            "id": "step-4",
+            "text": "After the unlock, quit, put the copied folder back, and pay 400 Jin for the chip instead."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Ach_Op_XuanXuan_Finished",
+      "displayName": "Gimme Gimme",
+      "description": "Establish a deep relationship with Shuanshuan.",
+      "hidden": false,
+      "globalPercent": 32.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "2 hours",
+      "estMinutes": 120,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Ach_Main_A7_Finished"
+      ],
+      "summary": "Complete 24 of @npc{Shuanshuan}'s 36 artifact scenes.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Each artifact you give him counts, and so do its follow-up scenes. After each gift, rest at the Pavilion and talk to him again. Some follow-ups need @npc{Kuafu} there. These scenes stop at @warn{Eigong's Vital Sanctum} until you rewind after an ending.",
+        "collectibles": [
+          {
+            "id": "artifact-1-four-treasures-of-the-study",
+            "index": 1,
+            "name": "Four Treasures of the Study",
+            "location": "@loc{Central Transport Hub}, bottom right room",
+            "method": "Parry and hack the statue robots (one needs a Kick parry), then open the chest.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "artifact-2-ancient-sheet-music",
+            "index": 2,
+            "name": "Ancient Sheet Music",
+            "location": "@loc{Lake Yaochi Ruins}, Daybreak Tower bell room",
+            "method": "Talk to the figure.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "artifact-3-multi-tool-kit",
+            "index": 3,
+            "name": "Multi-tool Kit",
+            "location": "@loc{Power Reservoir (Central)}, left part",
+            "method": "Open the chest.",
+            "missable": false,
+            "group": "Early areas"
+          },
+          {
+            "id": "artifact-4-unknown-seed",
+            "index": 4,
+            "name": "Unknown Seed",
+            "location": "@loc{Greenhouse}, above the Root Node",
+            "method": "Hack the water off, drop down, and smash the vases.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-5-ready-to-eat-rations",
+            "index": 5,
+            "name": "Ready-to-Eat Rations",
+            "location": "@loc{Agrarian Hall}, after @enemy{Goumang}",
+            "method": "Open the chest.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-6-qiankun-board",
+            "index": 6,
+            "name": "Qiankun Board",
+            "location": "@loc{Grotto of Scriptures (Entry)}, right of the Root Node",
+            "method": "Enter from the right side and open the chest.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-7-tiandao-academy-periodical",
+            "index": 7,
+            "name": "Tiandao Academy Periodical",
+            "location": "@loc{Tiandao Research Center}, first visit",
+            "method": "Past the Warden, attack the shelf on the left after the scene.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-8-kunlun-immortal-portrait",
+            "index": 8,
+            "name": "Kunlun Immortal Portrait",
+            "location": "@loc{Cortex Center}, far left",
+            "method": "Open the chest.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-9-gm-fertilizer-first",
+            "index": 9,
+            "name": "GM Fertilizer (first)",
+            "location": "@loc{Factory (Great Hall)}, top right puzzle room",
+            "method": "Solve the left side of the puzzle, hack the console, and hit the item that drops.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-10-fusang-amulet",
+            "index": 10,
+            "name": "Fusang Amulet",
+            "location": "@loc{Apeman Facility (Depths)}, upper left",
+            "method": "Ride the containers from Factory (Underground) and open the chest.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-11-virtual-reality-device",
+            "index": 11,
+            "name": "Virtual Reality Device",
+            "location": "@loc{Outer Warehouse}, top",
+            "method": "Open the chest near the hack point.",
+            "missable": false,
+            "group": "Middle areas"
+          },
+          {
+            "id": "artifact-12-antique-vinyl-record",
+            "index": 12,
+            "name": "Antique Vinyl Record",
+            "location": "@loc{Boundless Repository}, vault",
+            "method": "Open the rightmost chest.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "artifact-13-sword-of-jie",
+            "index": 13,
+            "name": "Sword of Jie",
+            "location": "@loc{Shengwu Hall}",
+            "method": "Open the chest before the relic display.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "artifact-14-red-guifang-clay",
+            "index": 14,
+            "name": "Red Guifang Clay",
+            "location": "@loc{Grotto of Scriptures (East)}, right edge",
+            "method": "Open the chest. See @item{What Have You Done?!} before giving it.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "artifact-15-gm-fertilizer-second",
+            "index": 15,
+            "name": "GM Fertilizer (second)",
+            "location": "@loc{Sky Tower}, by the top Root Node",
+            "method": "Open the chest.",
+            "missable": false,
+            "group": "Late areas"
+          },
+          {
+            "id": "artifact-16-penglai-recipe-collection",
+            "index": 16,
+            "name": "Penglai Recipe Collection",
+            "location": "@loc{Empyrean District (Living Area)}, top of a residential tower",
+            "method": "Open the chest on the second floor.",
+            "missable": false,
+            "group": "Late areas"
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "Ach_Main_A1_Finished",
+    "Ach_Misc_Fish_Killed",
+    "Ach_Main_A2_Finished",
+    "Ach_Main_A3_Finished",
+    "Ach_Op_A3MusicBell_Finished",
+    "Ach_Main_A4_Finished",
+    "Ach_Main_Jail_Finished",
+    "Ach_Op_Poison_Jie",
+    "Ach_Misc_Coin_Sold",
+    "Ach_Op_Save_Village",
+    "Ach_Main_A5_Finished",
+    "Ach_Main_A7_Finished",
+    "Ach_Misc_Pot_Breaked",
+    "Ach_Op_XuanXuan_Finished",
+    "Ach_Op_Lear_Finished",
+    "Ach_Main_A10_Finished",
+    "Ach_Misc_RoboFight",
+    "Ach_Op_AllFish_Saved",
+    "Ach_Op_A9MusicBell_Finished",
+    "Ach_Col_All_Jade",
+    "Ach_Op_MagicalBean_Finished",
+    "Ach_Col_All_Health",
+    "Ach_Op_Shennong_Finished",
+    "Ach_Main_A9_Finished",
+    "Ach_Col_All_Miniboss",
+    "Ach_Op_Cat_Founded",
+    "Ach_Op_9000_Finished",
+    "Ach_Col_All_Arrow",
+    "Ach_Op_ChiYou_Finished",
+    "Ach_Col_Skill_Finished",
+    "Ach_Col_All_Item",
+    "Ach_Main_A11_Finished",
+    "Ach_Main_NormalMode_Finished",
+    "Ach_Main_Bad_End",
+    "Ach_Main_Good_End"
+  ]
+}

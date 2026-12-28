@@ -1,0 +1,2991 @@
+{
+  "game": {
+    "appid": 678960,
+    "slug": "code-vein",
+    "title": "CODE VEIN",
+    "version": "1.0",
+    "lastPatchChecked": "2026-10-07",
+    "estTotalHours": 75,
+    "difficultyRating": 5,
+    "minPlaythroughs": 3,
+    "createdAt": "2026-12-28"
+  },
+  "roadmap": [
+    {
+      "step": 1,
+      "title": "Early areas",
+      "description": "Play with a partner and watch your level so Gifts keep earning experience. Collect vestiges as you go, but keep at least one Eos vestige unrestored.",
+      "achievementRefs": [
+        "Id39",
+        "Id07",
+        "Id43",
+        "Id32",
+        "Id11",
+        "Id20",
+        "Id22",
+        "Id33",
+        "Id23",
+        "Id21"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Successors",
+      "description": "Collect each Successor's vestiges and hand them in before the fight, then restore the memory. Pick up depth maps and side requests on the way.",
+      "achievementRefs": [
+        "Id12",
+        "Id18",
+        "Id17",
+        "Id24",
+        "Id38",
+        "Id36",
+        "Id37",
+        "Id35",
+        "Id10",
+        "Id14",
+        "Id25",
+        "Id26",
+        "Id27",
+        "Id28",
+        "Id34"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Finish playthrough 1",
+      "description": "Clear the last areas, activate every mistle, then beat the final boss twice for both versions of Dweller in the Dark.",
+      "achievementRefs": [
+        "Id29",
+        "Id47",
+        "Id19",
+        "Id15",
+        "Id16",
+        "Id06",
+        "Id30",
+        "Id42",
+        "Id05",
+        "Id44"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "New Game Plus twice",
+      "description": "Restore nobody for Heirs, then restore one Successor for To Eternity. This also finishes the Blood Codes.",
+      "achievementRefs": [
+        "Id40",
+        "Id41",
+        "Id04",
+        "Id13"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Long grinds",
+      "description": "Finish Gift purchases, presents and Marks of Honor in any order.",
+      "achievementRefs": [
+        "Id03",
+        "Id08",
+        "Id09",
+        "Id01"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "apiName": "Id01",
+      "displayName": "Revenant Preeminent",
+      "description": "Unlocked all other achievements",
+      "hidden": false,
+      "globalPercent": 2.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "1 min",
+      "estMinutes": 1,
+      "stage": 5,
+      "confidence": "verified",
+      "summary": "Unlock every other achievement.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id01-s1",
+            "text": "Finish all the other achievements. The longest job is usually Exalted Reputation.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id03",
+      "displayName": "Gift Gatherer",
+      "description": "Learn 150 Gifts (excluding those learned when acquiring a blood code)",
+      "hidden": false,
+      "globalPercent": 10.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id14"
+      ],
+      "summary": "Buy 150 Gifts, not counting those that come with a Blood Code.",
+      "guide": {
+        "kind": "standard",
+        "context": "This usually takes until a second or third playthrough.",
+        "steps": [
+          {
+            "id": "Id03-s1",
+            "text": "Keep buying Gifts from every Blood Code as you get Haze, until you have bought 150.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id04",
+      "displayName": "Determiner of Fate",
+      "description": "View every ending",
+      "hidden": false,
+      "globalPercent": 2.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id40",
+        "Id41",
+        "Id42"
+      ],
+      "lockoutStage": 4,
+      "summary": "View all three endings, including both versions of Dweller in the Dark.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Plan on three playthroughs on one character. Restore every Eos vestige too early and the plain Dweller in the Dark costs a fourth.",
+        "collectibles": [
+          {
+            "id": "Id04-c1",
+            "index": 1,
+            "name": "Dweller in the Dark (first version)",
+            "location": "Playthrough 1",
+            "method": "Restore all four Successors, but not every Eos vestige, then beat the final boss."
+          },
+          {
+            "id": "Id04-c2",
+            "index": 2,
+            "name": "Dweller in the Dark (extra scene)",
+            "location": "Same save",
+            "method": "After the credits, load the save from the title screen. Restore every Eos vestige with @npc{Io}, then beat the boss again."
+          },
+          {
+            "id": "Id04-c3",
+            "index": 3,
+            "name": "Heirs",
+            "location": "Playthrough 2",
+            "method": "Start New Game Plus at the large door at Home Base. Restore no Successor."
+          },
+          {
+            "id": "Id04-c4",
+            "index": 4,
+            "name": "To Eternity",
+            "location": "Playthrough 3",
+            "method": "Restore one to three Successors, not all four."
+          }
+        ],
+        "ordered": true
+      }
+    },
+    {
+      "apiName": "Id44",
+      "displayName": "Mender of Minds",
+      "description": "Restore all Vestiges",
+      "hidden": false,
+      "globalPercent": 9.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "7 h",
+      "estMinutes": 420,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id38"
+      ],
+      "summary": "Restore every vestige.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Hand each part to @npc{Io} at Home Base. Story vestiges arrive on their own. For the Depths rows, get each map as in Deep Trailblazer and give it to @npc{Davis}. Do not restore every Eos vestige before your first ending. In New Game Plus, pick up parts again if you need them.",
+        "collectibles": [
+          {
+            "id": "Id44-c1",
+            "index": 1,
+            "name": "Prometheus Part A",
+            "location": "Entrance: up the stairs, right wall, under a wrecked bus",
+            "method": "Pick it up.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c2",
+            "index": 2,
+            "name": "Hunter Part C",
+            "location": "Reaching the parking garage, behind the boxes on the left",
+            "method": "Break the boxes.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c3",
+            "index": 3,
+            "name": "Hunter Part B",
+            "location": "Below the garage, go to the far left of the crossroads, then head right; two red tanks on the left",
+            "method": "Break the tanks.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c4",
+            "index": 4,
+            "name": "Prometheus Part C",
+            "location": "Cliff face with hanging enemies, then straight on to the digging Lost; by the two on the right",
+            "method": "Pick it up.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c5",
+            "index": 5,
+            "name": "Hunter Part A",
+            "location": "Under the parking garage, a staircase blocked by boxes",
+            "method": "Break the boxes.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c6",
+            "index": 6,
+            "name": "Hunter Part D",
+            "location": "From those stairs, across the chasm past the large Lost and snipers, rightmost overhang",
+            "method": "Pick it up.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c7",
+            "index": 7,
+            "name": "Prometheus Part D",
+            "location": "Park Ruins: down the ladder, behind the angel statue",
+            "method": "Pick it up.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c8",
+            "index": 8,
+            "name": "Prometheus Part B",
+            "location": "Back up from the park, at the path fork, behind the large Lost on the right",
+            "method": "Kill the Lost first.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id44-c9",
+            "index": 9,
+            "name": "Atlas Part A",
+            "location": "From the Entrance mistle drop off the right by the lever; rocky ramp, between two winged Lost",
+            "method": "Pick it up.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c10",
+            "index": 10,
+            "name": "Atlas Part C",
+            "location": "From Atlas Part A, down the opposite ramp, hug the right wall to a corrupted mistle, head right into the C-shaped area",
+            "method": "Pick it up.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c11",
+            "index": 11,
+            "name": "Assassin Part D",
+            "location": "From the ramp up to the two winged Lost, go straight ahead up another ramp; beside a large Lost",
+            "method": "Pick it up.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c12",
+            "index": 12,
+            "name": "Assassin Part B",
+            "location": "From Assassin Part D, down the opposite ramp, hook right up a close ramp to a chest. Come back down that same ramp and keep left past two lamps",
+            "method": "The vestige is behind the small metal door.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c13",
+            "index": 13,
+            "name": "Assassin Part C",
+            "location": "Hills of Deception mistle: to the left of it",
+            "method": "Pick it up.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c14",
+            "index": 14,
+            "name": "Atlas Part B",
+            "location": "Hills of Deception mistle: to the right, near the lever",
+            "method": "Pick it up.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c15",
+            "index": 15,
+            "name": "Assassin Part A",
+            "location": "Behind the Eagle Key gate near the blood spring: straight ahead, then follow the path right",
+            "method": "Kill the heavy-sword elite near the spring for the @item{Rusted Sluiced Key}, use it on the next lever, then kill the blue-clawed tentacled enemy for the @item{Eagle Key}.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c16",
+            "index": 16,
+            "name": "Atlas Part D",
+            "location": "After draining the sluice, drop off right away on the right and follow the path right to the end",
+            "method": "Past the Eagle Key gate, kill the seated elite on the right for the @item{Moss-covered Key} and use it on the lever.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id44-c17",
+            "index": 17,
+            "name": "Darkseeker Part B",
+            "location": "Entrance mistle: ahead, drop right onto the root platform, ladder past three enemies",
+            "method": "Pick it up.",
+            "group": "Dried-Up Trenches"
+          },
+          {
+            "id": "Id44-c18",
+            "index": 18,
+            "name": "Darkseeker Part A",
+            "location": "Past the Decayed Ship Interior mistle, climb to the metal shack roof, drop off it, turn left where two large Lost climb up",
+            "method": "Look behind the boxes.",
+            "group": "Dried-Up Trenches"
+          },
+          {
+            "id": "Id44-c19",
+            "index": 19,
+            "name": "Isis Part B",
+            "location": "Entrance mistle: down to the round area, centre path, right, left, right",
+            "method": "Survive the ambush in that room.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id44-c20",
+            "index": 20,
+            "name": "Isis Part C",
+            "location": "From Artifice Tower, through the towers, down to a ledge, then down again to a large Lost",
+            "method": "Pick it up.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id44-c21",
+            "index": 21,
+            "name": "Isis Part E",
+            "location": "Cathedral Perimeter: climb for the Shoddy Key, down four ladders, cross the bridge, open the big door, take the centre stairs down, two flights up to a new tower, centre stairs up",
+            "method": "Peer down into the centre of the big Lost's chamber.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id44-c22",
+            "index": 22,
+            "name": "Isis Part A",
+            "location": "Above the Inner Tower, the Shoddy Key door: drop down the centre hole, out a window, without dropping lower",
+            "method": "Kill the corrupted enemy on the path and break the crates.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id44-c23",
+            "index": 23,
+            "name": "Isis Part D",
+            "location": "Cutscene before the Successor of the Ribcage arena",
+            "method": "Given automatically.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id44-c24",
+            "index": 24,
+            "name": "Fionn Part A",
+            "location": "Entrance mistle: past the large Lost and two dogs, roll off the ledge on the left",
+            "method": "Pick it up.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id44-c25",
+            "index": 25,
+            "name": "Fionn Part B",
+            "location": "Past the chest (the floor breaks), straight on where the path splits",
+            "method": "Pick it up.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id44-c26",
+            "index": 26,
+            "name": "Fionn Part C",
+            "location": "Iceless Falls mistle: path down to the right into a cave, left branch",
+            "method": "Ignore the purple crystal branch.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id44-c27",
+            "index": 27,
+            "name": "Fionn Part D",
+            "location": "Snowfield Summit mistle: straight down to the ruined building, by the strong ice Lost",
+            "method": "Pick it up.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id44-c28",
+            "index": 28,
+            "name": "Eos Part A",
+            "location": "Where Cyllene stood, after the Successor of the Breath",
+            "method": "Pick it up.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id44-c29",
+            "index": 29,
+            "name": "Artemis Part C",
+            "location": "Entrance mistle: the straight path at the first split",
+            "method": "Pick it up.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c30",
+            "index": 30,
+            "name": "Artemis Part A",
+            "location": "Right path, after the cutscene right again, then left to a low overhang with three poison blobs",
+            "method": "Look around the corner on the left.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c31",
+            "index": 31,
+            "name": "Artemis Part D",
+            "location": "Up the rocky slope with sniper Lost, up the next slope, drop off the left at the end",
+            "method": "Pick it up.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c32",
+            "index": 32,
+            "name": "Survivor Part B",
+            "location": "From the drop after the second rocky slope, loop around the right corner; beside a corrupted mistle",
+            "method": "Pick it up.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c33",
+            "index": 33,
+            "name": "Survivor Part A",
+            "location": "From Towering Crags, up to the split, take the left branch into the large thorn room",
+            "method": "Pick it up.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c34",
+            "index": 34,
+            "name": "Artemis Part B",
+            "location": "Accumulator Ruins mistle: right to the metal door; it is on the left in front of it",
+            "method": "Pick it up.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c35",
+            "index": 35,
+            "name": "Survivor Part C",
+            "location": "Accumulator Ruins mistle: it is visible across the chasm",
+            "method": "Hug the left side to get around to it.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id44-c36",
+            "index": 36,
+            "name": "Scathach Part A",
+            "location": "Entrance mistle: left past the fire geysers, down the ladders, right of the big stone stairs",
+            "method": "Pick it up.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c37",
+            "index": 37,
+            "name": "Scathach Part C",
+            "location": "Right at the split to the chest, drop to the blue Lost, loop left up a ladder, left, drop down",
+            "method": "It sits by the red and white barriers.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c38",
+            "index": 38,
+            "name": "Scathach Part D",
+            "location": "First left after that, past a corrupted mistle, near a wrecked taxi",
+            "method": "Pick it up.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c39",
+            "index": 39,
+            "name": "Scathach Part E",
+            "location": "Razed Cityscape: past the greatsword Lost, left to a three-way crossroads, right path",
+            "method": "Pick it up.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c40",
+            "index": 40,
+            "name": "Scathach Part B",
+            "location": "Same crossroads, straight ahead",
+            "method": "Pick it up.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c41",
+            "index": 41,
+            "name": "Eos Part B",
+            "location": "Where Thebe stood, after the Successor of the Claw",
+            "method": "Pick it up.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id44-c42",
+            "index": 42,
+            "name": "Harmonia Part B",
+            "location": "After the entrance mistle, up the stairs, straight to the next junction, left, behind an insect Lost",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c43",
+            "index": 43,
+            "name": "Harmonia Part A",
+            "location": "From the split at the stairs, right path to the end of the street, then right",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c44",
+            "index": 44,
+            "name": "Harmonia Part C",
+            "location": "Left path at that split, ladder by the boxes, end of the walkway",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c45",
+            "index": 45,
+            "name": "Harmonia Part D",
+            "location": "Sunken Ruins: past the boulders, straight at the three-way, behind the dragon-head enemies",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c46",
+            "index": 46,
+            "name": "Harmonia Part E",
+            "location": "Past the large insect to the right of the Part D dragon heads, cross the sand, go left to the end by another insect Lost",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c47",
+            "index": 47,
+            "name": "Eos Part C",
+            "location": "Where Themisto stood, after the Successor of the Throat",
+            "method": "Pick it up.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id44-c48",
+            "index": 48,
+            "name": "Warrior Part A",
+            "location": "Crypt Spire: past two lever doors take the right stairs, pull the lever in the tower centre, kill the large knight in the next tower",
+            "method": "Open the next door with his @item{Bloodstained Key}, pull the lever past it, run down the hall, loop right and break the boxes.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id44-c49",
+            "index": 49,
+            "name": "Hephaestus Part B",
+            "location": "From the Warrior Part A room, pull the centre lever, go on to three knights, use the next lever, enter the tower centre and ride the elevator down",
+            "method": "Get the @item{Warped Key} from the knights. Go out the door, turn right and check the big red tanks.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id44-c50",
+            "index": 50,
+            "name": "Hephaestus Part C",
+            "location": "Back up, left path into the next tower, on to the next lever, room on the right",
+            "method": "Pick it up.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id44-c51",
+            "index": 51,
+            "name": "Hephaestus Part A",
+            "location": "A lever lowers a ladder; go up it and on to a second elevator",
+            "method": "Do not ride it. Break the boxes behind it.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id44-c52",
+            "index": 52,
+            "name": "Eos Part D",
+            "location": "Outskirts: left at the first split, drop behind the large Lost, two bridges to the container yard",
+            "method": "Climb the ladder on the right to the ledge in the top right.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id44-c53",
+            "index": 53,
+            "name": "Eos Part E",
+            "location": "Center: after the rafters and the stairs down, take the left side at the split to the small boss",
+            "method": "Kill her.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id44-c54",
+            "index": 54,
+            "name": "Eos Part F",
+            "location": "Far exit of that arena, to the elevator: break the right-hand boxes toward a ladder",
+            "method": "Do not go down; look left.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id44-c55",
+            "index": 55,
+            "name": "Hermes Part A",
+            "location": "Den of the Dead mistle: path south, right at both splits, among the slimes by the red container",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c56",
+            "index": 56,
+            "name": "Hermes Part B",
+            "location": "Town of Sacrifice: path right of the metal door, centre path at the three-way",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c57",
+            "index": 57,
+            "name": "Hermes Part C",
+            "location": "Swirling Flood: top path from the mistle, straight to the urchins, on the right",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c58",
+            "index": 58,
+            "name": "Hermes Part D",
+            "location": "Cliffs of Rust mistle: path south, left at the first split and left again",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c59",
+            "index": 59,
+            "name": "Scout Part A",
+            "location": "Silent White: go right of the metal door (as you face it), just short of the mini-boss corridor",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c60",
+            "index": 60,
+            "name": "Scout Part B",
+            "location": "Misty Ruins: back to the metal door, top left path, top left corner",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c61",
+            "index": 61,
+            "name": "Scout Part C",
+            "location": "Arachnid Grotto: forward past the staircase, behind a large purple Lost",
+            "method": "Pick it up.",
+            "group": "Depths"
+          },
+          {
+            "id": "Id44-c62",
+            "index": 62,
+            "name": "Scout Part D",
+            "location": "Zero District: straight to the large white Lost, left past the truck",
+            "method": "Pick it up.",
+            "group": "Depths"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id05",
+      "displayName": "Deep Trailblazer",
+      "description": "Explore every part of the depths",
+      "hidden": false,
+      "globalPercent": 7.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "2 h",
+      "estMinutes": 120,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id19"
+      ],
+      "summary": "Visit all 12 depths.",
+      "guide": {
+        "kind": "collectible",
+        "context": "You only need to enter each depth, not clear it. Give each new map to @npc{Davis} at Home Base to travel there.",
+        "collectibles": [
+          {
+            "id": "Id05-c1",
+            "index": 1,
+            "name": "Den of the Dead",
+            "location": "Tunnel past Shang at the Outer Crossroads, Ruined City Underground, at the first fork",
+            "method": "Take the map by the corpse on the left."
+          },
+          {
+            "id": "Id05-c2",
+            "index": 2,
+            "name": "Den of Darkness",
+            "location": "Outer Crossroads after Oliver",
+            "method": "Talk to @npc{Shang}."
+          },
+          {
+            "id": "Id05-c3",
+            "index": 3,
+            "name": "Town of Sacrifice",
+            "location": "Dried-Up Trenches, roof of the metal shack",
+            "method": "Climb the ladder and search the corpse."
+          },
+          {
+            "id": "Id05-c4",
+            "index": 4,
+            "name": "Flood of Impurity",
+            "location": "Park Ruins, after the long Home Base cutscene",
+            "method": "Use the statue down the ladder, follow the path, climb the long ladder and check the nook behind you."
+          },
+          {
+            "id": "Id05-c5",
+            "index": 5,
+            "name": "Cliffs of Rust",
+            "location": "Parking Garage, after the Butterfly",
+            "method": "Talk to the @npc{Self-Important Revenant}, kill the large Lost at Park Ruins and report back. After the Successor of the Breath, meet them at the Decayed Ship Interior for the map."
+          },
+          {
+            "id": "Id05-c6",
+            "index": 6,
+            "name": "Arachnid Grotto",
+            "location": "Dried-Up Trenches Entrance, after the Despot",
+            "method": "Talk to @npc{Gustav}. Collect reports at Parking Garage, Outlook Tower and Observatory Site and hand in all three. Once the Gilded Hunter is dead, meet him at Accumulator Ruins for the map."
+          },
+          {
+            "id": "Id05-c7",
+            "index": 7,
+            "name": "Swirling Flood",
+            "location": "Shang, Outer Crossroads",
+            "method": "First beat the Successor of the Ribcage. Fetch @npc{Shang}'s item from Den of Darkness for him. Warp away and back, talk, survive the ambush, talk again, then warp once more to get the map."
+          },
+          {
+            "id": "Id05-c8",
+            "index": 8,
+            "name": "Silent White",
+            "location": "Shang, Outer Crossroads; item in Swirling Flood",
+            "method": "With the Successor of the Breath beaten, talk to @npc{Shang} for the errand. His item lies along the lower path; deliver it, leave for Home Base, come back and collect the map."
+          },
+          {
+            "id": "Id05-c9",
+            "index": 9,
+            "name": "Rocky Ruins",
+            "location": "Natural Cavern Depths",
+            "method": "Self-Important Revenant: kill the Cliffs of Rust target and report at the Decayed Ship Interior. At the Butterfly Nest, take the request, fetch the Mistle Agent from the Research Facility Area, hand it over, leave and talk again. Clear the Crypt Spire. @npc{Richard} at Hills of Deception: talk, find the sleeping bag and give it to him. At Ridge Entrance, below the two dogs: talk, kill the marked Lost, report. At Natural Cavern Depths: talk, kill the marked enemy, report, warp away and back, and talk once more.",
+            "note": "If Richard is missing, talk to the Revenant again at the Butterfly Nest, then return to the title screen."
+          },
+          {
+            "id": "Id05-c10",
+            "index": 10,
+            "name": "Misty Ruins",
+            "location": "Crypt Spire, behind a door worked by a lever",
+            "method": "Use the lever that drops a ladder, climb to the fork and go right to a second lever. It opens a door; take the right-hand path at the next split."
+          },
+          {
+            "id": "Id05-c11",
+            "index": 11,
+            "name": "Zero District",
+            "location": "After the Queen's Knight Reborn",
+            "method": "Continue down the ladder; the map is on the left."
+          },
+          {
+            "id": "Id05-c12",
+            "index": 12,
+            "name": "Void District",
+            "location": "Provisional Government Center, the long corridor before Dominic",
+            "method": "Turn down the left branch before Dominic. Break the boxes and go down the first ladder, follow the left way, smash the far boxes and climb the second ladder."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id06",
+      "displayName": "Miasma Manager",
+      "description": "Activate all mistles",
+      "hidden": false,
+      "globalPercent": 20.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id19"
+      ],
+      "summary": "Activate all 51 mistles.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Normal mistles need activating again in New Game Plus, so finish this in one playthrough.",
+        "collectibles": [
+          {
+            "id": "Id06-c1",
+            "index": 1,
+            "name": "Home Base",
+            "location": "Next to Davis",
+            "method": "Activate it.",
+            "group": "Home Base"
+          },
+          {
+            "id": "Id06-c2",
+            "index": 2,
+            "name": "Training Area",
+            "location": "Inside Home Base",
+            "method": "Activate it.",
+            "group": "Home Base"
+          },
+          {
+            "id": "Id06-c3",
+            "index": 3,
+            "name": "Underground Area",
+            "location": "Right after the intro",
+            "method": "Activate it.",
+            "group": "Ruined City Underground"
+          },
+          {
+            "id": "Id06-c4",
+            "index": 4,
+            "name": "Natural Cavern",
+            "location": "The fork past the attack on Oliver",
+            "method": "Activate it.",
+            "group": "Ruined City Underground"
+          },
+          {
+            "id": "Id06-c5",
+            "index": 5,
+            "name": "Natural Cavern Depths",
+            "location": "Just past the restored Bloodspring",
+            "method": "Activate it.",
+            "group": "Ruined City Underground"
+          },
+          {
+            "id": "Id06-c6",
+            "index": 6,
+            "name": "Outer Crossroads",
+            "location": "Near where Shang appears",
+            "method": "Activate it.",
+            "group": "Ruined City Underground"
+          },
+          {
+            "id": "Id06-c7",
+            "index": 7,
+            "name": "Ruined City Entrance",
+            "location": "Far end of the entrance tunnel",
+            "method": "Activate it.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id06-c8",
+            "index": 8,
+            "name": "Parking Garage",
+            "location": "One level down after the large Lost",
+            "method": "Activate it.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id06-c9",
+            "index": 9,
+            "name": "Park Ruins",
+            "location": "Top left of the small park",
+            "method": "Activate it.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id06-c10",
+            "index": 10,
+            "name": "Poisonous Butterfly Nest",
+            "location": "In front of you after the Butterfly",
+            "method": "Activate it.",
+            "group": "Ruined City Center"
+          },
+          {
+            "id": "Id06-c11",
+            "index": 11,
+            "name": "Trenches Entrance",
+            "location": "It appears ahead once the arrival cutscene ends",
+            "method": "Activate it.",
+            "group": "Dried-Up Trenches"
+          },
+          {
+            "id": "Id06-c12",
+            "index": 12,
+            "name": "Decayed Ship Interior",
+            "location": "Left of the shack, drop down, right root path",
+            "method": "Activate it.",
+            "group": "Dried-Up Trenches"
+          },
+          {
+            "id": "Id06-c13",
+            "index": 13,
+            "name": "Frozen Seabed",
+            "location": "Down the next ladder",
+            "method": "Activate it.",
+            "group": "Dried-Up Trenches"
+          },
+          {
+            "id": "Id06-c14",
+            "index": 14,
+            "name": "Howling Pit Entrance",
+            "location": "From the Parking Garage mistle, drop down the ledges of the giant hole at the Ruined City Center crossroads",
+            "method": "Activate it.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id06-c15",
+            "index": 15,
+            "name": "Hills of Deception",
+            "location": "At the far right end of the pit, climb the slope to the blood spring; a cutscene plays",
+            "method": "Activate it.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id06-c16",
+            "index": 16,
+            "name": "Bottomless Shore",
+            "location": "Past the gate by the blood spring, after draining the water, right path at the lever split",
+            "method": "Get the Rusted Sluiced Key from a heavy-sword elite for a lever, then the Eagle Key from a blue-clawed enemy. Past its gate, a seated elite holds the Moss-covered Key for the drain lever.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id06-c17",
+            "index": 17,
+            "name": "Derelict Oil Rig",
+            "location": "After the Invading Executioner",
+            "method": "Activate it.",
+            "group": "Howling Pit"
+          },
+          {
+            "id": "Id06-c18",
+            "index": 18,
+            "name": "Cathedral Entrance",
+            "location": "Past the long ladder",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c19",
+            "index": 19,
+            "name": "Artifice Tower",
+            "location": "Past the halberd Lost tower",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c20",
+            "index": 20,
+            "name": "Outlook Tower",
+            "location": "Top of a circular staircase",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c21",
+            "index": 21,
+            "name": "Gated Room",
+            "location": "Climb the long ladder in the round room, then go down the next one",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c22",
+            "index": 22,
+            "name": "Cathedral Perimeter",
+            "location": "In the tower ahead, on the right",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c23",
+            "index": 23,
+            "name": "Inner Tower",
+            "location": "Cross the Perimeter bridge and big door, go down then up to the large Lost room, enter the next tower, climb its centre stairs and leave by the right window; the mistle is up the stairs",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c24",
+            "index": 24,
+            "name": "Cathedral Front",
+            "location": "Behind the locked door past the Shoddy Key door",
+            "method": "The Shoddy Key tops the outside ladders of the Perimeter towers. The Ornate Key for the locked door is in a chest up the ladder by the corrupted mistle near Inner Tower.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c25",
+            "index": 25,
+            "name": "Crypt of the Ribcage",
+            "location": "Back where Aurora stood, after the boss",
+            "method": "Activate it.",
+            "group": "Cathedral of Sacred Blood"
+          },
+          {
+            "id": "Id06-c26",
+            "index": 26,
+            "name": "Research Facility Area",
+            "location": "After the Argent Wolf Berserker; accept the vestige prompt and follow the path",
+            "method": "Activate it.",
+            "group": "Memory of the Player"
+          },
+          {
+            "id": "Id06-c27",
+            "index": 27,
+            "name": "Military Storehouse",
+            "location": "Right-hand building past the trucks, before the giant spike",
+            "method": "Activate it.",
+            "group": "Memory of the Player"
+          },
+          {
+            "id": "Id06-c28",
+            "index": 28,
+            "name": "Main Battlefield",
+            "location": "Kill the enemy behind the warehouses for the Old Shutter Key, open the shutter by the last mistle",
+            "method": "Activate it.",
+            "group": "Memory of the Player"
+          },
+          {
+            "id": "Id06-c29",
+            "index": 29,
+            "name": "Ridge Entrance",
+            "location": "Through the large door by the Inner Tower mistle",
+            "method": "Activate it.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id06-c30",
+            "index": 30,
+            "name": "Iceless Falls",
+            "location": "From the Ridge Entrance, continue beyond the chest; where the way forks, head left to the waterfall",
+            "method": "Activate it.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id06-c31",
+            "index": 31,
+            "name": "Snowfield Summit",
+            "location": "Cave left of the Iceless Falls mistle, up the path",
+            "method": "Activate it.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id06-c32",
+            "index": 32,
+            "name": "Observatory Site",
+            "location": "Upper ruins path, near a ladder",
+            "method": "Activate it.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id06-c33",
+            "index": 33,
+            "name": "Crypt of the Breath",
+            "location": "After the boss and cutscenes",
+            "method": "Activate it.",
+            "group": "Ridge of Frozen Souls"
+          },
+          {
+            "id": "Id06-c34",
+            "index": 34,
+            "name": "Ashen Cavern Entrance",
+            "location": "Elevator down from the door at the Gated Room",
+            "method": "Activate it.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id06-c35",
+            "index": 35,
+            "name": "Towering Crags",
+            "location": "Cavern path left, past the chest, first left slope",
+            "method": "Activate it.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id06-c36",
+            "index": 36,
+            "name": "Accumulator Ruins",
+            "location": "Corner by the dragon-head Lost",
+            "method": "Activate it.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id06-c37",
+            "index": 37,
+            "name": "Putrid Surge Tank",
+            "location": "After the Gilded Hunter",
+            "method": "Activate it.",
+            "group": "Ashen Cavern"
+          },
+          {
+            "id": "Id06-c38",
+            "index": 38,
+            "name": "Falling Flame Entrance",
+            "location": "Through the metal door from Ashen Cavern",
+            "method": "Activate it.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id06-c39",
+            "index": 39,
+            "name": "Razed Cityscape",
+            "location": "Past the blue giant, up the ladder, far right of the platform, look down",
+            "method": "Activate it.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id06-c40",
+            "index": 40,
+            "name": "Back Alley",
+            "location": "Razed Cityscape: past the greatsword Lost and urchins, left at the three-way crossroads, stairs, left at the top",
+            "method": "Activate it.",
+            "group": "City of Falling Flame"
+          },
+          {
+            "id": "Id06-c41",
+            "index": 41,
+            "name": "Crown of Sand Entrance",
+            "location": "Down the ladders in the purple cave by Iceless Falls",
+            "method": "Activate it.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id06-c42",
+            "index": 42,
+            "name": "Sunken Ruins",
+            "location": "At the sandy square, go right between the buildings; after the drop, check your right side",
+            "method": "Activate it.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id06-c43",
+            "index": 43,
+            "name": "Crypt of the Throat",
+            "location": "In front of you after the boss",
+            "method": "Activate it.",
+            "group": "Crown of Sand"
+          },
+          {
+            "id": "Id06-c44",
+            "index": 44,
+            "name": "Crypt Spire Entrance",
+            "location": "Use the purple mistle in the Crypt of the Throat, then up the first stairs",
+            "method": "Activate it.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id06-c45",
+            "index": 45,
+            "name": "Upper Level",
+            "location": "Behind the elevator on the next floor",
+            "method": "Activate it.",
+            "group": "Crypt Spire"
+          },
+          {
+            "id": "Id06-c46",
+            "index": 46,
+            "name": "Outskirts Entrance",
+            "location": "Across the large bridge and up",
+            "method": "Activate it.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id06-c47",
+            "index": 47,
+            "name": "Research Facility Ruins",
+            "location": "Path behind the wrecked truck",
+            "method": "Activate it.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id06-c48",
+            "index": 48,
+            "name": "Government Square",
+            "location": "After the Queen's Knight Reborn",
+            "method": "Activate it.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id06-c49",
+            "index": 49,
+            "name": "Center Entrance",
+            "location": "Through the tunnel",
+            "method": "Activate it.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id06-c50",
+            "index": 50,
+            "name": "Connecting Bridge",
+            "location": "Through the spike corridor, up the right stairs, over the rafters, straight, then right",
+            "method": "Activate it.",
+            "group": "Provisional Government"
+          },
+          {
+            "id": "Id06-c51",
+            "index": 51,
+            "name": "Gaol Entrance",
+            "location": "Elevator down, through the large door",
+            "method": "Activate it.",
+            "group": "Gaol of the Stagnant Blood"
+          }
+        ],
+        "ordered": true
+      }
+    },
+    {
+      "apiName": "Id07",
+      "displayName": "Together Until Oblivion",
+      "description": "Listen to partner conversations 50 times while exploring",
+      "hidden": false,
+      "globalPercent": 75.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Hear your partner talk 50 times while exploring.",
+      "guide": {
+        "kind": "standard",
+        "context": "It builds up on its own.",
+        "steps": [
+          {
+            "id": "Id07-s1",
+            "text": "Travel with a partner and leave partner voice lines on.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id08",
+      "displayName": "Proven Devotion",
+      "description": "Receive 30 presents from friends",
+      "hidden": false,
+      "globalPercent": 8.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "10 h",
+      "estMinutes": 600,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id17"
+      ],
+      "summary": "Receive 30 presents from your friends.",
+      "guide": {
+        "kind": "standard",
+        "context": "The count carries into New Game Plus. Spending trade points lowers how often a friend sends presents.",
+        "steps": [
+          {
+            "id": "Id08-s1",
+            "text": "Give valuables to Home Base characters until several reach 75 trade points.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id08-s2",
+            "text": "Explore. At 75 points a friend has a 45% chance each in-game hour, after 600 m of travel, to send a present.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id08-s3",
+            "text": "Collect them from @mechanic{Presents} at a mistle until you have received 30.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id09",
+      "displayName": "Exalted Reputation",
+      "description": "Raise your reputation as a companion to rank 30",
+      "hidden": false,
+      "globalPercent": 3.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": true,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "15 h",
+      "estMinutes": 900,
+      "stage": 5,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id30"
+      ],
+      "summary": "Reach rank 30 as a companion.",
+      "guide": {
+        "kind": "standard",
+        "context": "Rank 30 takes 400 @item{Marks of Honor}. Co-op boss kills also give them, but the solo farm needs no one else.",
+        "steps": [
+          {
+            "id": "Id09-s1",
+            "text": "Finish the game once. Take the @item{Map: Tower of Trials} from the table by the Home Base mistle and give it to @npc{Davis}.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id09-s2",
+            "text": "In @loc{Tower of Trials II}, drop into the first arena and kill only the Executioner on the right. It drops a Mark about 1 time in 5.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id09-s3",
+            "text": "Warp back with a @item{Mistle Root} (found near the entrance of the Crypt Spire) and repeat. One-hit kills need about 12,000 damage.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id09-s4",
+            "text": "For more drops, equip @item{Revenant's Greed} (Hermes code, from Hermes Vestige Part B). @item{Night Fog Veil} (Heimdall code) stops both enemies mobbing you.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id10",
+      "displayName": "Burning Spirit",
+      "description": "Unlock the ability to inherit 50 Gifts",
+      "hidden": false,
+      "globalPercent": 13.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "5 h",
+      "estMinutes": 300,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Inherit 50 Gifts.",
+      "guide": {
+        "kind": "standard",
+        "context": "A Gift earns no experience while your level is too high for the area. A common rule is 7 levels per boss: 8 after the first boss, 15 after the second.",
+        "steps": [
+          {
+            "id": "Id10-s1",
+            "text": "Equip a Blood Code and its Gifts, then fight until each Gift's bar is full. Swap in new Gifts as they fill.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id10-s2",
+            "text": "Use @item{Awake} items to fill a bar at once.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id10-s3",
+            "text": "If you out-leveled the area, keep going in New Game Plus or join a lower-level player.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id11",
+      "displayName": "A Weapon for Every Season",
+      "description": "Equip every weapon type",
+      "hidden": false,
+      "globalPercent": 50.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Equip all five weapon types at least once.",
+      "guide": {
+        "kind": "collectible",
+        "context": "",
+        "collectibles": [
+          {
+            "id": "Id11-c1",
+            "index": 1,
+            "name": "One-handed sword",
+            "location": "Your gear, or bought from @npc{Murasame}",
+            "method": "Equip any one-handed sword, such as a Queenslayer Blade."
+          },
+          {
+            "id": "Id11-c2",
+            "index": 2,
+            "name": "Two-handed sword",
+            "location": "Your gear, or bought from @npc{Murasame}",
+            "method": "Equip any greatsword you find or buy."
+          },
+          {
+            "id": "Id11-c3",
+            "index": 3,
+            "name": "Halberd",
+            "location": "Your gear, or bought from @npc{Murasame}",
+            "method": "Equip any spear or halberd."
+          },
+          {
+            "id": "Id11-c4",
+            "index": 4,
+            "name": "Hammer",
+            "location": "Your gear, or bought from @npc{Murasame}",
+            "method": "Equip any hammer."
+          },
+          {
+            "id": "Id11-c5",
+            "index": 5,
+            "name": "Bayonet",
+            "location": "Your gear, or bought from @npc{Murasame}",
+            "method": "Equip any bayonet."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id12",
+      "displayName": "Revenant Requisites",
+      "description": "Equip every Blood Veil type",
+      "hidden": false,
+      "globalPercent": 43.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "20 min",
+      "estMinutes": 20,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Equip all four Blood Veil types at least once.",
+      "guide": {
+        "kind": "collectible",
+        "context": "@npc{Murasame} also sells veils after you find them.",
+        "collectibles": [
+          {
+            "id": "Id12-c1",
+            "index": 1,
+            "name": "Ogre",
+            "location": "Your starting gear",
+            "method": "Equip the @item{Queenslayer Claw}."
+          },
+          {
+            "id": "Id12-c2",
+            "index": 2,
+            "name": "Stinger",
+            "location": "Dried-Up Trenches, a chest below a side ledge",
+            "method": "Equip the @item{Night Spear}."
+          },
+          {
+            "id": "Id12-c3",
+            "index": 3,
+            "name": "Hound",
+            "location": "Ruined City Underground, chest behind the locked gate by the first mistle",
+            "method": "Equip @item{Blue Hounds}."
+          },
+          {
+            "id": "Id12-c4",
+            "index": 4,
+            "name": "Ivy",
+            "location": "Cathedral of the Sacred Blood, a chest on a tower past the Gated Room",
+            "method": "Equip the @item{Night Thorn}."
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id13",
+      "displayName": "Weaver of Wills",
+      "description": "Collect every blood code",
+      "hidden": false,
+      "globalPercent": 3.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "4 h",
+      "estMinutes": 240,
+      "stage": 4,
+      "confidence": "verified",
+      "summary": "Collect all 32 base game Blood Codes.",
+      "guide": {
+        "kind": "collectible",
+        "context": "Each Successor gives one code if you restore their memory and another if you do not, so this needs at least two playthroughs. DLC codes do not count.",
+        "collectibles": [
+          {
+            "id": "Id13-c1",
+            "index": 1,
+            "name": "Fighter",
+            "location": "Start",
+            "method": "Owned from the start.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c2",
+            "index": 2,
+            "name": "Ranger",
+            "location": "Start",
+            "method": "Owned from the start.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c3",
+            "index": 3,
+            "name": "Caster",
+            "location": "Start",
+            "method": "Owned from the start.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c4",
+            "index": 4,
+            "name": "Berserker",
+            "location": "Ruined City Underground",
+            "method": "Beat @enemy{Oliver} and take his core.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c5",
+            "index": 5,
+            "name": "Prometheus",
+            "location": "Home Base",
+            "method": "Talk to @npc{Louis}.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c6",
+            "index": 6,
+            "name": "Mercury",
+            "location": "Home Base",
+            "method": "Talk to @npc{Coco} after Prometheus.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c7",
+            "index": 7,
+            "name": "Hermes",
+            "location": "Home Base",
+            "method": "Talk to @npc{Davis} after the Butterfly of Delirium.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c8",
+            "index": 8,
+            "name": "Atlas",
+            "location": "Home Base",
+            "method": "Talk to @npc{Yakumo} after reaching the Howling Pit.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c9",
+            "index": 9,
+            "name": "Hunter",
+            "location": "Ruined City Center",
+            "method": "At the first invasion past the parking garage ladder, across from the chest.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c10",
+            "index": 10,
+            "name": "Assassin",
+            "location": "Howling Pit",
+            "method": "Kill the large Lost beside the rolling Lost.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c11",
+            "index": 11,
+            "name": "Darkseeker",
+            "location": "Dried-Up Trenches",
+            "method": "Go forward after the Despot.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c12",
+            "index": 12,
+            "name": "Artemis",
+            "location": "Home Base",
+            "method": "Talk to @npc{Mia} after the Successor of the Ribcage.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c13",
+            "index": 13,
+            "name": "Queenslayer",
+            "location": "Memory of the Player",
+            "method": "Beat the Queen's Knight.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c14",
+            "index": 14,
+            "name": "Eos",
+            "location": "Home Base",
+            "method": "Talk to @npc{Io} after the Ribcage, then talk to her again.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c15",
+            "index": 15,
+            "name": "Survivor",
+            "location": "Ashen Cavern",
+            "method": "Behind the dragon-head Lost near the large red Lost.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c16",
+            "index": 16,
+            "name": "Dark Knight",
+            "location": "Ashen Cavern",
+            "method": "Beat the Gilded Hunter.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c17",
+            "index": 17,
+            "name": "Heimdall",
+            "location": "Home Base",
+            "method": "Talk to @npc{Jack} after the Successor of the Throat.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c18",
+            "index": 18,
+            "name": "Demeter",
+            "location": "Crypt of the Ribcage",
+            "method": "After all four Successors, visit @npc{Karen} down the stairs.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c19",
+            "index": 19,
+            "name": "Warrior",
+            "location": "Crypt Spire",
+            "method": "Pull the lever that lowers a ladder, climb, and go right at the split to a second lever. Before pulling it, go out to the right and climb that ladder.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c20",
+            "index": 20,
+            "name": "Hephaestus",
+            "location": "Home Base",
+            "method": "Talk to @npc{Murasame} after reaching the Crypt Spire.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c21",
+            "index": 21,
+            "name": "Ishtar",
+            "location": "Provisional Government",
+            "method": "Beat the Queen's Knight Reborn.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c22",
+            "index": 22,
+            "name": "Hades",
+            "location": "Gaol of the Stagnant Blood",
+            "method": "Beat the final boss.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c23",
+            "index": 23,
+            "name": "Scout",
+            "location": "Rocky Ruins depth (map from @npc{Richard}, see Deep Trailblazer)",
+            "method": "Right of the metal door to the far staircase, behind the boulder by the bug Lost.",
+            "group": "First playthrough: story"
+          },
+          {
+            "id": "Id13-c24",
+            "index": 24,
+            "name": "Isis",
+            "location": "Cathedral",
+            "method": "Hand in her vestiges, beat the Successor of the Ribcage, restore her memory.",
+            "group": "Successors: memory restored"
+          },
+          {
+            "id": "Id13-c25",
+            "index": 25,
+            "name": "Fionn",
+            "location": "Ridge of Frozen Souls",
+            "method": "Same for the Successor of the Breath.",
+            "group": "Successors: memory restored"
+          },
+          {
+            "id": "Id13-c26",
+            "index": 26,
+            "name": "Scathach",
+            "location": "City of Falling Flame",
+            "method": "Same for the Successor of the Claw.",
+            "group": "Successors: memory restored"
+          },
+          {
+            "id": "Id13-c27",
+            "index": 27,
+            "name": "Harmonia",
+            "location": "Crown of Sand",
+            "method": "Same for the Successor of the Throat.",
+            "group": "Successors: memory restored"
+          },
+          {
+            "id": "Id13-c28",
+            "index": 28,
+            "name": "Queen's Ribcage",
+            "location": "Heirs playthrough",
+            "method": "Beat the Successor of the Ribcage and walk out of the memory.",
+            "group": "Successors: memory not restored"
+          },
+          {
+            "id": "Id13-c29",
+            "index": 29,
+            "name": "Queen's Breath",
+            "location": "Heirs playthrough",
+            "method": "Beat the Successor of the Breath and walk out.",
+            "group": "Successors: memory not restored"
+          },
+          {
+            "id": "Id13-c30",
+            "index": 30,
+            "name": "Queen's Claw",
+            "location": "Heirs playthrough",
+            "method": "Beat the Successor of the Claw and walk out.",
+            "group": "Successors: memory not restored"
+          },
+          {
+            "id": "Id13-c31",
+            "index": 31,
+            "name": "Queen's Throat",
+            "location": "Heirs playthrough",
+            "method": "Beat the Successor of the Throat and walk out.",
+            "group": "Successors: memory not restored"
+          },
+          {
+            "id": "Id13-c32",
+            "index": 32,
+            "name": "Queen",
+            "location": "Gaol of the Stagnant Blood",
+            "method": "On your first playthrough, with all four Successors restored, restore every Eos vestige and beat the final boss again.",
+            "group": "True ending reward"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id14",
+      "displayName": "Gifted",
+      "description": "Learn 50 Gifts (excluding those learned when acquiring a blood code)",
+      "hidden": false,
+      "globalPercent": 24.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Buy 50 Gifts, not counting those that come with a Blood Code.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id14-s1",
+            "text": "Spend Haze on Gifts from your Blood Codes until you have bought 50.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id15",
+      "displayName": "Ultimate Armament",
+      "description": "Upgrade a weapon to its maximum level",
+      "hidden": false,
+      "globalPercent": 25.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Upgrade a weapon to +10.",
+      "guide": {
+        "kind": "standard",
+        "context": "The last step needs 2 @item{Queen Tungsten}, which turns up late: the Provisional Government areas and the Misty Ruins, Zero District and Void District depths.",
+        "steps": [
+          {
+            "id": "Id15-s1",
+            "text": "Collect @item{Queen Iron} (to +3), @item{Queen Steel} (to +6), @item{Queen Titanium} (to +9) and @item{Queen Tungsten} (+10).",
+            "kind": "normal"
+          },
+          {
+            "id": "Id15-s2",
+            "text": "Ask @npc{Murasame} at Home Base to upgrade one weapon to +10.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id16",
+      "displayName": "Unbreakable Veil",
+      "description": "Upgrade a Blood Veil to its maximum level",
+      "hidden": false,
+      "globalPercent": 22.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 3,
+      "confidence": "verified",
+      "summary": "Upgrade a Blood Veil to +10.",
+      "guide": {
+        "kind": "standard",
+        "context": "Veils use the same materials as weapons, so you need 2 more @item{Queen Tungsten} for this one.",
+        "steps": [
+          {
+            "id": "Id16-s1",
+            "text": "Collect @item{Queen Iron}, @item{Queen Steel}, @item{Queen Titanium} and @item{Queen Tungsten}.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id16-s2",
+            "text": "Ask @npc{Murasame} to upgrade one Blood Veil to +10.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id38",
+      "displayName": "Io's Memories",
+      "description": "View Io's memory echoes",
+      "hidden": false,
+      "globalPercent": 35.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id24"
+      ],
+      "summary": "View Io's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Do not restore every Eos vestige before your first ending. One is safe.",
+        "steps": [
+          {
+            "id": "Id38-s1",
+            "text": "After the Successor of the Ribcage, talk to @npc{Io} at Home Base.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id38-s2",
+            "text": "Restore one @item{Eos} vestige with her.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id17",
+      "displayName": "Building Trust",
+      "description": "Give a desired valuable to a friend",
+      "hidden": false,
+      "globalPercent": 55.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Give a friend a valuable that they want.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id17-s1",
+            "text": "Pick up valuables while exploring, then go to Home Base.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id17-s2",
+            "text": "Give a character something worth 3 or 5 points to them. @npc{Coco} takes @item{Aromatic Herbs}; @npc{Yakumo} takes @item{Aged Brandy}.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id18",
+      "displayName": "Queen's Knight",
+      "description": "Defeat the Queen's Knight within your memory",
+      "hidden": false,
+      "globalPercent": 36.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 2,
+      "confidence": "verified",
+      "summary": "Defeat the Queen's Knight in the Memory of the Player.",
+      "guide": {
+        "kind": "standard",
+        "context": "This boss is optional.",
+        "steps": [
+          {
+            "id": "Id18-s1",
+            "text": "In @loc{Memories of Player}, go to the @loc{Main Battlefield} mistle and drop down the ladder. Roll behind the knight after his slash combo.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id19",
+      "displayName": "Queen's Knight Reborn",
+      "description": "Defeat the Queen's Knight Reborn in the provisional government outskirts",
+      "hidden": false,
+      "globalPercent": 25.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id47"
+      ],
+      "summary": "Win the boss fight against the Queen's Knight Reborn.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id19-s1",
+            "text": "Follow the Outskirts path to its end. Fight as against the first @enemy{Queen's Knight}: roll behind after his slash combo and watch for the warping slams.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id20",
+      "displayName": "Oliver Collins",
+      "description": "Defeat Oliver Collins in the ruined city underground",
+      "hidden": false,
+      "globalPercent": 77.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Win the boss fight against Oliver Collins.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id20-s1",
+            "text": "Follow the @loc{Natural Cavern Depths} outside. Dodge @enemy{Oliver}'s hammer swings and hit between them until he falls, including his larger second form.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id21",
+      "displayName": "Insatiable Despot",
+      "description": "Defeat the Insatiable Despot in the dried-up trenches",
+      "hidden": false,
+      "globalPercent": 50.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id23"
+      ],
+      "summary": "Win the boss fight against the Insatiable Despot.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id21-s1",
+            "text": "Go down the ladder past the @loc{Frozen Seabed} mistle. Keep pressure on him in phase one so he does not call helpers, then stay behind him in phase two.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id22",
+      "displayName": "Butterfly of Delirium",
+      "description": "Defeat the Butterfly of Delirium in the ruined city center",
+      "hidden": false,
+      "globalPercent": 55.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id20"
+      ],
+      "summary": "Win the boss fight against the Butterfly of Delirium.",
+      "guide": {
+        "kind": "standard",
+        "context": "Her moves come out with little warning and many of them poison you.",
+        "steps": [
+          {
+            "id": "Id22-s1",
+            "text": "Take the left path past the park to @enemy{the Butterfly of Delirium}. When she charges with her tail, dodge right, then dodge toward her and hit two or three times.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id23",
+      "displayName": "Invading Executioner",
+      "description": "Defeat the Invading Executioner in the Howling Pit",
+      "hidden": false,
+      "globalPercent": 47.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "30 min",
+      "estMinutes": 30,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id22"
+      ],
+      "summary": "Win the boss fight against the Invading Executioner.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id23-s1",
+            "text": "At the lever fork in @loc{Bottomless Shore}, take the left path. Dodge the @enemy{Executioner}'s pole spin and floor slide, then hit between attacks.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id24",
+      "displayName": "Successor of the Ribcage",
+      "description": "Defeat the Successor of the Ribcage in the Cathedral of the Sacred Blood",
+      "hidden": false,
+      "globalPercent": 36.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id21"
+      ],
+      "summary": "Win the boss fight against the Successor of the Ribcage.",
+      "guide": {
+        "kind": "standard",
+        "context": "Before you open the large orange door, hand in the Isis vestiges if you want her memory restored.",
+        "steps": [
+          {
+            "id": "Id24-s1",
+            "text": "Go through the orange door at the end of the Cathedral. She attacks from range, so stay behind or beside her. Beat both rounds of the fight.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id25",
+      "displayName": "Successor of the Breath",
+      "description": "Defeat the Successor of the Breath in the Ridge of Frozen Souls",
+      "hidden": false,
+      "globalPercent": 33.5,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id24"
+      ],
+      "summary": "Win the boss fight against the Successor of the Breath.",
+      "guide": {
+        "kind": "standard",
+        "context": "His defense is very high, so fire Gifts such as @item{Flame Weapon} (Prometheus code) help.",
+        "steps": [
+          {
+            "id": "Id25-s1",
+            "text": "From @loc{Observatory Site}, go down the ladder and through the cave. Sprint away from the icicle swarm and watch for the rocket boosters in phase two.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id26",
+      "displayName": "Gilded Hunter",
+      "description": "Defeat the Gilded Hunter in the Ashen Cavern",
+      "hidden": false,
+      "globalPercent": 31.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 6,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id24"
+      ],
+      "summary": "Win the boss fight against the Gilded Hunter.",
+      "guide": {
+        "kind": "standard",
+        "context": "Ice Gifts such as @item{Frost Weapon} (Fionn code) help, as does @item{Blood Guard} (Fighter code) against blood damage.",
+        "steps": [
+          {
+            "id": "Id26-s1",
+            "text": "From @loc{Accumulator Ruins}, take the cavern full of blue thorns. In phase two, dodge until the hunter stops pressing, then hit a few times.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id27",
+      "displayName": "Successor of the Claw",
+      "description": "Defeat the Successor of the Claw in the City of Falling Flame",
+      "hidden": false,
+      "globalPercent": 30.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id26"
+      ],
+      "summary": "Win the boss fight against the Successor of the Claw.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id27-s1",
+            "text": "Talk to @npc{Thebe}, then enter the arena. The fire volleys home in, so dodge toward them. Watch for the charged dash in phase two.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id28",
+      "displayName": "Successor of the Throat",
+      "description": "Defeat the Successor of the Throat in the Crown of Sand",
+      "hidden": false,
+      "globalPercent": 28.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id27"
+      ],
+      "summary": "Win the boss fight against the Successor of the Throat.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id28-s1",
+            "text": "At the end of the Crown of Sand, take the right path past @npc{Themisto}. Step out of the large area attacks and stay close to hit her.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id29",
+      "displayName": "Blade Bearer and Cannoneer",
+      "description": "Defeat the Blade Bearer and Cannoneer in the Crypt Spire",
+      "hidden": false,
+      "globalPercent": 27.0,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "2 h",
+      "estMinutes": 90,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id25",
+        "Id28"
+      ],
+      "summary": "Win the boss fight against the Blade Bearer and Cannoneer.",
+      "guide": {
+        "kind": "standard",
+        "context": "This is one of the hardest fights. Keep both enemies on screen.",
+        "steps": [
+          {
+            "id": "Id29-s1",
+            "text": "Go on from the @loc{Upper Level} mistle. Kill the fast Blade Bearer first, using the towers to separate the pair and heal, then finish the Cannoneer.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id47",
+      "displayName": "Juzo Mido",
+      "description": "Defeat the boss of the Crypt Spire, Juzo Mido",
+      "hidden": false,
+      "globalPercent": 26.6,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 5,
+      "estTime": "45 min",
+      "estMinutes": 45,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id29"
+      ],
+      "summary": "Win the boss fight against Juzo Mido.",
+      "guide": {
+        "kind": "standard",
+        "context": "Many attacks deal blood damage, so @item{Blood Guard} helps.",
+        "steps": [
+          {
+            "id": "Id47-s1",
+            "text": "Continue ahead after the Blade Bearer and Cannoneer. Bait his swings and blood orbs, then hit. In phase two, dodge out of the exploding orb ring.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id30",
+      "displayName": "Skull King",
+      "description": "Defeat the Skull King in the Gaol of the Stagnant Blood",
+      "hidden": false,
+      "globalPercent": 24.1,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 7,
+      "estTime": "2 h",
+      "estMinutes": 90,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id19"
+      ],
+      "summary": "Win the boss fight against the Skull King.",
+      "guide": {
+        "kind": "standard",
+        "context": "Restoring every Eos vestige before your first win loses one version of Dweller in the Dark and adds a playthrough.",
+        "steps": [
+          {
+            "id": "Id30-s1",
+            "text": "In the Provisional Government Center, take the elevator past the small boss arena down and open the large door. In phase two, bait the swipes and hit the front arms. Hide under the boss during the crystal storm.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id32",
+      "displayName": "Louis's Memories",
+      "description": "View Louis's memory echoes",
+      "hidden": false,
+      "globalPercent": 56.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id22"
+      ],
+      "summary": "View Louis's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id32-s1",
+            "text": "Talk to @npc{Louis} at Home Base to get the Prometheus code. One Prometheus vestige arrives when you first enter the Dried-Up Trenches.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id32-s2",
+            "text": "Restore any @item{Prometheus} vestige with @npc{Io} at Home Base and watch the memory.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id33",
+      "displayName": "Yakumo's Memories",
+      "description": "View Yakumo's memory echoes",
+      "hidden": false,
+      "globalPercent": 42.3,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 1,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id22"
+      ],
+      "summary": "View Yakumo's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id33-s1",
+            "text": "Talk to @npc{Yakumo} after you reach the Howling Pit to get the Atlas code. Find Atlas Parts A and B in the Howling Pit.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id33-s2",
+            "text": "Restore any @item{Atlas} vestige with @npc{Io} at Home Base and watch the memory.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id34",
+      "displayName": "Murasame's Memories",
+      "description": "View Murasame's memory echoes",
+      "hidden": false,
+      "globalPercent": 20.8,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id25",
+        "Id28"
+      ],
+      "summary": "View Murasame's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id34-s1",
+            "text": "Talk to @npc{Murasame} after you reach the Crypt Spire to get the Hephaestus code. Find Hephaestus Part A there.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id34-s2",
+            "text": "Restore any @item{Hephaestus} vestige with @npc{Io} at Home Base and watch the memory.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id35",
+      "displayName": "Coco's Memories",
+      "description": "View Coco's memory echoes",
+      "hidden": false,
+      "globalPercent": 39.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 2,
+      "estTime": "15 min",
+      "estMinutes": 15,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id24"
+      ],
+      "summary": "View Coco's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "Coco has no vestiges of her own. She appears in some of the memories of others.",
+        "steps": [
+          {
+            "id": "Id35-s1",
+            "text": "After you get the Prometheus code, talk to @npc{Coco} for the Mercury code.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id35-s2",
+            "text": "Restore Hunter, Survivor and Scout vestiges with @npc{Io} until a memory with @npc{Coco} plays. Hunter parts are in the Ruined City Center; the rest are listed under Mender of Minds.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id36",
+      "displayName": "Davis's Memories",
+      "description": "View Davis's memory echoes",
+      "hidden": false,
+      "globalPercent": 31.4,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id22"
+      ],
+      "summary": "View Davis's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id36-s1",
+            "text": "After the Butterfly of Delirium, talk to @npc{Davis} for the Hermes code. Then take the Den of the Dead map by the corpse at the first fork past Shang, give it to him. In that depth, go south from the mistle, right at both splits, and check among the slimes by the red container for Hermes Part A.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id36-s2",
+            "text": "Restore any @item{Hermes} vestige with @npc{Io} at Home Base and watch the memory.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id37",
+      "displayName": "Mia's Memories",
+      "description": "View Mia's memory echoes",
+      "hidden": false,
+      "globalPercent": 25.7,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "10 min",
+      "estMinutes": 10,
+      "stage": 2,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id24"
+      ],
+      "summary": "View Mia's memory echoes.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id37-s1",
+            "text": "Talk to @npc{Mia} after you reach the Cathedral to get the Artemis code. Find Artemis Parts A and B in the Ashen Cavern.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id37-s2",
+            "text": "Restore any @item{Artemis} vestige with @npc{Io} at Home Base and watch the memory.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id39",
+      "displayName": "Drink Deep",
+      "description": "Successfully use a special drain from a parry, back attack, or launch attack",
+      "hidden": false,
+      "globalPercent": 84.9,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "2 min",
+      "estMinutes": 2,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Use a drain attack after a parry, from behind, or after a launch attack.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id39-s1",
+            "text": "Sneak behind an enemy in the tutorial area and use your @mechanic{drain attack}.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id40",
+      "displayName": "Heirs",
+      "description": "View the \"Heirs\" ending",
+      "hidden": false,
+      "globalPercent": 4.8,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 3,
+      "estTime": "8 h",
+      "estMinutes": 480,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id30"
+      ],
+      "lockoutStage": 4,
+      "summary": "View the Heirs ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "A rushed run works: skip vestiges and fights you do not need.",
+        "steps": [
+          {
+            "id": "Id40-s1",
+            "text": "In New Game Plus, do not restore any Successor's memory. Walk out through the door in all four memories.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id40-s2",
+            "text": "Beat the final boss.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id41",
+      "displayName": "To Eternity",
+      "description": "View the \"To Eternity\" ending",
+      "hidden": false,
+      "globalPercent": 12.7,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "8 h",
+      "estMinutes": 480,
+      "stage": 4,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id30"
+      ],
+      "lockoutStage": 4,
+      "summary": "View the To Eternity ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "Restoring one to three Successors gives this ending. The Successor of the Breath is the easiest choice.",
+        "steps": [
+          {
+            "id": "Id41-s1",
+            "text": "In a new playthrough, gather all four Fionn parts from @loc{Ridge of Frozen Souls}. Give them in before you fight the Successor of the Breath.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id41-s2",
+            "text": "Restore only the memory of the Successor of the Breath. Walk out of the other three memories.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id41-s3",
+            "text": "Beat the final boss.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id42",
+      "displayName": "Dweller in the Dark",
+      "description": "View the \"Dweller in the Dark\" ending",
+      "hidden": false,
+      "globalPercent": 14.5,
+      "flags": {
+        "missable": true,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 4,
+      "estTime": "1 h",
+      "estMinutes": 60,
+      "stage": 3,
+      "confidence": "verified",
+      "prerequisites": [
+        "Id30"
+      ],
+      "lockoutStage": 3,
+      "summary": "View the Dweller in the Dark ending.",
+      "guide": {
+        "kind": "standard",
+        "context": "Handing in vestiges matters: without them you cannot restore a Successor's memory.",
+        "steps": [
+          {
+            "id": "Id42-s1",
+            "text": "Collect every Isis, Fionn, Scathach and Harmonia vestige (see Mender of Minds).",
+            "kind": "normal"
+          },
+          {
+            "id": "Id42-s2",
+            "text": "Hand each set to @npc{Io}, or the attendant outside the arena, before that boss fight.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id42-s3",
+            "text": "After each fight, restore the Successor's memory instead of walking through the door.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id42-s4",
+            "text": "Beat the final boss, then use the front door at Home Base to watch the ending.",
+            "kind": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "apiName": "Id43",
+      "displayName": "Resonant Power",
+      "description": "Execute a Communal Gift",
+      "hidden": false,
+      "globalPercent": 35.2,
+      "flags": {
+        "missable": false,
+        "online": false,
+        "grind": false,
+        "glitched": false,
+        "dlc": false
+      },
+      "difficulty": 1,
+      "estTime": "5 min",
+      "estMinutes": 5,
+      "stage": 1,
+      "confidence": "verified",
+      "summary": "Use a Communal Gift with your partner.",
+      "guide": {
+        "kind": "standard",
+        "context": "",
+        "steps": [
+          {
+            "id": "Id43-s1",
+            "text": "In the Gift menu, equip a @mechanic{Communal Gift} that matches your partner.",
+            "kind": "normal"
+          },
+          {
+            "id": "Id43-s2",
+            "text": "Fight until you have enough Ichor, then use it.",
+            "kind": "normal"
+          }
+        ]
+      }
+    }
+  ],
+  "completionOrder": [
+    "Id39",
+    "Id07",
+    "Id11",
+    "Id43",
+    "Id20",
+    "Id22",
+    "Id32",
+    "Id33",
+    "Id23",
+    "Id21",
+    "Id12",
+    "Id18",
+    "Id17",
+    "Id24",
+    "Id38",
+    "Id36",
+    "Id10",
+    "Id14",
+    "Id25",
+    "Id26",
+    "Id37",
+    "Id35",
+    "Id27",
+    "Id28",
+    "Id34",
+    "Id29",
+    "Id47",
+    "Id19",
+    "Id15",
+    "Id16",
+    "Id06",
+    "Id30",
+    "Id42",
+    "Id05",
+    "Id44",
+    "Id40",
+    "Id41",
+    "Id04",
+    "Id13",
+    "Id03",
+    "Id08",
+    "Id09",
+    "Id01"
+  ]
+}
